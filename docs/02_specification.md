@@ -1410,7 +1410,7 @@ Before specifying what a successor system must be, this section catalogues what 
 | Information distortion; collective judgement that can be steered | Athens, communist single-party, liberal democracy | §4.2, §4.4, §4.13, §4.14, §4.17 |
 | Over-centralization; a single point of failure | Absolutism, communist single-party, fascist single-party, modern China | §4.8, §4.12, §4.15A, §4.19 |
 | Legitimacy resting on claims reality can contradict; schism | Theocracy, absolutism, modern China | §4.4, §4.11, §4.12 |
-| Dependence on war or expansion | Roman republic, absolutism, fascist single-party | None yet |
+| Dependence on war or expansion | Roman republic, absolutism, fascist single-party | §4.12A |
 | Fiscal overreach and debasement | Absolutism, liberal democracy | §4.7A, §4.18 |
 | Denied exit; the individual subordinated | Communist single-party, fascist single-party | §4.10, §4.15 |
 | Loss of continuity and memory | Athens | §4.2, §4.17B |
@@ -1418,7 +1418,7 @@ Before specifying what a successor system must be, this section catalogues what 
 | The scale limit | Tribal / Dunbar-scale | §4.1, §4.3, §4.8 |
 | Ossification after success | Every form that outlived its founding conditions | §4.9, §4.11, §4.16, §4.19 |
 
-Succession is the most frequent failure in the catalogue, in six of twelve forms, and has its own principle in §4.9A. One row is an open constraint: dependence on war or expansion has no principle answering it. A specification that claims to be a constraint set has to say where it does not yet meet one.
+Every row has at least one principle answering it. That is a claim of coverage, not of sufficiency. Succession, the most frequent failure in the catalogue, has its own principle in §4.9A. Dependence on war is answered by §4.12A, which states a requirement not yet shown to be satisfiable.
 
 **Mapping principles to failure modes.** Each §4.x principle below is the structural prophylactic against one or more catalogue entries:
 
@@ -1436,6 +1436,7 @@ Succession is the most frequent failure in the catalogue, in six of twelve forms
 - **§4.10 Voluntary Association and Exit Friction** → against communist exit denial; balanced against atomization-by-frictionless-exit.
 - **§4.11 Continuous Adaptation** → against every system that ossified after initial success, including modern Western liberal democracy's current ossification.
 - **§4.12 Cohesion Without Uniformity** → against communist and absolutist monoculture, where one error fails everywhere at once; against theocratic schism at the opposite extreme.
+- **§4.12A Binding Without War** → against fascist mobilization that requires expansion, absolutist dependence on war, and cohesion that dissolves in peace.
 - **§4.13 Resist the Tyranny of Metrics** → against communist information distortion (the plan target reported in place of the harvest), current measurement-as-control.
 - **§4.14 Preference Intensity** → against the low-bandwidth vote shared by the Athenian assembly and modern liberal democracy, where a bare majority carries a decision whatever is at stake on each side.
 - **§4.15 Rights Subsidiarity** → against communist exit denial, fascist subordination of the individual, the unconstrained majority of direct democracy.
@@ -2636,15 +2637,11 @@ Policies get repealed. Ideas get rejected. People get condemned. Sometimes this 
 
 ### 4.9A Succession Without Inheritance
 
-Most people who think about succession think about the top job: who follows the founder, the president, the king. The catalogue in §4.0 says that is the right place to look. Succession is its most frequent cause of death, recorded in six of twelve forms.
+Succession is the most frequent cause of death in the §4.0 catalogue, recorded in six of twelve forms. A system must be able to replace its leaders, and renew the class they are drawn from, without the handover being inherited, purchased or decided by the person leaving.
 
-The difficulty starts with an ordinary motive. People want their children to do better than they did. That wish is among the strongest forces a society can draw on, and a system that gives it no outlet loses the effort of its most capable members. But the wish has two outlets. A parent can make the child more able, through time, teaching and example. Or a parent can secure the child's position, by passing on an office, closing a profession, or bending a rule. The first takes nothing from anyone else's children. The second does. If the second is available it will be used, because it is cheaper and more certain than the first.
+**Why this matters:** People want their children to do better than they did. That wish is among the strongest forces a society can draw on, and a system that gives it no outlet loses the effort of its most capable members. The wish has two outlets. A parent can make the child more able, through time, teaching and example. Or a parent can secure the child's position, by passing on an office, closing a profession, or bending a rule. The first takes nothing from anyone else's children. The second does. If the second is available it will be used, because it is cheaper and more certain than the first.
 
-Leaders face the same choice about their successors, with a further problem. A leader needs loyal lieutenants to govern and a capable successor to be replaced by, and the two are rarely the same people. A capable heir is a rival while the leader still holds office. Left to choose, incumbents pick for loyalty.
-
-The cases that worked took the choice away. Venice selected its doge through ten alternating rounds of lottery and election. He could not name an heir, his sons were barred from high office, and after his death a commission audited his conduct and could fine his estate. Rome's most stable run of emperors was chosen by adoption and ended when one of them had a son. Singapore has each cohort of ministers choose its own leader. The counter-case is as instructive. China's term limits produced two orderly handovers, but the limits were rules the incumbent could change, and in 2018 he changed them.
-
-Venice also shows the limit. In 1297 it closed its Great Council to a fixed set of families. No family could inherit the dogeship, so the advantage moved up a level and the whole governing class became hereditary. Blocking inheritance of an office is not enough if a group can still inherit the pool the office is drawn from.
+**Current failure mode:** A leader needs loyal lieutenants to govern and a capable successor to be replaced by, and the two are rarely the same people. A capable heir is a rival while the leader still holds office, so incumbents left to choose pick for loyalty. Where the succession rule is within the incumbent's power to change, it is changed. Where an office cannot be inherited but the pool it is drawn from can be closed, the advantage moves up a level and the governing class becomes hereditary instead.
 
 **Requirements:**
 
@@ -2794,6 +2791,42 @@ North's distinction between allocative efficiency (optimizing within existing ru
 **Benefit of different rules:** Exploration of solution space, local optimization, contained failure modes, innovation.
 
 **Systems should enable both:** Mechanisms for local experimentation AND mechanisms for emergent standardization where beneficial. Communities decide the tradeoff dynamically.
+
+### 4.12A Binding Without War
+
+Cohesion at scale has usually been supplied by an external enemy. A system that depends on that source must keep an enemy or lose its cohesion when the enemy is gone. The system must hold its members together through an obligation and a purpose they share, neither of which requires an adversary.
+
+**Why this matters:** The governor on internal competition (§3.1b) holds only while competitors share the group's fate. War supplies shared fate by putting every class at the same risk. When peace and prosperity remove that, the within-group contest runs unopposed unless something else places members in a common undertaking under common conditions.
+
+**Current failure mode:** Shared obligation has been withdrawn without replacement. Members of different classes pass through no common institution. The need for binding is then met by political faction and consumption identity, which bind one part of the membership against another.
+
+**Requirements:**
+
+**A standing shared obligation:** Every member contributes a defined portion of their time to work for the whole, as a period of service or as a recurring share. The obligation does not depend on the presence of a threat.
+
+**Universal, with no purchasable exemption:** The binding effect comes from composition: every class in the same institution under the same conditions. Exemption by payment, status or connection voids it. Incapacity changes the form of service, not the obligation.
+
+**Real work:** Service must meet needs that would otherwise go unmet or be paid for: care of the old, defence, public works, research, restoration of land and water. Work invented to occupy people teaches that the obligation is ceremonial.
+
+**Mixed by design:** Service units draw across region, class and background. Members do not choose their unit by affinity for the period of service.
+
+**Form is local, existence is core:** The kind and length of service are set at the most local feasible level (§4.8) and may be tuned (§4.16). Whether the obligation exists is not a local option.
+
+**A common project beyond maintenance:** The system sustains at least one demanding goal outside itself, whose success or failure is visible and which requires competence to pursue. The goal provides something to push against that is not another people.
+
+**No internal enemy:** Cohesion must not be produced by naming a class of members as the adversary. A project defined against part of the membership fails this requirement.
+
+**Defence retained, not relied on:** The system keeps the capacity to defend itself. Its cohesion must not require that the capacity be used.
+
+**Failure mode if violated:** Cohesion decays in peace and the internal contest takes over, or leaders restore cohesion by finding an enemy, outside the system or within it.
+
+**Success criteria:**
+- Local reads of fairness and trust (§4.8) hold steady through long periods without external threat
+- Members of every class complete the same service under the same conditions
+- Recipients of service value it as they would paid work
+- Hostility between groups of members does not rise as external threat falls
+
+**Open question:** Whether anything short of real danger binds as strongly is untested. This principle states a requirement the specification cannot yet show to be satisfiable. Document 3 §5.5 sets out the service mechanism and the limits of the evidence for it.
 
 ### 4.13 Resist the Tyranny of Metrics
 
