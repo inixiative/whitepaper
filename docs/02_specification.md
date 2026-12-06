@@ -2678,8 +2678,11 @@ The network state model (Srinivasan) proposes cloud-first, land-last governance:
 | Elite abandonment of commons | No competitive pressure |
 | Voice atrophies (why fight when you can leave?) | Bad governance persists unchallenged |
 | Those who remain lose their most capable advocates | No accountability mechanism |
+| Moderates leave first and the remainder grows more extreme | Dissent with no outlet turns into faction |
 
 **The asymmetry problem:** Exit costs money, social capital, and optionality. Moving, re-establishing, finding alternatives—all require resources most people don't have. When only elites can exit, "exit rights" functionally means "elite abandonment rights." The people who *can* leave are precisely those whose voice would have improved the system. Their exit severs the forced coalition that would have aligned elite interests with commons quality.
+
+**Evaporative radicalization:** Exit is uneven by conviction as well as by wealth. When leaving is cheap, the first to go are those with the mildest attachment and the strongest doubts. Each departure shifts the average of those who remain, which makes the group less comfortable for its next most moderate member, who leaves in turn. The group ends smaller, more certain and more extreme than any of its members intended, and it has lost the people who would have said so. Entry cost produces the same sorting deliberately. That raises commitment and trust, and carries the same risk. Two requirements follow: a departure is heard before it completes, and those who remain cannot move the core quickly once the moderates have gone (§4.12, and the Cultural Charter in Document 3).
 
 **Exit as rent extraction:** Henry George observed that land value comes from society—location, infrastructure, neighbors—not from the owner. Capturing that value privately while others created it is rent-seeking. Easy exit from shared substrates follows the same structure: the commons creates value (good schools, functional transit, accumulated social capital), elites benefit from that value, then easy exit lets them capture it while abandoning the substrate that created it. Exit friction is a Georgist mechanism: high friction means you can't extract the rent without contributing to the commons that generated it.
 
