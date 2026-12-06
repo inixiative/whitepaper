@@ -3159,7 +3159,7 @@ The same logic applies to reproductive viability. The ISC mechanism is structura
 
 - **Internalize the reproductive externality.** The decision not to reproduce imposes real costs on the broader society (demographic decline, pension solvency, labor supply, civilizational continuity) that are currently externalized entirely. Governance design should partially internalize this externality through structural incentives—analogous to carbon taxes correcting environmental externalities. Document 3 details specific mechanisms.
 
-- **Housing and spatial design.** Document 3 documents the density sensor mechanism: small-unit, high-density housing triggers competitive saturation biology that suppresses fertility regardless of wealth. Reproductive viability requires spatial design that avoids triggering this sensor.
+- **Housing, spatial routing, and arena membranes.** Document 3 develops how housing affordability (the economic floor), family-compatible spatial routing, and informational/cultural membranes operate as a multiplicative stack alongside pro-natal norms—none sufficient alone, each necessary to prevent runaway competitive oversink from crowding out family formation.
 
 - **Avoid coercion.** These mechanisms operate through incentive correction, not coercion. The goal is not to mandate reproduction but to stop inadvertently penalizing it and to correct externalities that the market cannot self-correct.
 

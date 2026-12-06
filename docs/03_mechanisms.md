@@ -109,40 +109,48 @@ Agglomeration economies are well-documented: workers in cities of 1 million are 
 
 This makes housing in cities **sustainably costly** — not a market failure or a temporary crisis, but a structural consequence of the productivity that makes cities worth living in. Policy responses that subsidize demand (guaranteed mortgages, housing vouchers, tax deductions) inflate prices to absorb the subsidy, confirming George's prediction. The stated remedy IS the mechanism perpetuating the problem.
 
-**The Universe 25 Consequence**
+**The Housing Floor, Competitive Oversink, and the Multiplicative Stack**
 
-This sustainable costliness has a biological consequence George did not identify but Calhoun demonstrated experimentally. When land costs are captured as rent, developers optimize for minimum-viable-unit housing — studios, micro-units, shared walls — because that is what survives at rent-extracted price points. The biological density sensor doesn't read property deeds or understand rent markets. It reads the same cues Calhoun's mice read: can you establish defensible territory? How often are you in involuntary proximity to competitors? Is there room for offspring?
+High urban housing costs interact with a deeper demographic failure—one where it is easy to overclaim what land policy alone can fix, and just as easy to underclaim why it still matters.
 
-The data confirms the predicted pattern. Japan (among the smallest average dwelling sizes in the developed world, 1.2 TFR), South Korea (extreme Seoul density plus tiny apartments, 0.72 TFR), Hong Kong (smallest average dwelling sizes of any major city, 0.8 TFR): not material scarcity, but signal saturation. The sensor reads "no room for offspring" regardless of caloric abundance.
+Start with the clean economic causation. In Brazil's randomized housing-credit lottery (Van Doornik et al., 2025), young adults (ages 20–25) randomly assigned access to housing showed a **32–33% increase in the probability of having children**. Within the exact same culture and media environment, removing the early-adulthood housing bottleneck directly raised fertility. Housing affordability is a real causal floor, not a side issue.
 
-Causal evidence, not just correlation: Brazil's housing credit lottery (Van Doornik et al., 2025) assigned housing access randomly. Young adults (ages 20-25) who received housing showed a 32-33% increase in probability of having children. This is controlled causation — housing access → fertility — operating alongside ISC suppression, competitive saturation, and density signaling. Multiple mechanisms, all real, all pointing the same direction.
+Yet Singapore and Hong Kong—the two premier real-world implementations of Georgist land capture celebrated above—expose the limit of any single-lever theory. Singapore has ~0.97 TFR despite near-universal state land ownership, livable HDB apartments, and parks; Hong Kong has ~0.8 TFR alongside Japan (1.2) and South Korea (0.72). Meanwhile, spacious, low-density developed countries like Finland and suburban America have also dropped well below replacement (~1.3–1.6), while ultra-dense Haredi neighborhoods like Bnei Brak maintain TFRs above 6 in small apartments, and secular Israelis—with smartphones, contraception, and modern urban careers—hold near replacement (~1.9–2.1).
 
-The causal chain: **George's rent extraction → sustainable housing costs → minimum-viable-unit development → density without spatial complexity → Universe 25 density signal → fertility suppression.**
+Taken together, those cases rule out both pure floor-space determinism and pure culture-only dismissal. Reproductive viability behaves as a **multiplicative stack**:
+
+1. **Material and housing feasibility** (the economic floor—what Brazil's lottery moved, and what agglomeration rent erodes).
+2. **A bounded competitive arena** (preventing runaway status and career oversink).
+3. **Active cultural and developmental transmission** of pro-natal norms (what Israel and Bnei Brak preserve, and what Robin Hanson warns modern monocultures lose).
+
+If any term drops near zero, the others cannot carry it alone. Singapore solved term 1 and left terms 2 and 3 exposed to a globalized meritocratic tournament.
+
+**What Calhoun's Experiments Actually Show**
+
+John B. Calhoun's rodent studies are commonly reduced to "crowded cages equal small apartments." That shorthand is too crude—and invites easy dismissal from cities like Bnei Brak or suburbs like Finland. Calhoun's own primary literature shows something sharper:
+
+- **Routing topology, not raw square footage.** Before Universe 25, Calhoun's four-pen rat studies held total floor space, food, and population constant and varied only how the four pens connected (`1 → 2 → 3 → 4`, with no direct link from 1 to 4). The end pens remained comparatively normal; the interior pens, forced into constant involuntary transit, collapsed into behavioral sinks. In the specification's terms, space operated as a **substrate/routing channel**, not a raw capacity variable.
+- **Competitive oversink and broken transmission.** In Universe 25, mice had unlimited food and zero predators, yet population collapsed well below physical capacity as distinct maladaptive phenotypes emerged—obsessively grooming "Beautiful Ones," hyper-aggressive territorial males, coalition killers, solitary diggers, and non-maternal females. One standard ethological read (consistent with Robert Sapolsky's work on chronic social stress suppressing reproductive physiology) is forced-interaction stress exhaustion. Our complementary mechanistic hypothesis (developed in Document 1) is **competitive-intensity overdrive**: when the perceived competitive landscape explodes, individuals oversink all their energy into tiny marginal adjustments of one preferred strategy, crowding out courtship, pair-bonding, and parenting. That produces a clean discriminating test: if chronic stress alone drove the collapse, pharmacologically blocking the stress response (e.g., anxiolytics or glucocorticoid antagonists) should rescue courtship and fertility under saturation; if strategy oversink and broken behavioral transmission are the core failure, blocking stress alone will not restore them.
+- **The irreversibility warning.** When Calhoun moved dysfunctional mice from Universe 25 into fresh, empty pens with abundant space and food, they still failed to mate or rear young. In social mammals, the courtship and maternal repertoire depends on early-life developmental transmission; in humans, it depends on cultural transmission. Once a cohort grows up inside a broken environment and never inherits the script, later material relief does not automatically recover it.
 
 **Cities as Historical Population Sinks**
 
-This is not a modern anomaly. Cities have always been net negative for population growth. Demographers call it the "urban penalty": at the beginning of the urban transition, deaths outnumber births in the urban sector; urban growth is driven initially by in-migration alone, not natural increase. Historically the constraint was mortality — the poor packed into tiny rooms and had children who died of disease, malnutrition, and violence. We solved that constraint. Now we have created conditions where reproduction doesn't begin. The constraint shifted from survival to space.
+Cities have always been net negative for population growth. Demographers call it the "urban penalty": historically, high urban mortality meant deaths outnumbered births, and cities grew only through rural in-migration. Modern medicine and sanitation removed the mortality constraint, but urban concentration shifted the binding constraint from survival to cost, competitive intensity, and weakened family transmission:
 
 | Historical urban | Modern urban |
 |---|---|
 | High mortality (disease, crowding) | Low mortality |
-| High fertility despite conditions | Low fertility *because* of conditions |
-| Children died | Children don't happen |
-| Constraint: survival | Constraint: space / cost / competition signal |
+| High fertility despite conditions | Low fertility alongside high opportunity and status costs |
+| Children died | Children are delayed or forgone |
+| Constraint: survival | Constraint: housing cost, competitive oversink, weak transmission |
 
-With 50%+ of global population in cities (heading toward 75%), this is civilizational-scale selection pressure — concentrating humanity into environments that signal "no room for offspring" to ancestral carrying-capacity sensors while providing unlimited calories and material comfort. The Universe 25 parallel is precise: unlimited food, insufficient space for normal social and reproductive behavior, population collapse despite material abundance.
+With over half the global population now urban (and digital networks recreating metropolitan comparison pools even inside low-density suburbs—visible in the sharp fertility inflection tracking 4G/smartphone adoption around 2008 in the West and 2013 across developing nations), the demographic headwind is structural.
 
-**The Irreversibility Warning**
+**What Georgist Land Policy Actually Solves (and What It Doesn't)**
 
-Calhoun's experiments include a finding that rarely gets cited. Before Universe 25 collapsed entirely, he removed Beautiful Ones and other dysfunctional mice to fresh environments — empty universes with abundant space and resources. They did not recover. The behavioral repertoire for courtship, maternal care, territorial establishment, and social organization was never developed; the damage was developmental, not situational. Mice raised under behavioral sink conditions could not perform reproductive and cooperative behaviors even when given optimal conditions.
+Land value taxation solves **term 1 of the stack**, not the whole stack. Capturing the agglomeration premium for public benefit eliminates speculative land hoarding, lowers the land-cost barrier to entry for young families, and funds civic infrastructure without taxing productive labor.
 
-The implication for human populations: if generations are raised under housing conditions that persistently signal "no room for offspring," developmental windows close. Even if housing becomes available later, the capacity to use it may not be recoverable. Policy that restricts housing may not merely delay family formation — it may permanently prevent it by allowing critical developmental windows to close.
-
-**The Georgist Solution**
-
-Land value taxation breaks this chain at the first link. By capturing the agglomeration premium for public benefit rather than private rent, it removes the incentive to build minimum-viable-unit housing. When landowners pay full land value tax, the incentive shifts from "maximize rentable units per hectare of land" toward "maximize the value of the community" — because only a community people actually want to live in commands the rent that funds the tax. Spatial complexity that keeps the biological density sensor reading "frontier" rather than "saturation" becomes economically rational.
-
-Singapore's implementation illustrates this. Near-universal state land ownership with 99-year leaseholds means the agglomeration premium flows to the public rather than private landowners — and Singapore has among the highest housing quality and most livable density in the world. The Georgist correction is not an abstract redistribution argument; it is the specific mechanism through which land policy determines whether cities concentrate people into human-scale environments or into behavioral sinks.
+Precision on urban economics matters here: full LVT does *not* automatically stop developers from building small, high-density units—in fact, taxing unimproved land value encourages *higher* revenue-bearing development per hectare to cover the land tax. Converting captured land value into family-usable housing and livable neighborhoods requires pairing LVT with explicit public-realm investment and family-oriented housing policy, as Singapore did with HDB estates and parks. Singapore proves that Georgist land capture can deliver extraordinary housing quality and fiscal health at high density—and simultaneously proves that land reform alone cannot offset unbounded competitive oversink or eroded cultural transmission. It is a necessary economic floor, paired with the spatial, informational, and cultural-membrane mechanisms in Section 6.
 
 ### 5.2 Elinor Ostrom — Commons Governance
 
@@ -2850,25 +2858,30 @@ The tradeoff is real. Communities that over-specify or set friction too high wil
 
 Cultural Charter interacts with Lifecycle Management—charters themselves should have review cycles to assess whether friction levels remain appropriate. It interacts with Continuous Alignment—ongoing member input on whether charter reflects actual community values. It interacts with Memory and Truth mechanisms—charter history is a form of institutional memory that enables accountability across time.
 
-### 6.18 Spatial Design as Density-Sensor Infrastructure
+### 6.18 Spatial Routing and Competitive-Arena Membranes
 
-The Land Value Tax section develops the theoretical basis: rent extraction drives minimum-viable-unit development, which triggers the biological density sensor, which suppresses fertility. The causal chain runs from land economics to reproductive biology. This section addresses the design parameters — what spatial variables actually modulate the density signal.
+The Land Value Tax section argues that reproductive viability is a multiplicative stack: economic and housing feasibility, a bounded competitive arena, and intact cultural transmission. Physical space is not a standalone capacity variable that determines fertility by itself—Bnei Brak maintains high fertility in dense apartments while spacious suburbs in Finland and the United States sit well below replacement. Space is one **substrate channel** among several: it shapes how people are routed into contact, whether family life is logistically frictionless or punished, and whether neighborhood-scale community can form at all.
 
-This is not a metaphor. It is a design parameter.
+**Why routing matters more than raw square footage:**
 
-**The design principle: density without competitive saturation requires spatial complexity.** You can stack people vertically. You can have large populations in the same footprint. Density per se is not the problem. The problem is density *without spatial complexity* — without enough defensible private territory per individual that the biological sensor reads "I have space" rather than "I'm surrounded by competitors."
+Two empirical findings illustrate the mechanism cleanly, holding physical capacity constant:
 
-The concrete variables:
-- **Shared green space and parks** provide territory that feels expansive without requiring low density. They give the sensor "frontier" reads — open space, voluntary encounters, room to move — even in high-density urban cores.
-- **Spacious private rooms** with acoustic isolation and visual privacy give "defensible territory" reads. The sensor needs to register that your space is *yours* — that competitors cannot observe you or intrude without your consent.
-- **Private outdoor space** — balconies, courtyards, rooftop gardens — provides boundary signals. Territory that extends beyond the interior wall.
-- **Acoustic isolation** matters independently of visual privacy. Involuntary exposure to neighbors' sounds registers as density even behind closed doors.
+- **Calhoun's four-pen topology (rats):** With identical total floor space, food, and population, pens connected in a forced-transit line (`1 → 2 → 3 → 4`) produced normal social organization at the ends and behavioral collapse in the interior transit pens. Topology—whether encounters are voluntary or forced—changed the social outcome at constant density.
+- **Roger Hart's roaming-radius study (humans):** Hart mapped children's unsupervised outdoor play zones in a Vermont town in the mid-1970s and remapped the same town roughly forty years later. Same town, same demographics, same low crime rate—yet children's independent roaming radius had nearly vanished (matching national US findings that unstructured outdoor play for ages 6–17 fell by half even as crime against children fell). When safe, routed public space for children disappears, raising kids shifts from a neighborhood-supported norm into an exhausting, high-supervision private burden.
 
-The design goal is not square footage per se but **signal management**: ensuring that the density sensor reads "I have space, I have territory, encounters with competitors are voluntary" rather than "I am surrounded, I cannot retreat, every interaction is involuntary."
+**Design levers for physical jurisdictions:**
 
-**The policy implication:** Unit sizes, acoustic isolation, visual privacy, access to shared green space — these are not amenities or luxury goods. They are **signal inputs to the density sensor**, and the density sensor drives competitive intensity calibration, which drives fertility. Get the spatial design wrong and you trigger the competitive saturation cascade regardless of how wealthy, safe, or materially abundant the society is. Get it right and you can house large populations in the same footprint while the sensor reads "frontier."
+Unlike the protocol mechanisms earlier in Section 6, spatial design is a **physical-jurisdiction and urban-planning lever** rather than software enforced on-platform. For communities and network-state jurisdictions designing physical environments, the goal is family-compatible spatial routing that lowers daily friction and supports Dunbar-scale belonging:
 
-This connects directly to land value taxation, which enables exactly this kind of spatial design by preventing the land speculation that drives minimum-viable-unit-size development. When landowners must pay full land value tax, the incentive shifts from "maximize rentable square footage per unit of land" (which produces tiny apartments) to "maximize the value of the community" (which requires spatial complexity that attracts residents). Georgist land policy and density-sensor-aware urban design are complementary mechanisms.
+- **Family-sized floor plans and acoustic privacy:** Housing stock built around multi-bedroom units, sound isolation, and private outdoor margins (courtyards, balconies) rather than speculative studio-only blocks lowers the marginal cost of adding children (echoing the Brazil housing-lottery evidence in §5.1).
+- **Safe, legible neighborhood commons:** Car-calmed streets, shared courtyards, plazas, and accessible parks restore the routed public space where children can roam and parents share informal supervision.
+- **Voluntary encounter geometry:** Separating private domestic retreat from lively civic commons lets dense neighborhoods feel cohesive without constant involuntary intrusion.
+
+**The necessary complement—informational and cultural membranes:**
+
+Physical spatial design alone cannot bound the competitive arena in a connected world. A family in a large suburban house can still inhabit an unbounded global comparison pool through social media, dating markets, and national credential tournaments (reflected in the post-2008 Western and post-2013 developing-world fertility kinks). Singapore pairs livable Georgist housing and parks with a hyper-competitive global meritocracy and sits near 0.97 TFR; Israel combines smartphones and modern urbanization with strong pro-natal norms and community support and holds near or above replacement.
+
+Physical routing therefore has to work alongside **informational and cultural membranes**—self-curated attention environments (§6.16), durable cultural charters (§6.17), and Dunbar-bounded local communities (§6.9.3)—and be backed by public finance that captures land value (§5.1) to fund family-oriented urban infrastructure rather than expecting LVT alone to produce it automatically.
 
 ---
 
@@ -2910,7 +2923,7 @@ The recurrence across radically different political systems — republic, empire
 
 **Connection to other mechanisms:**
 
-This mechanism works in conjunction with spatial design as density-sensor infrastructure — correcting the incentive structure while simultaneously triggering the biological density sensor through anti-natal housing design would undermine both levers. It also connects to long-horizon alignment: politicians with short electoral horizons have no incentive to address demographic decline whose consequences appear on 30-year timescales. Long-horizon alignment is a prerequisite for natalist policy to survive the political cycle.
+This mechanism works in conjunction with spatial routing and competitive-arena membranes (§6.18) and land value capture (§5.1) — correcting the fiscal externality while leaving family housing unaffordable and competitive arenas unbounded would undermine all three levers. It also connects to long-horizon alignment: politicians with short electoral horizons have no incentive to address demographic decline whose consequences appear on 30-year timescales. Long-horizon alignment is a prerequisite for natalist policy to survive the political cycle.
 
 ---
 
