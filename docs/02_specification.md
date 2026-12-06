@@ -144,9 +144,7 @@ The failure mode is clear: when the replication machinery degrades — when rabb
 
 **The Four Axes of Coordination**
 
-Intelligence requires signals. Without signals, there is no intelligence—only raw selection pressure where you die to learn. Evolution's shortcut: instead of computing reality from first principles (metabolically expensive, often fatal), build sensors that detect correlates of fitness-relevant outcomes. We are playing telephone with reality—always operating on samples and proxies, never the territory directly. A signal is any environmental variable with predictive utility—information that lets an agent update behavior *before* terminal feedback. This is the fundamental constraint: intelligence operates against signals, not reality. Signaling infrastructure is therefore load-bearing for civilization.
-
-Coordination depends on four independent variables:
+Because intelligence operates on signals rather than on territory directly, coordination depends on four independent variables:
 
 - **Capacity (the territory):** The actual reality—resources, incentives, physical constraints. Ground truth. What *would* be optimal if agents could perceive it directly.
 - **Signals:** Observable samples of capacity—a slice of reality that can be read. Actions directly witnessed, effects left in the environment, properties that can be measured. Incentives live in capacity, but they also shape signaling: who has incentive to signal what, whether truth or fraud pays, what gets selected for transmission. The signal layer has its own incentive structure layered on top of the capacity it samples. When a court fails to punish an elite, observers read defection-pays. When inequality grows, observers read extraction-wins. When a window stays broken, observers read enforcement-failed. Signals correlate (or once correlated) with fitness-relevant outcomes; they can be accurate, fraudulent, or decoupled (once-valid correlates that no longer predict). This is why hyper-novelty breaks coordination: the signal is still received, but the correlation with capacity has degraded.
@@ -288,11 +286,7 @@ Signals coordinate capacity; they are not capacity itself. A high-SNR signal env
 
 **Self-capacity perception is also a signal.** An agent's perception of their own capacity is itself a signal channel, subject to the same distortions as any other. Whether an agent acts at all depends on their self-model—and that self-model can be inflated, suppressed, or corrupted.
 
-Most of this document focuses on signal failure because that's the dominant pathology of modern developed societies—we have unprecedented capacity (technology, wealth, educated populations) but degraded coordination. But signal repair alone cannot save a system that has depleted its underlying capacity. The framework addresses one axis; reality has two.
-
-If the signaling hypothesis holds, then signals are what **coordinate emergent selves** and **drive intelligence at all scales**—from organelle to cell to tissue to organ to organism to individual to team to institution to civilization. The same principle would operate fractally. This is the framework's core conjecture, not established fact. Without signals, there is no "institution"—just a collection of uncoordinated individuals. The signal is what makes the emergent self possible. Levin's insight: the "self" is defined by the boundary of what can coordinate. Signals define that boundary.
-
-**Reality provides challenges.** If the hypothesis holds, signals determine whether emergent selves can coordinate responses. A high-SNR society responds to droughts, wars, and shocks. A low-SNR society fails to respond even when solutions are known—because whatever constitutes civilizational intelligence has gone dark, even as individual intelligence persists. This would explain why smart individuals cannot save a failing civilization: their intelligence is intact, but collective coordination has degraded.
+Most of this document focuses on signal failure because that's the dominant pathology of modern developed societies—we have unprecedented capacity (technology, wealth, educated populations) but degraded coordination. Signal repair alone cannot save a system that has depleted its underlying capacity; the framework addresses one axis, and reality has two. When the signaling substrate holds, a society responds to droughts, wars, and shocks. When it fails, collective coordination goes dark even while individual intelligence remains intact—which is why smart individuals cannot save a failing institution on their own.
 
 **Signal Failure Modes**
 
@@ -333,7 +327,7 @@ A cell cannot "see" the organism's overall plan. It responds to local chemical g
 
 **Selection Operates at Every Level**
 
-**The recurring demotion.** This claim will meet resistance, and it's worth noticing why. Humans have a persistent habit of assuming they are the fundamental unit — and every major intellectual revolution has been a demotion from that assumption. Copernicus: Earth isn't the center. Darwin: humans aren't separate from animals. Freud: you don't control your own mind. Each was resisted for generations by the same psychological mechanism: "but I *feel* like the fundamental unit." Dawkins made the next move — demoting the individual to a vehicle for genes — but then re-committed the same error one level down, treating the gene as the new irreducible center. Levin completes the sequence: there is no fundamental unit. We are not things but patterns — "temporarily persisting, self-reinforcing dynamic patterns" maintained across substrate replacement. It's patterns all the way down, and all the way up. The resistance the reader may feel to what follows is the same resistance that greeted Copernicus.
+**The recurring demotion.** Modern thought tends to treat one scale as the fundamental unit—usually the individual, or one level down, the gene. The intellectual history runs in the opposite direction: Copernicus displaced Earth from the center; Darwin placed humans inside the animal lineage; Freud showed conscious intention isn't the sole author of action; Dawkins demoted the individual to a vehicle for genes—and then re-committed the same move one level down, treating the gene as the irreducible center. Levin's framing completes the sequence: there is no single fundamental unit. Living and social systems are "temporarily persisting, self-reinforcing dynamic patterns" maintained across substrate replacement—patterns all the way down, and all the way up.
 
 Competency exists at every scale—and so does selection. Cells face selection pressure. Individuals face selection pressure. Groups, institutions, and civilizations face selection pressure. What's optimal at one level may conflict with what's optimal at another.
 
@@ -347,7 +341,7 @@ The pattern generalizes: property rights (individual might benefit from theft; s
 
 **Multiple mechanisms, same level:** Selection doesn't just operate across levels—multiple mechanisms operate simultaneously at the same level. Some orthogonal, some interdependent, often contradictory, all selecting at once. Reality is messy.
 
-The history of biology illustrates this. For decades, DNA-centrism dominated—the "selfish gene" as master explanation. DNA was legible; we could sequence it, manipulate it, read the code. So we assumed it was THE signal carrying inheritance. But Denis Noble and others have shown: epigenetic markers, cell membrane states, cytoplasmic factors—all carry heritable information. Planaria can have their DNA altered dramatically and regenerate fine; the other mechanisms compensate. The promise of gene therapy revolutionizing medicine hasn't materialized—except for single-gene disorders. Meanwhile, peptide medicine—which is effectively signaling medicine—has proven far more productive, though chronically underfunded. DNA wasn't the explanation; it was *a* signal we happened to have tools to read.
+The history of biology illustrates this. For decades, DNA-centrism dominated—the "selfish gene" as master explanation. DNA was legible; we could sequence it, manipulate it, read the code. So we assumed it was *the* signal carrying inheritance. Yet Denis Noble and others have shown that epigenetic markers, cell membrane states, bioelectric patterns, and cytoplasmic factors all carry heritable organizing information. Planaria can have their genomes altered dramatically and still regenerate intact body plans because those other channels compensate. DNA wasn't the sole explanation; it was the signal we happened to have tools to read.
 
 **The meta-point:** We give undue explanatory power to legible components—not because they're more important, but because we can see them. DNA, written records, measurable metrics, explicit rules. The illegible components (epigenetics, oral tradition, tacit knowledge, informal norms) do equally important work but escape our models. This is legibility bias applied to science itself: our theories of complex systems are systematically biased toward what we can read.
 
@@ -394,62 +388,20 @@ This isn't moral failure. It's a **coordination failure driven by signal collaps
 
 In this state, the institutional commons is not a resource to be managed but **a host to be consumed**. Agents overgraze not from greed but because **their light cone has shrunk below the scale where the commons is visible**. They cannot perceive the tragedy because the pasture itself has disappeared from their perceptual field.
 
-**Why Institutions Become Cancerous**
-
-Document 1 diagnosed multiple failure modes—elite overproduction, regulatory capture, institutional bloat, barrier removal. The Levin framework reveals these are all manifestations of the same underlying mechanism: **signaling pathways that once aligned individual and institutional success have been corrupted**.
-
-Status extraction is social metastasis. When any group can extract competitive advantage while externalizing costs to the institutional commons, they will—not from malice, but because their cognitive horizon has shrunk below the scale where institutional health is perceptible. Elite men did this through rentier extraction. Women entering saturated institutions did this through barrier removal. Identity coalitions do this through DEI mandates. Bureaucrats do this through empire-building.
-
-The pattern is universal: **What we call institutional dysfunction is social cancer—cells that have lost the signal connecting their success to the organ's function.**
-
-**The Multiscale Coordination Challenge**
-
-Current institutions are failing because their coordination signaling—accountability, truth-selection, merit—has been corrupted. This has triggered social cancer: institutions that proliferate without function, individuals who extract value while externalizing costs, organs that metastasize at the organism's expense.
-
-The metacrisis is this: **Our technological complexity has expanded the "body" (civilization) beyond the reach of our current "medieval" signaling systems**. We're running 18th-century coordination software on 21st-century complexity. The bioelectric gradients that once aligned individual and civilizational success no longer reach. Cognitive horizons have collapsed. We're a multicellular organism whose cells have forgotten they're part of a body.
-
-This isn't a policy error. It's a **cybernetic collapse into single-cell competition**.
-
-**Societies are evolutionary systems.** They go through life cycles—Polybius's anacyclosis, Turchin's secular cycles, rise and collapse. Institutions mutate, face selection pressure, and either adapt or die. The 1971 convergence was an environmental shift that changed the fitness landscape. Current institutional failures are ongoing selection events happening in real time.
-
-Francis Fukuyama's "End of History" (1989) was spectacularly wrong. Liberal democracy didn't represent evolution's final form—it was just the current local optimum given post-Cold War conditions. The environment kept changing (globalization, digital technology, demographic shifts, climate pressure), and the fitness landscape shifted beneath us. We're living IN history, experiencing evolutionary forces, watching institutions that can't adapt begin to collapse.
-
-**The question isn't "should we introduce evolution to governance?" Evolution is already operating**—we're just experiencing it as crisis rather than progress. The question is: can we make evolutionary search intentional instead of catastrophic? Can we vary, select, and retain through measurement and experimentation rather than war and collapse?
-
 **Governance as Social Bioelectricity**
 
-This reframes the entire governance design challenge. You don't need a "master planner" cell to build a heart. Levin's work demonstrates you can change an organism's morphology by altering bioelectric gradients—the coordination software—without changing DNA. The right architectural constraints make it impossible for cells not to coordinate.
+This reframes the governance problem. You don't need a "master planner" cell to build a heart. Levin's work shows you can alter an organism's morphology by changing its bioelectric gradients—the coordination software—without rewriting DNA.
 
-Governance mechanisms aren't about commanding cooperation or making people "better." They are about designing the **bioelectric gradients of society**—the signaling architecture that expands or shrinks cognitive horizons:
+Governance mechanisms play the same role at civilizational scale. They aren't tools for commanding cooperation or lecturing people into virtue; they are the **signaling substrate** that expands or shrinks cognitive horizons, while **incentives** are the potential gradients carried through that substrate:
 
-- **Accountability mechanisms** are voltage gradients forcing coordination toward institutional goals
-- **Skin in the game** prevents epistemic shrinkage by coupling individual success to institutional health
-- **Transparency and measurement** expand light cones so individuals perceive institutional-level consequences
-- **Feedback loops** provide the signal that local optimization must serve global function
+- **Accountability mechanisms** couple individual payoff to institutional function
+- **Skin in the game** prevents epistemic shrinkage by exposing decision-makers to the outcomes they produce
+- **Transparency and measurement** extend light cones so institutional-level consequences stay legible
+- **Feedback loops** keep local optimization aligned with global function
 
-When these signals are strong, individuals naturally optimize for institutional health because that's where their own success lives. When these signals decay, cognitive horizons collapse, and you get social cancer.
+When the substrate degrades under complexity, the signal doesn't disappear—its **signal-to-noise ratio (SNR)** collapses. The global incentive gradient disappears into noise, leaving only the **local gradient**—atomized competition, status extraction, and rent-seeking—visible to follow. This is why moral appeals fail: you cannot educate someone into perceiving a gradient their environment has buried in noise. The "self-made myth" operates at the level of mechanism here too—elites follow the local gradient not from innate malice, but because the global gradient coupling them to the host society has gone illegible. The intervention is architectural alignment, not moral reform: upgrade the signaling substrate so the global gradient becomes legible again.
 
-**The critical distinction:** When the substrate degrades under complexity, the signal doesn't disappear—it becomes noise. Individuals can no longer extract coherence from the institutional environment. The signaling substrate is still broadcasting, but the signal-to-noise ratio has degraded to the point where coordination information becomes indistinguishable from noise. This is why moral appeals fail: you cannot "educate" someone into perceiving a signal their cognitive hardware can no longer resolve. The solution isn't louder sermons—it's a higher-fidelity substrate.
-
-**The Requirement: Architectural Alignment, Not Moral Reform**
-
-The requirement for functional governance isn't better people or more virtuous leaders. It's **architectural constraints that make institutional health necessary for individual success**. We need to design social bioelectricity—signaling mechanisms that expand cognitive horizons so that local intelligence contributes to global function.
-
-This is why governance design benefits from evolutionary and cybernetic thinking. The question isn't "what's the optimal policy?" but "**what architectural constraints align self-interest across scales?**"
-
-The mechanisms in this document and Document 3 (continuous approval polling, skin in the game, transparency requirements, accountability linkages) aren't political reforms. They're the **bioelectric gradients required to re-coordinate cells into organs**—to expand cognitive horizons from individual to institutional to civilizational scale.
-
-We're not trying to make people cooperate through persuasion or moral transformation. We're designing the signaling architecture where **cooperation is the only path to local optimization.**
-
-**Signaling as Conductor, Incentives as Gradients**
-
-Governance and culture function as the **signaling substrate**—the conductor through which civilizational information flows. The signals passing through that conductor (accountability data, reputation, price signals, feedback loops) are the social equivalent of Levin's bioelectricity. **Incentives** are the potential gradients created by that information—the "slope" that makes it more profitable for an individual to do X instead of Y.
-
-In a high-coherence system, high-fidelity signaling allows the individual to perceive the **global incentive gradient**: they slide toward actions that benefit the institution because those actions clearly benefit themselves. "Coherence" just means this coupling is tight—that optimizing for yourself *is* optimizing for the institution.
-
-The "Social Cancer" diagnosed in Document 1 occurs when the **Signal-to-Noise Ratio (SNR)** collapses. When complexity severs the link between contribution and reward—when hard work is captured by rent-seekers, when competence is ignored in favor of tribal signaling, when the "standard of care" is safer than actual sensemaking—the global gradient becomes invisible. Individuals are left following only the **local incentive gradient**—atomized competition and extraction—because it's the only "slope" still legible in the noise. Their incentives haven't changed; their *perception* of the gradient has shrunk.
-
-This is the "self-made myth" at the level of mechanism: it's not that elites choose ingratitude, but that the substrate has degraded until the global gradient pointing toward mutual integration is invisible. They follow the local gradient because it's the only one they can see. We do not need to "change human nature"; we need to upgrade the **signaling substrate** so that the global gradient is once again legible to the individual.
+This is the metacrisis in one line: **our technological complexity has expanded civilization beyond the reach of 18th-century coordination signals.** Francis Fukuyama's "End of History" treated post-Cold War liberal democracy as a final form, when it was only a local optimum for one fitness landscape; as globalization, digital networks, and complexity shifted the landscape beneath it, the old signaling substrate stopped reaching the whole body. The mechanisms in this document and Document 3 aren't ideological reforms—they are an attempt to restore that signaling reach.
 
 **The Opacity-Extraction Feedback Loop**
 
@@ -477,7 +429,7 @@ This is Levin's cancer at the epistemic scale. Cancer doesn't destroy cells—it
 
 Standard economic models of the "Rational Agent" fail because they treat rationality as a fixed individual trait. Levin's multiscale competency reveals that **rationality is a function of the Light Cone.**
 
-What is "rational" for a cell is catastrophic for the organ; what is "rational" for an atomized individual is "Social Cancer" for the civilization. The "Invisible Hand" only produces coordination when the **Trust-Voltage** is high enough to expand the individual's light cone to the scale of the institution. When the signaling substrate fails, rationality doesn't disappear—it **shrinks**. Individuals revert to the ancestral "Narrowing BIOS" because, in a noisy environment, optimizing for the self is the only signal that remains legible.
+What is "rational" for a cell is catastrophic for the organ; what is "rational" for an atomized individual is "Social Cancer" for the civilization. The "Invisible Hand" only produces coordination when **signaling fidelity** is high enough to expand the individual's light cone to the scale of the institution. When the signaling substrate fails, rationality doesn't disappear—it **shrinks**. Individuals revert to narrow, local optimization because, in a noisy environment, optimizing for the immediate self is the only signal that remains legible.
 
 This is the refutation of *Homo Economicus*: people aren't "innately selfish" or "innately cooperative"—they are **dynamically rational agents** who scale their behavior to match the quality of the signaling substrate. "Greed" is just rationality with a shrunken light cone. We do not need "more rational" agents; we need a **substrate upgrade** that makes coordination rational again at scale.
 
@@ -499,11 +451,11 @@ Cells, organs, individuals, and institutions are not passive vehicles; they are 
 
 **The Biomechanistic Dialectic: Memes are Real**
 
-This is not a theory of biological determinism. While we identify biological constraints—the density sensor, the competitive BIOS, the light cone—these are not "destiny." They are the **hardware parameters** of the species. Civilization is a **memetic achievement**: a collection of cultural technologies (memes) designed to override the ancestral purge program and maintain a high-trust coordination field.
+This is not a theory of biological determinism. Biological constraints—perceptual limits, Dunbar ceilings, bounded light cones—are not destiny; they are the **hardware parameters** of the species. Civilization is a **memetic achievement**: a stack of cultural and institutional technologies designed to sustain wide-radius cooperation on top of that hardware.
 
 The relationship is a **dialectic**:
-- **Hardware Constrains Software:** You cannot wish away the biological density sensor or the limits of the light cone with ideology. Any memetic protocol that ignores these constraints will eventually trigger the BIOS reversion (Social Cancer).
-- **Software Channels Hardware:** Memetic technologies (monasticism, markets, law, digital platforms) build the signaling substrate that keeps the biological sensor convinced we are on a frontier—making cooperation rational and morality adaptive.
+- **Hardware Constrains Software:** You cannot wish away perceptual limits or bounded light cones with ideology. Any protocol that ignores these constraints eventually triggers reversion to local competition (Social Cancer).
+- **Software Channels Hardware:** Cultural and institutional technologies (monasticism, markets, law, digital platforms) build the signaling substrate that keeps wide-scale cooperation rational and legible.
 
 The Cistercians prove that memes are real and consequential: their management protocol changed the history of a continent. We are not *tabula rasa*, nor are we "lumbering robots." We are the species that **builds the software that manages its own hardware**. The metacrisis is a memetic failure—the 12th-century coordination software has finally crashed on 21st-century hardware complexity.
 
@@ -524,9 +476,9 @@ This calibration is what Bourdieu called the *habitus*: the internalization of s
 
 Governance reform must provide sustained signal repair to recalibrate these thresholds across generations. You cannot lecture someone into expanding their radius. You must change the substrate so that wider cooperation actually pays off.
 
-### 3.1b Concentric Selves: Eusociality and the Expandable Boundary of Identity
+### 3.1b Concentric Selves: Multiscale Identity, Boundaries, and Intermediate Institutions
 
-The cooperation radius describes behavior—how far out cooperation extends. But there is a deeper phenomenon underneath: **the boundary of self is not fixed.** What you experience as "me" is a variable, not a constant.
+The cooperation radius describes behavior—how far out cooperation extends. Underneath it sits a deeper structural claim: **the boundary of the self is not fixed.** What follows traces that insight from its biological proof of concept (concentric identity and major transitions) directly into its legal and political-economic consequences: how a part reasons under uncertainty, why membership boundaries are constitutive in associational law and borders, how within-group and between-group selection govern elites, why asymmetric exit breaks that governor, and why plural intermediate institutions are what have historically protected individuals inside a polity.
 
 To see why, start at the bottom. What exists, physically, are waves propagating through media—electromagnetic fields, pressure gradients, chemical diffusion, electrical potential. From these waves, varyingly stable *patterns* emerge: atoms, molecules, crystals, lipid membranes. Most patterns are transient. Some are stable enough to persist. And a few, eventually, stumble onto the trick of *self-propagation*—patterns that actively maintain and copy themselves. Life.
 
@@ -587,6 +539,8 @@ The dominant frame in the humanities and in much of public discourse reduces soc
 The irony is worth naming, because it insulates the criticism from the obvious rebuttal. Postmodernism's founding move was incredulity toward metanarratives; its applied descendant is a single metanarrative applied without remainder. Foucault's own account of power was explicitly capillary, productive, and diffuse—not a possession of one class wielded against another. The popular form inverts its own sources.
 
 **The consequence is the one this document keeps returning to.** A society that can perceive only one axis of power loses the ability to see coordination that does not fit it—which includes nearly all of the coordination actually running the system, and specifically the kind documented in Document 1. Epistemic shrinkage in a cell produces cancer. In a civilization's analytic apparatus it produces a population fluent in naming one form of power and blind to every other, while the forms it cannot name operate unopposed.
+
+#### Associational and Political Boundaries
 
 **A corollary about boundaries, which the law has been quietly testing.** If a self is defined by the boundary of what its parts can coordinate on, then an entity's capacity to determine its own membership is not incidental to its existence—it is constitutive of it. A membrane that admits everything is not a membrane, and what it fails to bound is not a cell. The same holds upward: an association that cannot decide who belongs has no boundary, and an entity without a boundary is a crowd rather than a self.
 
@@ -3056,7 +3010,7 @@ The overcorrection: having discovered that intensive kinship wasn't necessary, m
 
 **Variation Protection:** Regardless of community-level tuning, systems must preserve minimum individual rights: ability to dissent, ability to exit, ability to propose alternatives. No tuning may eliminate the capacity for individual variation—the mutation engine that enables adaptation.
 
-**Signaling Capacity:** Communities that choose high-community or high-transcendence tunings (high "trust-voltage") must maintain proportional signaling infrastructure. Trust cannot exist without high-quality signals. Attempting to tune for tight community cohesion without corresponding accountability mechanisms leads to corruption and opacity, not coordination. You cannot increase trust-voltage without increasing signaling capacity.
+**Signaling Capacity:** Communities that choose high-community or high-transcendence tunings (high mutual trust and cohesion) must maintain proportional signaling infrastructure. Trust cannot exist without high-quality signals. Attempting to tune for tight community cohesion without corresponding accountability mechanisms leads to corruption and opacity, not coordination. You cannot sustain tighter cohesion without increasing signaling capacity.
 
 **Measurement:** Systems should measure outcomes on all three axes (individual wellbeing, community cohesion, transcendent participation) to provide feedback on whether current tuning achieves intended balance. Without measurement, tuning is blind.
 
