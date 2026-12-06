@@ -12,13 +12,21 @@ The strategy: put the simplest version of cooperation software in people's hands
 
 The goal is not to replace existing institutions overnight. It's to prove that alternate paths exist—and to expose enough people to them that apathy gives way to demand. You can't want what you can't imagine. The MVP makes cooperation imaginable.
 
+### Why Software—Not Technocracy, and Not Another DAO
+
+Two immediate objections deserve a direct answer before the architecture begins.
+
+**First: software is not technocracy.** People rightly fear technocrats running society. Technocracy uses complexity and models to *centralize* discretion—experts behind opaque dashboards telling everyone else that the machinery is too complicated to question. Civic software does the opposite. Without software, any governance rule more capable than "vote yes or no every four years" immediately turns into paperwork, clerical bureaucracies, and capture—leaving citizens with nothing left to do except throw ideological stones at each other. Software is the first medium that can absorb mechanical complexity (automatic sunsets, verifiable voting floors, persistence-linked incentives, tickrate batching, auditable rule variance) without spawning an administrative class, and present a computationally kind interface that an ordinary person can navigate in fifteen minutes a quarter.
+
+**Second: why this is not just another failed DAO.** Most first-generation DAOs collapsed on a single structural error: they ran governance at continuous, 24/7 machine speed. Surprise weekend votes, endless Discord threads, and Wikipedia-style wars of attrition hand control to whichever faction is the most obsessive, full-time, or automated—normal people with jobs and families are simply tickrate-blind to the fight. The deliberate design bet here is to **slow governance down** to a predictable, human-scale tickrate (batched decision windows, priced proposals, and sunsets where apathy shrinks scope rather than handing power to an active minority), while giving leaders bounded **Act→Ratify** discretion when genuine crises move faster than the governance clock. Software is used to restore human pace and legible limits, not to accelerate politics past human bandwidth.
+
 ---
 
 ## Document Overview
 
 **Document 1 (The Diagnosis)** explained the convergent crisis: elite overproduction, institutional sclerosis, competition saturation, epistemic fragmentation, and why reform attempts fail.
 
-**Document 2 (The Specification)** defined the requirements: design frameworks from evolutionary biology and systems theory, plus 11 principles any functional cooperative society must satisfy.
+**Document 2 (The Specification)** defined the requirements: design frameworks from evolutionary biology and systems theory, plus the core principles any functional cooperative society must satisfy.
 
 **Document 3 (The Mechanisms)** explored the design space: the catalog of governance primitives now possible through smart contracts and cryptographic infrastructure.
 
