@@ -720,7 +720,7 @@ Digital systems enable instant, continuous operation by default—votes could re
 
 Governance tickrate mechanisms add temporal structure on top of this instant capability, batching inputs into discrete cycles with accumulation and resolution phases. This is not a technical limitation but a deliberate design choice: constraining speed to enable coordination at human scale.
 
-**Design connection:** As established in the requirements for scale-free cooperation, tickrate serves as a regulatory lever preventing extraction through speed and exhaustion through constant engagement. The mechanisms described here operationalize those principles.
+**Design connection:** As established in the requirements for scale-free cooperation—and derived from the temporal integration-window model in Document 2's Postscript (*On Observation and the Nature of Coordination*)—discrete tickrates are how complex systems turn continuous N² subsystem noise into a unified decision workspace. Human consciousness integrates experience on a ~40–100ms window; plants coordinate over hours and days; entities operating on mismatched tickrates go mutually blind. Digital governance platforms (continuous DAOs, Wikipedia edit streams, 24/7 feeds) run at millisecond frequency while human deliberation runs on days and weeks. Governance tickrate deliberately builds a collective integration window at human frequency so speed and constant-monitoring endurance stop overpowering judgment.
 
 #### 6.4.1 The Core Mechanism: Temporal Batching
 
@@ -783,6 +783,20 @@ Temporal batching affects how other governance mechanisms operate:
 **Subsidiarity and jurisdiction:** When proposals attract engagement from multiple jurisdictions, the platform can detect this during the accumulation phase and suggest escalation before the resolution boundary. This allows proper routing without interrupting mid-window or forcing premature escalation.
 
 **Why this matters:** Temporal structure is not just a feature of voting—it's architectural. Every state change in the system respects window boundaries. This creates predictability, prevents mid-process gaming, and ensures all mechanisms operate in sync rather than creating race conditions or inconsistent states.
+
+#### 6.4.5 What Tickrate Solves—and What It Hands Off (The DAO Skeptic's Test)
+
+First-generation DAOs gave governance engineering a bad name, and skeptics are right to ask why slowing the clock changes the outcome. No single mechanism stops every failure mode; governance works as a **spanning set** where each primitive closes a specific attack surface and hands the rest off cleanly.
+
+**What Governance Tickrate directly stops:**
+- **Timing and flash attacks:** Fixed accumulation boundaries eliminate 3am proposal ambushes, flash-loan governance spikes, and strategic vote-rushing.
+- **Wikipedia-style proof-of-exhaustion:** Capping decision cadence breaks the linear conversion of obsessive 24/7 monitoring into permanent control.
+- **Unbounded attention cost:** Ordinary participants check in once per window boundary instead of living on forums continuously.
+
+**What slowing down *alone* does not stop—and which primitives handle it:**
+- **Rational ignorance and voter apathy:** Even on a calm quarterly tick, reading fifteen technical proposals takes hours while an individual vote rarely swings the outcome. Tickrate reduces monitoring burden; **Dunbar-bounded cellular delegation (§6.9.3)** and **asymmetric citizen kill-switches** handle rational ignorance so ordinary members delegate locally or veto clear failures rather than studying every bill.
+- **Patient, full-time coalitions:** Slowing the clock defeats *speed* attacks, not patient insiders who use a quiet ninety-day window to trade favors off-chain and whip votes before the boundary. That surface is covered by **automatic sunsets** (making apathy shrink the institution rather than hand it to insiders), **long-horizon persistence pay (§6.5)**, **anti-capture splits (§6.12)**, and **graph-distance rule-application audits (§6.8A)**.
+- **Mercenary token treasuries:** Many early DAOs failed because they governed speculative 1-token-1-vote slush funds with costless exit and no real community underneath. Slowing down a speculative treasury still leaves a speculative treasury; durable governance requires **real-stakes commitments, exit/membership membranes, and stranger-proven valuation** alongside temporal batching.
 
 ---
 
@@ -3001,7 +3015,7 @@ If religious belief were purely cultural accident, you'd expect patchy distribut
 
 This suggests we didn't just *invent* religion—we *coevolved* with it. The memes and genes shaped each other. We're not just using religious belief; we're *adapted to receive it*. The receptor evolved alongside the signal.
 
-Two pieces of physiological evidence support this. First, the base rate of sociopathy: only 1–4% of the population lacks the internal coordination receptors (guilt, shame, empathy-as-felt-signal). That's the signature of hardware under strong selection pressure—nearly universal distribution with only statistical outliers missing it. If coordination-signal reception were merely cultural, you'd expect far more variance. Instead, the receptor is almost as conserved as vision. Second, mirror neurons: neural hardware that fires both when you act and when you observe another acting, making another's state *your* state at the physiological level. This is self-boundary expansion wired into the motor cortex—not a metaphor for empathy but the literal mechanism by which one organism's signaling enters another's internal loop. Mirror neurons are what you'd design if you wanted individual nervous systems to function as nodes in a larger coordination network. Both findings point the same direction: the hardware for receiving coordination signals from beyond the individual self is old, conserved, and biological, not cultural.
+Two lines of behavioral and biological evidence support this. First, the base rate of sociopathy: only 1–4% of the population lacks internal coordination receptors (guilt, shame, empathy-as-felt-signal). That's the signature of hardware under strong selection pressure—nearly universal distribution with only statistical outliers missing it. If coordination-signal reception were merely cultural, you'd expect far more variance. Instead, the capacity is conserved almost as tightly as vision. Second, cross-species social cognition and emotional contagion: primates and social mammals automatically mirror peers' distress, threat cues, and cooperative intent at the physiological level (autonomic synchronization, shared affective states). Individual nervous systems did not evolve as isolated boxes; they evolved as coupled nodes wired to take signals from a larger coordination network. Both findings point the same direction: the hardware for receiving coordination signals from beyond the individual self is old, conserved, and biological, not purely cultural.
 
 This parallels multi-scale competency at other levels. Cells evolved mechanisms to sense membership in a larger organism—without these, cancer (cellular defection). Humans may have evolved analogous receptors: hardware for sensing membership in something larger and continuous. This is Haidt's "transcendence" axis—not a mysterious spiritual category but evolved hardware expecting input.
 
@@ -3030,7 +3044,7 @@ Individuals without children hold a structural competitive advantage over those 
 
 No individual can solve this unilaterally. Having children when competitors don't is structural disadvantage. The defection strategy dominates individual calculation even though collective defection is catastrophic — the defining signature of a coordination failure requiring institutional, not individual, solution.
 
-Mass female workforce participation intensified the dynamic. Once women entered the competitive labor market, the reference class for career competition included childless women with a structural advantage over mothers — in the same way doping athletes have an advantage over clean ones. The arms race requires no malice; competitive pressure reshapes behavior regardless of intent. Wages compressed (larger labor supply), requiring two incomes where one once sufficed, which further penalized the partner who steps back during child-rearing years.
+Mass female workforce participation intensified the dynamic. Once women entered the competitive labor market, the reference class for career competition included childless peers with a structural time-and-mobility advantage over mothers. The arms race requires no malice; competitive pressure reshapes behavior regardless of intent. Wages compressed (larger labor supply), requiring two incomes where one once sufficed, which further penalized the partner who steps back during child-rearing years.
 
 **The religious solution:** Make reproduction a sacred obligation, not a preference. Surround it with identity, community belonging, and transcendent meaning — the full binding weight of who you understand yourself to be. The individual calculation "I'd be more competitive without children" gets overridden not by argument but by the deeper architecture of self. This is precisely the binding function: *religio* ties reproductive behavior to obligations that transcend cost-benefit calculation.
 
@@ -3074,7 +3088,7 @@ This may explain why secularism clusters at civilizational collapse points. Secu
 
 **Why imperfectly: the corruption-adaptation tradeoff:**
 
-Individual incentives to corrupt religion are strong. The priestly class benefits from adding complexity, increasing their necessity, capturing interpretation. But the core text can't be updated—so adaptation happens through interpretive layers. Torah begets Talmud; Quran begets hadith; scripture begets commentary. Each layer patches the previous for new circumstances. Each layer is also a capture opportunity. Over time, layers calcify and become sacred themselves. The system accumulates technical debt—eventually overspecified, encumbering, "autistic" in its complexity. But still functional, because the core anchor holds.
+Individual incentives to corrupt religion are strong. The priestly class benefits from adding complexity, increasing their necessity, capturing interpretation. But the core text can't be updated—so adaptation happens through interpretive layers. Torah begets Talmud; Quran begets hadith; scripture begets commentary. Each layer patches the previous for new circumstances. Each layer is also a capture opportunity. Over time, layers calcify and become sacred themselves. The system accumulates technical debt—eventually overspecified, encumbering, baroque in its complexity. But still functional, because the core anchor holds.
 
 The unfalsifiability that protects the signal-generating core also prevents removing bad patches. You can add interpretive layers but rarely subtract them. This is the tradeoff: protection from gaming vs. inability to course-correct. Religions persist not because they're optimal but because the protection function outweighs the accumulating cruft—until it doesn't, and reform movements or schisms attempt to strip back to core text.
 

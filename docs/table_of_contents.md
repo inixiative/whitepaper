@@ -6,108 +6,108 @@
 
 ## Overview
 
-This project consists of four core documents that build a comprehensive case for new governance infrastructure:
+This project is organized as a four-layer engineering design arc — the same sequence used to build any complex system:
 
-1. **[The Diagnosis](01_diagnosis.md)** - Why current governance systems fail
-2. **[The Specification](02_specification.md)** - Requirements for any functional cooperative society
-3. **[The Mechanisms](03_mechanisms.md)** - Design space of novel governance primitives
-4. **[The MVP](04_mvp.md)** - Concrete implementation, roadmap, and risks
+1. **[The Diagnosis](01_diagnosis.md)** — Figure out what is wrong and enumerate the failure surface across scales
+2. **[The Specification](02_specification.md)** — Describe the shape of any working solution as an abstract requirements interface
+3. **[The Mechanisms](03_mechanisms.md)** — Propose candidate mechanisms (separating empirically proven tools from novel ones)
+4. **[The MVP](04_mvp.md)** — Scope the smallest real system worth building and testing with live participants
 
 ---
 
 ## Executive Summary
 
-Modern societies experience cyclical breakdown due to elite overproduction, institutional bloat, cooperation decay, and competitive overload. Yet we lack concrete alternatives—not because good governance is impossible, but because we've lacked the technological infrastructure to make cooperation cheap and scalable.
+Modern societies experience cyclical breakdown due to elite overproduction, institutional bloat, cooperation decay, and competitive overload. Yet we lack concrete alternatives—not because good governance is impossible, but because we have lacked the coordination infrastructure to make cooperation cheap and accountability durable at scale.
 
-This whitepaper proposes **Inixiative**: a cooperation-as-a-service platform enabling communities to experiment with novel governance mechanisms made possible by smart contracts and web3 infrastructure.
+This whitepaper proposes **Inixiative**: governance and collective-action infrastructure enabling communities to experiment with mechanisms that lower coordination friction and keep institutions aligned over time.
 
-### Structure
+### The Four-Layer Structure
 
-This work is organized into four documents:
+**Document 1: The Diagnosis (Sections 1–2)** — Why current governance systems fail, synthesizing history, structural demography, evolutionary biology, institutional economics, law, and cybernetics. Enumerates recurring failure modes: elite hypertrophy, institutional sclerosis, competitive saturation, illegible covert channels, loss of subsidiarity, and broken cultural transmission.
 
-**Document 1: The Diagnosis (Sections 1-2)** — An exploration of why current governance systems fail, drawing on structural demography, institutional economics, cybernetics, and social cooperation theory. We identify the core failure modes: elite hypertrophy, institutional sclerosis, competition saturation, and the loss of subsidiarity.
+**Document 2: The Specification (Sections 3–4)** — What any functional cooperative society must accomplish, independent of implementation. Section 3 lays out the design frameworks and complexity lenses; Section 4 defines the concrete requirements specification — an abstract API for cooperation at scale.
 
-**Document 2: The Specification (Sections 3-4)** — A formal schema defining what any functional governance system must accomplish—independent of implementation. This serves as an interface specification, an abstract API for cooperation at scale.
+**Document 3: The Mechanisms (Sections 5–6)** — Candidate tools for satisfying the specification. Section 5 catalogs proven mechanisms with empirical precedent (land value tax, commons governance, radical markets, network states, mandatory service, intrinsic motivation). Section 6 explores novel mechanisms enabled by modern software and smart contracts: long-horizon alignment, governance tickrates, leadership accountability, rule-application audits, cellular delegation, cultural charters, and spatial/arena membranes. These are tools, not prescriptions—communities mix and match as needed.
 
-**Document 3: The Mechanisms (Sections 5-6)** — Section 5 catalogs proven mechanisms with empirical evidence (land value tax, commons governance, network states, mandatory service). Section 6 explores novel mechanisms made possible by smart contracts: long-horizon accountability, programmable incentives, trustless execution, and transparent lifecycle management. These are tools, not prescriptions—communities mix and match as needed.
-
-**Document 4: The MVP (Sections 7-10)** — A practical implementation focused on low-friction cooperation at scale. Not a replacement for government, but infrastructure for collective action: resource pooling, decision-making, and project coordination with dramatically reduced transaction costs.
+**Document 4: The MVP (Sections 7–10)** — A practical implementation blueprint focused on low-friction collective action: resource pooling, decision-making, and initiative coordination with dramatically reduced transaction costs, plus the roadmap and failure-mode risk register.
 
 ### Core Thesis
 
-Every society has some ratio of cooperation to extraction. This ratio isn't chosen—it emerges from the chaos of agents competing and cooperating, institutions evolving and decaying, technology enabling and constraining, culture shifting, material conditions pressing. No one designs the equilibrium; it falls out of the dynamics. Different societies at different times land at different points.
+Every society has some ratio of cooperation to extraction. This ratio isn't chosen—it emerges from agents competing and cooperating, institutions evolving and decaying, technology enabling and constraining, culture shifting, and material conditions pressing. No one designs the equilibrium; it falls out of the dynamics.
 
-But while no one controls the outcome, the conditions that shape it are not random. Some can be observed. Some can be adjusted. Inputs affect outputs. Broader, more deliberate control over inputs—rather than control concentrated in few hands or left to drift—enables broader exploration of possible outcomes.
+While no one controls the outcome directly, the conditions that shape it are not random. Some can be observed. Some can be adjusted. Broader, more deliberate control over those inputs—rather than control concentrated in a few hands or left to drift—enables broader search across institutional forms.
 
-This project builds infrastructure for observing which inputs affect the cooperation/extraction equilibrium and experimenting with adjustments—at every scale from household to international. Which inputs matter, and how much, is discovered through use, not prescribed in advance.
-
-We cannot prescribe the optimal governance system—that would be hubris. But we can build tools that let societies observe where they are, experiment with adjustments, and discover what works for their context.
-
-**Success metric:** participant satisfaction over time.
-
-**Expected outcomes:** higher civic capacity, reduced coordination friction, evolutionary discovery of better institutional forms through experimentation rather than ideology.
+We cannot prescribe the optimal governance system in advance—that would be hubris. We can build infrastructure that lets communities observe where they are, experiment with rules, measure whether the system feels fair, competent, and accountable, and discover what actually survives contact with reality.
 
 ---
 
-## A Note on Scope and Complexity
+## A Note on Scope, Inferential Distance, and How to Read This
 
-The dynamics described in this work—biological competition, elite overproduction, institutional bloat, epistemic fragmentation, regulatory capture—are not separate problems. **They are a single, self-reinforcing knot.**
+### Why cross-domain breadth is the engine, not scope creep
 
-You cannot address economic stagnation without understanding competitive saturation. You cannot fix bureaucratic bloat without understanding elite overproduction. You cannot solve epistemic fragmentation without understanding how credentialism destroyed cross-domain synthesis capacity.
+A common critique of work like this is to stay inside fewer fields — drop the biology, drop the systems theory, stick strictly to law, economics, or political philosophy. That injunction misses where the new ideas actually come from.
 
-**This document bridges inferential distance between disciplines**—synthesizing history, biology, economics, political science, and systems engineering into a unified diagnosis. We ask readers to hold the whole picture in mind, because the solution (Inixiative's governance architecture) addresses all layers simultaneously.
+The dynamics described here — reproductive suppression, elite overproduction, institutional bloat, covert relational capture, epistemic fragmentation, and regulatory lock-in — are not separate problems. They are a single, self-reinforcing knot, and **the insights emerge precisely from bridging the inferential distance between disciplines**:
 
-**The length is necessary—and here's why.**
+1. **Emergence requires every layer.** You cannot predict psychology from biology, or governance from economics alone. Each layer—biological, psychological, economic, legal, institutional, cultural—has dynamics that must be understood on its own terms. Working inside one discipline leaves you blind to the constraints pressing from the layers above and below it.
+2. **Parallel patterns across scales transfer solutions.** When the same structural failure appears in multicellular biology (decoupled local optimization), behavioral ecology (competitive saturation), institutional economics (rent-seeking equilibria), and law (unfalsifiable liability ratchets), solutions and diagnostics discovered at one scale become testable candidates at another. The breadth isn't an encyclopedia—it is the search method.
 
-Two principles from systems theory make breadth unavoidable:
+**A note on methodology:** This connective approach owes much to James Burke's *Connections*—the recognition that synthesis across silos reveals what specialization hides. It was also built through human-AI research collaboration, which collapsed the latency of cross-domain synthesis across dozens of fields while human judgment supplied the unifying frame and direction.
 
-1. **Emergence means you need each layer.** You cannot predict psychology from biology, or governance from economics. Each layer—biological, psychological, economic, institutional, cultural—has dynamics that must be understood on its own terms. Explaining only one layer leaves you blind to the others.
+### How to read claims here: strong opinions, loosely held
 
-2. **Parallel patterns across scales enable solution transfer.** When the same failure mode appears in biology (Universe 25's behavioral sink), economics (rent-seeking equilibria), and governance (regulatory capture), you gain something powerful: solutions that work at one scale become candidates for others. The breadth isn't catalog—it's method. By showing the same pattern recurring across domains, we can reason about interventions that address the pattern itself rather than its symptoms in any single domain.
+This whitepaper is **not** written like a defensive grant proposal hedging every claim for committee approval. Progress in hard domains stalls when nobody is willing to put bold, falsifiable claims on the table until every corner is already settled. Throughout these four documents, you will find ambitious cross-domain syntheses and derived predictions stated plainly so they can be attacked, tested, and broken.
 
-Any shorter treatment would either oversimplify the problem or fail to establish why conventional reforms cannot work. We respect your intelligence enough to show you the entire mechanism, not just its symptoms.
+Three distinct registers run through the work, and keeping them separate makes it much easier to read:
 
-**A note on methodology:** The connective, cross-domain approach owes much to James Burke's *Connections*—the recognition that innovation and social change are never linear, and that synthesis across disciplines reveals what specialization obscures. This synthesis was further enabled by AI-assisted research—itself a demonstration of the core problem. The "inferential distance" between these domains (Turchin's demographics + Schmachtenberger's metacrisis + Bostrom's existential risk + McGilchrist's hemispheric theory + 10 others) is too high for traditional conversation or solo writing to bridge efficiently. Human conversation bandwidth is linear; the idea graph is exponential. AI collapsed the latency—allowing rapid cross-domain synthesis while human judgment provided integration and direction. This document is proof that the insight generation capacity we've lost can be partially recovered through human-AI collaboration. We didn't just write about solving synthesis problems; we used AI to solve one.
+1. **Established record and proven mechanisms** — Historical patterns, case law, institutional economics, and empirically validated designs (Ostrom, George, Turchin, Olson, North, Scott, Bueno de Mesquita).
+2. **Derived hypotheses and testable predictions** — Implications pushed out from the core framework (for example, competitive-intensity overdrive, golden ages as social-capital liquidation, allocative developmental hypotheses, or novel governance primitives in Section 6). These are held loosely: where evidence refutes or tightens one, it should be updated or dropped.
+3. **Exploratory postscripts** — Each of the first three documents closes with a postscript following the framework's logic past governance proper (emergent coordination and *convergency*, observation and graded consciousness, and religion as coordination signal infrastructure). They are included because hiding where a framework points is less honest than showing it—not because the governance architecture depends on every speculation inside them.
+
+**Modular failure:** Disproving—or disagreeing with—an exploratory postscript or a speculative biological hypothesis does not take down the governance specification or mechanisms unless the dependency is direct. Attack the weak links; keep what survives.
 
 ---
 
 ## Document 1: The Diagnosis
 
-**File:** `01_diagnosis.md` (~1,700 lines, ~27,000 words)
+**File:** [01_diagnosis.md](01_diagnosis.md) (~3,325 lines, ~78,400 words)
 
-**Purpose:** Establishes why modern governance systems fail through synthesis of structural demography, evolutionary biology, institutional economics, cybernetics, and social cooperation theory.
+**Purpose:** Establishes why modern governance systems fail through a synthesis of history, structural demography, evolutionary biology, institutional economics, law, and cybernetics.
 
 ### Contents
 
-#### Section 1: Background: Intellectual Lineage
-- 1.0 The Question That Started Everything (Nuclear energy, Edelson's Law, Bostrom's Urn of Invention, existential stakes)
+#### Section 1: Background: How I Got Here
+- 1.0 The Question That Started Everything (Graeber, energy curve, nuclear/thorium, Edelson's Law, Bostrom's Black Ball)
 
 **THEME 1: The Meta-Frame (WHY THIS MATTERS NOW)**
 - 1.1 Daniel Schmachtenberger — The Metacrisis and Governance as Technology
 - 1.2a The 1971 Economic Inflection — When Multiple Crises Converged
 - 1.2b Social Infrastructure Collapse — The Human Costs of Economic Inflection
+- 1.2c Mass Compulsory Schooling — Class Warfare as Cultural Suicide
 
 **THEME 2: Structural Collapse Dynamics (HOW it fails)**
 - 1.3 Peter Turchin — Cliodynamics & Structural-Demographic Crisis Theory
-- 1.3A Polybius — Anacyclosis: The Original Cyclical Theory (Monarchy → Tyranny → Aristocracy → Oligarchy → Democracy → Ochlocracy)
-- 1.4 Dani Sulikowski — Intrasexual Competition & Fertility Suppression (Universe 25)
-- 1.5 Joseph Tainter — The Collapse of Complex Societies
-- 1.6 Jiang — Death by Meritocracy & Death by Bureaucracy (Death of the Generalist, Dunning-Kruger amplification, lawyer monoculture)
+- 1.3A Polybius — Anacyclosis: The Original Cyclical Theory
+- 1.4 Reproductive Suppression, Competitive Saturation, and Universe 25
+- 1.5 The Cooperation Radius
+- 1.6 Joseph Tainter — The Collapse of Complex Societies
+- 1.7 Jiang — Death by Meritocracy & Death by Bureaucracy
 
 **THEME 3: The Trap (WHY we can't fix it)**
-- 1.7 Mancur Olson — Institutional Accretion & Interest Groups
-- 1.8 Douglass North — Adaptive vs. Allocative Efficiency
-- 1.9 James Burke — Connections, Innovation, and the Mechanism Behind Edelson's Law (inferential distance, path dependency)
-- 1.10 David Graeber — Debt: The First 5000 Years (Jubilee mechanisms)
-- 1.11 James C. Scott — Seeing Like a State (Metis destruction)
-- 1.12 Iain McGilchrist — The Divided Brain: Why Facts Don't Matter (Confabulation, Dual-Channel mechanism, Cover Stories)
+- 1.8 Mancur Olson — Institutional Accretion & Interest Groups
+- 1.9 Douglass North — Adaptive vs. Allocative Efficiency
+- 1.10 James Burke — Connections, Innovation, and the Mechanism Behind Edelson's Law
+- 1.11 David Graeber — Debt: The First 5000 Years
+- 1.12 James C. Scott — Seeing Like a State
+- 1.13 McGilchrist — The Divided Brain: Why Facts Don't Matter
 
 **THEME 4: The Foundational Architectures (What Works and Why)**
-- 1.13 Schmachtenberger Returns — Governance as Technology
-- 1.14 Proven Coordination Precedents (George, Ostrom, Weyl, Srinivasan)
+- 1.14 Schmachtenberger Returns — Governance as Technology
+- 1.15 Precedents and Emerging Approaches
 
-#### Section 2: Diagnosis: What Fails in Modern Societies
+#### Section 2: Diagnosis: What Fails in Modern Societies (THEME 5)
 - 2.1 Elite Class Hypertrophy (Wealth Pump Failure Mode)
+- 2.1A The Relative-Fitness Lineage Calculus (Why Market Emergence Cannot Produce Alignment)
 - 2.2 Institutional Bloat / Bureaucratic Cancer
 - 2.3 Competition Saturation & Decline of Cooperation
 - 2.4 Loss of Subsidiarity (Problems Escalated to Improper Scale)
@@ -120,68 +120,90 @@ Any shorter treatment would either oversimplify the problem or fail to establish
 - 2.11 The Eternal Return of Rent-Seeking
 - 2.12 The Accountability Vacuum (Nobody to Jail)
 - 2.12A Shifting Equilibria: The Two Stable States
-- 2.12B The Illegible Channel: Relationship-Contingent Rule Application (Coverage gap, channel geometry, frame immunity)
+- 2.12B The Illegible Channel: Relationship-Contingent Rule Application
 - 2.13 Third-Worldification: The Stable Degraded Equilibrium
 - 2.14 The Metacrisis: The Complexity Gap and the 25% Path
 - 2.15 The Forgetting Loop and Memory-Preserving Architecture
+- 2.16 The Obsolescence Hypothesis: When Populations Become Optional
+- 2.17 We'll See: The Order of Effects
+- **Postscript:** On Emergent Coordination and the "Vibe" of Conspiracy (*Convergency*)
 
 ---
 
 ## Document 2: The Specification
 
-**File:** `02_specification.md` (~36,000 words)
+**File:** [02_specification.md](02_specification.md) (~3,375 lines, ~68,400 words)
 
 **Purpose:** Defines the requirements for any functional cooperative society as an abstract API—independent of implementation.
 
 ### Contents
 
 #### Section 3: Design Frameworks & Methodologies
-- 3.1 Evolutionary Light Cones: What Can Mechanisms See?
-- 3.1b The Peacock Feather Problem: Costly Signaling as a Better Model Than Market Economics
-- 3.2 Incentive Design: Rules Shape Behavior More Than Leaders Do
-- 3.3 Complex Systems & Emergence: Designing for the Unpredictable
-- 3.4 Engineering Mindset: Build, Measure, Iterate
-- 3.5 Problem Space Navigation: Search, Don't Solve
-- 3.6 Dialectic Design: Optimization Under Constraint
+- 3.0 Evolutionary Thinking: Selection as the Path to Truth
+- 3.1 Multiscale Competency: The Cancer Problem and Governance as Bioelectricity
+- 3.1b Concentric Selves: Multiscale Identity, Boundaries, and Intermediate Institutions
+- 3.1c Costly Display: Why Rational-Choice Models Misread Culture
+- 3.2 Chemistry Thinking: Activation Energy, Polymorphs, and the Limits of Reform
+- 3.3 Incentive Design: Rules Shape Behavior More Than Leaders Do
+- 3.4 Complex Systems & Emergence: Designing for the Unpredictable
+- 3.5 Engineering Mindset: Build, Measure, Iterate
+- 3.6 Problem Space Navigation: Search, Don't Solve
+- 3.7 Dialectic Design: Optimization Under Constraint
+- 3.8 Friction as Information: Desire Paths and Coordination Costs
+- 3.9 Tautology as Clarity
+- 3.10 Markets: What They Are, What They're For, What They Need
+- 3.11 Language Resolution: Vocabulary as Governance Infrastructure
+- *Interlude: Optimal Complexity*
 
-#### Section 4: Principles of a Cooperative Society (System Requirements Spec)
+#### Section 4: Principles of a Cooperative Society (Requirements Specification)
+- 4.0 The Catalogue of Governance Failure Modes
 - 4.1 What Is Cooperation? The Axelrod Principles
 - 4.2 Memory and Truth: Requirements for Tracking Without Censorship
 - 4.3 Scale-Free Cooperation Through Low Transaction Costs
 - 4.4 Sensemaking Infrastructure
 - 4.5 Make Defection Costly (and Cooperation Durable)
-- 4.6 Constraining and Aligning Elites (The Principal-Agent Problem)
-- 4.7 Enforce Subsidiarity Through Approval-Based Jurisdiction
-- 4.8 Lifecycle Management for All Institutions
-- 4.9 Voluntary Association by Design
-- 4.10 Continuous Adaptation
-- 4.11 Cohesion Without Uniformity
-- 4.12 Resist the Tyranny of Metrics
-- 4.13 Capture Preference Intensity, Not Just Direction
-- 4.14 Protect Individual Sovereignty Through Rights Subsidiarity
-- 4.15 Markets as Coordination Infrastructure (With Constraints)
-- 4.16 Moral-Political Axes: The Three Foundations
+- 4.6 Accountability and Intent
+- 4.7 Constraining and Aligning Elites (The Principal-Agent Problem)
+- 4.7A Collective Action Against Concentrated Private Power
+- 4.8 Enforce Subsidiarity Through Approval-Based Jurisdiction
+- 4.9 Lifecycle Management for All Institutions
+- 4.9A Succession Without Inheritance
+- 4.10 Voluntary Association and Exit Friction
+- 4.11 Continuous Adaptation
+- 4.12 Cohesion Without Uniformity
+- 4.12A Binding Without War
+- 4.13 Resist the Tyranny of Metrics
+- 4.14 Capture Preference Intensity, Not Just Direction
+- 4.15 Protect Individual Sovereignty Through Rights Subsidiarity
+- 4.15A Maintain Plural Power Centres
+- 4.16 Conscious Tuning of Societal Balance
 - 4.17 Institutional Differentiation: Preventing Functional Collapse
 - 4.17A Develop Unbundled Language for Dual-Channel Concepts
 - 4.17B Stable Differentiation Architecture
 - 4.18 Prevent Claim Duplication (Single-Claim Assets)
+- 4.19 Light Touch Intervention: Minimum Effective Dose for Complex Systems
+- 4.20 Maintain Reproductive Viability
+- 4.21 Distinguish Care from Autonomy: Substrate-Aware Institutional Design
+- 4.22 Sustainable Equilibrium for Women's Roles
+- 4.23 Differentiated Cohort Architecture
+- **Postscript:** On Observation and the Nature of Coordination
 
 ---
 
 ## Document 3: The Mechanisms
 
-**File:** `03_mechanisms.md` (~30,000 words)
+**File:** [03_mechanisms.md](03_mechanisms.md) (~3,095 lines, ~39,800 words)
 
-**Purpose:** Catalogs both proven governance mechanisms (empirically validated) and novel mechanisms made possible by smart contracts. Maintains clear epistemic boundary between "this works" and "this should work."
+**Purpose:** Catalogs both empirically proven governance mechanisms and novel mechanisms enabled by modern software and smart contracts, maintaining an explicit boundary between "this works" and "this is proposed."
 
 ### Contents
 
-#### Section 5: Proven Mechanisms (Empirically Validated)
-- 5.1 Henry George — Land Value Tax (Singapore, Hong Kong, Taiwan implementations)
-- 5.2 Elinor Ostrom — Commons Governance (8 principles, polycentric systems)
-- 5.3 Glen Weyl & Eric Posner — Radical Markets (Quadratic voting, Harberger taxes)
-- 5.4 Balaji Srinivasan — Network States (Próspera, Cabin, Praxis examples)
-- 5.5 Mandatory Service — Maintaining Hardness Despite Prosperity (Switzerland, Israel, Singapore)
+#### Section 5: Proven Mechanisms: What Works
+- 5.1 Henry George — Land Value Tax
+- 5.2 Elinor Ostrom — Commons Governance
+- 5.3 Glen Weyl & Eric Posner — Radical Markets
+- 5.4 Balaji Srinivasan — Network States
+- 5.5 Mandatory Service — Maintaining Hardness Despite Prosperity
 - 5.6 Intrinsic Motivation — Autonomy, Mastery, Purpose
 
 #### Section 6: Novel Mechanisms Now Possible
@@ -192,26 +214,28 @@ Any shorter treatment would either oversimplify the problem or fail to establish
 - 6.5 Solving the Principal–Agent Problem: Long-Horizon Alignment Mechanisms
 - 6.6 Reputation & Reciprocity Engine
 - 6.7 Memory and Truth Mechanisms: Implementing Tracking Without Censorship
-- 6.7A Leadership Accountability Mechanisms (Implementing Section 4.4)
-- 6.8 Continuous Alignment Mechanism
-- 6.8A Rule-Application Audit and Channel Geometry (Sensors for §2.12B; counter-design against covert-channel dominance)
+- 6.7A Leadership Accountability Mechanisms
+- 6.8A Rule-Application Audit and Channel Geometry
 - 6.9 Delegation & Agentic Participation
 - 6.10 Jurisdiction & Overlap Resolution
-- 6.11 Initiative Creation
 - 6.12 Anti-Capture Architecture
 - 6.12A Energy-Backed Currency (kWh Standard) — Experimental Anti-Capture Mechanism
 - 6.13 Anti-Monopoly Mechanisms — Progressive Costs on Concentration
 - 6.14 Why These Mechanisms Are Now Possible
 - 6.15 Platform Philosophy: Humility and Experimentation
 - 6.16 Implementing the Right to Self-Curation
+- 6.17 Cultural Charter: Explicit Values with Intentional Friction
+- 6.18 Spatial Routing and Competitive-Arena Membranes
+- 6.19 Natalist Tax Structure: Internalizing the Reproductive Externality
+- **Postscript:** Religion as Coordination Signal Infrastructure
 
 ---
 
 ## Document 4: The MVP
 
-**File:** `04_mvp.md` (~14,000 words)
+**File:** [04_mvp.md](04_mvp.md) (~1,230 lines, ~9,000 words)
 
-**Purpose:** Concrete implementation blueprint—what we're actually building, the minimum viable product, roadmap from theory to deployment, and comprehensive risk analysis.
+**Purpose:** Concrete implementation blueprint—what to build first, the roadmap from theory to deployment, and the risk register.
 
 ### Contents
 
@@ -220,8 +244,8 @@ Any shorter treatment would either oversimplify the problem or fail to establish
 - 7.2 Core Features (Minimum Viable)
 - 7.3 Technical Architecture
 - 7.4 User Flow: Initiative Lifecycle
-- 7.5 Success Metrics for MVP
-- 7.6 What's NOT in MVP
+- 7.5 What's NOT in MVP
+- 7.6 Success Metrics for MVP
 - 7.7 Fast Follow: Institutions (DAO-as-a-Service)
 
 #### Section 8: Roadmap
@@ -249,64 +273,43 @@ Any shorter treatment would either oversimplify the problem or fail to establish
 
 ## Supporting Materials
 
-- **[Appendix](appendix.md)** - Technical details, pseudocode, diagrams, formal models
-- **[Glossary](glossary.md)** - Key terms and definitions
-- **[License](../LICENSE.md)** - Terms of use and attribution
+- **[Appendix](appendix.md)** — Primary works, thinkers, key concepts, and case studies
+- **[Glossary](glossary.md)** — Key terms and definitions
+- **[License](../LICENSE.md)** — Terms of use and attribution
 
 ---
 
 ## Project Status
 
-| Document | Status | Word Count | Last Updated |
-|----------|--------|------------|--------------|
-| 01_diagnosis.md | ✅ Complete | ~27,000 | 2025-12-08 |
-| 02_specification.md | 🚧 WIP | ~36,000 | 2025-12-05 |
-| 03_mechanisms.md | 🚧 WIP | ~30,000 | 2025-12-08 |
-| 04_mvp.md | 🚧 WIP | ~20,000 | 2025-12-08 |
-| appendix.md | ✅ Exists | ~2,200 | - |
-| glossary.md | ✅ Complete | ~2,500 | 2025-12-08 |
+| Document | Status | Approximate Word Count |
+|----------|--------|------------------------|
+| [01_diagnosis.md](01_diagnosis.md) | Active | ~78,400 |
+| [02_specification.md](02_specification.md) | Active | ~68,400 |
+| [03_mechanisms.md](03_mechanisms.md) | Active | ~39,800 |
+| [04_mvp.md](04_mvp.md) | Active | ~9,000 |
+| [appendix.md](appendix.md) | Reference | ~2,200 |
+| [glossary.md](glossary.md) | Reference | ~1,750 |
 
 ---
 
 ## How to Read This Work
 
-**For General Readers:** Start with Section 1.0 (Origin Story) in the Diagnosis, then read Section 2 (What Fails). This gives you the "why this matters" foundation.
-
-**For Academics/Researchers:** Read the full Diagnosis (Sections 1-2) for theoretical grounding, then jump to the Specification (Sections 3-4) for the formal requirements framework.
-
-**For Builders/Developers:** Read Section 2 (Diagnosis summary), skim Section 4 (Requirements Spec), browse the Mechanisms catalog (Document 3), then focus on the MVP (Document 4) for concrete architecture and implementation plan.
-
-**For Investors/Evaluators:** Read Section 1.0 (Origin Story), Section 2 (Diagnosis), then jump to Document 4 for the MVP, Roadmap, and Risks sections.
+- **For General Readers:** Start with Section 1.0 (Origin Story) in [The Diagnosis](01_diagnosis.md), then read Section 2 (What Fails) and §2.17 (We'll See).
+- **For Legal, Economic, or Political-Theory Readers:** Read Section 2 (especially §2.1A, §2.9, §2.12B, §2.17), then Section 4 of [The Specification](02_specification.md) and §3.1b (boundaries, exit, and intermediate institutions).
+- **For Systems / Complexity Readers:** Start with Section 3 of [The Specification](02_specification.md) (especially §3.0–3.1b and the Postscript) alongside the Postscripts of Documents 1 and 3.
+- **For Builders / Developers:** Skim Section 4 (Requirements Spec), browse [The Mechanisms](03_mechanisms.md), then jump to [The MVP](04_mvp.md) for architecture, roadmap, and risks.
 
 ---
 
 ## Citation
 
-If citing this work, please reference:
-
 ```
-Greenspan, A. (2025). Project Inixiative: Adaptive Governance Infrastructure
-for Cooperative Societies. https://github.com/[your-repo]/inixiative
-```
-
-Individual documents can be cited as:
-
-```
-Greenspan, A. (2025). The Diagnosis: Why Modern Governance Fails.
-In Project Inixiative. https://github.com/[your-repo]/inixiative/01_diagnosis.md
+Greenspan, A. Project Inixiative: Adaptive Governance Infrastructure
+for Cooperative Societies. https://github.com/inixiative/whitepaper
 ```
 
 ---
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute feedback, corrections, or improvements.
-
-## Contact
-
-For questions, collaboration inquiries, or feedback: [your contact info]
-
----
-
-**Version:** 2.0 (Restructured December 2025)
-**Previous Version:** whitepaper.md (monolithic, 52,000 words)
+See [CONTRIBUTING.md](../CONTRIBUTING.md) for guidelines on feedback, corrections, and counterarguments.
