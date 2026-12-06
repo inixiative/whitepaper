@@ -465,6 +465,21 @@ Read this section as a design space, not a design. Each mechanism asks: "What wo
 
 The mechanisms are modular by design. No community needs to implement all of them. Most will implement a small subset, learn from it, and adjust. The goal is not to prescribe a governance system but to make the design space legible so communities can navigate it deliberately rather than by accident.
 
+**The Spanning Set: Primitives vs. Failure Modes (Work-in-Progress Map)**
+
+No single mechanism stops every failure mode; governance works as a minimal spanning set where each primitive closes a specific attack surface and hands the rest off cleanly:
+
+| Core Primitive | Failure Modes Closed | Handed Off / Open Exposure |
+|---|---|---|
+| **Governance Tickrate (§6.4)** | 3am timing ambushes, flash-voting, Wikipedia-style proof-of-exhaustion, unbounded monitoring load | Does not stop rational apathy or patient 90-day off-chain coalitions |
+| **Dunbar Cellular Delegation (§6.9.3)** | Rational voter ignorance, alienation at scale, delegate anonymity | Requires healthy cell turnover and anti-clique split/merge rules |
+| **Trust Battery & Act→Ratify (§6.7A)** | Vetocracy paralysis, arbitrary term limits, "vetocracy creates Caesars" core-smashing | Must stay hard-typed off Core/Meta-governance rules |
+| **Long-Horizon Alignment & Sunsets (§6.5)** | Short-termism, institutional sclerosis, zombie agencies, principal-agent drift | Bundling popular clauses with rent-seeking; renewal theater |
+| **Point / Quadratic Voting & Type B Packages (§6.3)** | Flat binary votes hiding intensity, omnibus pork-barreling | Preference gaming; requires anti-Sybil identity (§6.2) |
+| **Graph-Distance Rule Audits (§6.8A)** | Covert relationship-contingent enforcement (§2.12B) with no single auditable incident | **Open hole:** *quis custodiet* (capturing the auditor itself) |
+| **Anti-Capture, Energy Standard & Anti-Monopoly (§6.12–6.13)** | Monetary Cantillon extraction, regulatory capture, concentration spirals | Physical metering / off-chain verification; legacy state friction |
+| **Self-Curation, Cultural Charter & Spatial Membranes (§6.16–6.19)** | Attention exhaustion, norm drift, unbounded competitive oversink, reproductive externality | **WIP / open:** full mechanisms for Doc 2 §4.21–4.23 (Care/Autonomy & Differentiated Cohorts) and bootstrapping legitimacy |
+
 ### 6.1 Definitions
 
 - **Inixiative:** A discrete, time-bounded collective project
@@ -1574,6 +1589,16 @@ Unlike elite rotation (designed to prevent bureaucratic accumulation), this allo
 **High-consensus domains need at-time approval:** You don't want leaders unilaterally committing to 30-year infrastructure bonds or constitutional rewrites. These require broad buy-in before execution.
 
 **High-speed domains need post-hoc ratification:** Emergency response can't wait for 30-day deliberation windows. Leaders need delegated authority to act, with accountability afterward.
+
+**Friction-Based Alignment vs. Feedback/Lifecycle Alignment (and the 1787 Tickrate Shift):**
+
+Legacy constitutional systems tried to keep power aligned through **static upfront friction**—veto points, overlapping committees, and procedural gauntlets. In 1787, that worked reasonably well because physical geography acted as a natural rate-limiter and membrane: coordinating nationwide capture took weeks by horse and ship, capital was locally bound, and a federal center could not micromanage a town three weeks away by wagon. Static paper friction only had to slow down horse-speed factions.
+
+Telegraph, rail, broadcast media, instant global capital, and the internet/AI collapsed the speed and cost of *capture* toward zero—while leaving 18th-century procedural friction bolted onto legitimate action and four-year binary elections as the only feedback loop. Static friction now carries a lethal asymmetry: it paralyzes builders and live players (who must clear every gate visibly and quickly) while failing against patient, well-funded insiders, who buy the veto points and turn the friction itself into a regulatory moat protecting extraction from reform.
+
+**Vetocracy creates Caesars (the Bukele stress test):** Modern governance sits in the worst quadrant—maximum upfront vetocracy paired with near-zero retrospective accountability. When a system refuses to grant legal, high-discretion execution power inside the protocol, a desperate public eventually cheers a live player on while they smash the constitutional Core: replacing courts, bypassing term limits, and rolling over emergency decrees indefinitely. That surgery can look miraculous while the founder is aligned (as in El Salvador's dramatic drop in homicides), and still leave unchecked powers sitting on the table for whoever inherits them in Year 15.
+
+**The architectural resolution—hard-typing Core vs. Periphery:** Replace static upfront friction with **high upfront Periphery agency plus feedback/lifecycle alignment**. On the **Periphery** (operational execution, crisis response, policy experimentation), `Act → Ratify` + the Trust Battery lets live players act at builder speed without forty pre-approval committees—then subjects every move to mandatory retrospective ratification, automatic sunset clocks, and persistence-pay adjustment at the human governance tickrate. On the **Core / Meta-governance** layer (courts, election and succession rules, sunset clocks themselves, irreversible one-way doors), `Act → Ratify` is strictly disallowed as a hard type error: changing the sandbox always requires `Propose → Approve` at constitutional thresholds. Even an 85%-popular leader gets the scalpel on the Periphery without ever being able to convert a temporary mandate into a permanent throne. (Closing the judicial/administrative backdoor uses the same pattern: any court ruling or agency interpretation that expands scope beyond statute enters as a *provisional precedent* with an automatic sunset—surfaced automatically via citation-graph velocity rather than human committees—so delegates must ratify it through the front door or citizens can strike it down.)
 
 **Implementation parameters (configurable per domain):**
 

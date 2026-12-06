@@ -3205,7 +3205,7 @@ Society having no preference is not neutrality — it is a position. The current
 
 **The trade-off is real and not avoidable.** Privileging family makes alternative arrangements structurally harder. Every functional civilization in recorded history has privileged family formation; civilizations that abandoned the privilege have collapsed. Pretending the universal pattern is parochial, or that "this time" the substrate-blank arrangement will work, has been tested for sixty years and has produced the diagnosis in Document 1.
 
-Specific mechanisms satisfying these requirements are catalogued in Document 3.
+Specific mechanisms satisfying these requirements remain open mechanism-design targets to be developed in Document 3 (alongside the natalist fiscal and spatial-membrane primitives already catalogued there).
 
 ### 4.23 Differentiated Cohort Architecture
 
@@ -3229,7 +3229,7 @@ The third through sixth points are the load-bearing ones. It prevents the recurr
 
 **The trade-off is real.** Anchoring constitutive authority in the broadest cohort means low-information majorities can in principle rewrite the qualifying rules in destructive ways. The alternative — letting any narrower cohort write the meta-rule — guarantees capture on a longer time horizon. The functioning historical precedents share the same anchor: ultimate authority over the structure rests with the broadest possible cohort; ordinary authority is differentiated below it.
 
-Specific mechanisms — what the cohorts are, what powers each has, how qualification is administered, what thresholds the broadest cohort needs to alter the structure, and what protections exist against alteration that would itself constitute meta-capture — are catalogued in Document 3.
+Specific mechanisms — what the cohorts are, what powers each has, how qualification is administered, what thresholds the broadest cohort needs to alter the structure, and what protections exist against alteration that would itself constitute meta-capture — remain open mechanism-design targets for Document 3.
 
 ---
 

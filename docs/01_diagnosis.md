@@ -1947,13 +1947,13 @@ Numerous attempts have been made to improve governance through technology and no
 #### 2.7.1 Blockchain DAOs
 
 - **Promise:** Transparent, trustless governance through smart contracts
-- **Reality:** Rigid rule sets that couldn't adapt to unforeseen circumstances; The DAO hack demonstrated catastrophic failure modes
+- **Reality:** Plutocratic capture, voter apathy, timing exploits, and rigid rule sets that couldn't adapt to unforeseen circumstances (with early hacks like The DAO demonstrating catastrophic failure modes)
 - **Failure modes:**
-  - Code-is-law rigidity prevented pragmatic responses to crises
-  - Poor user experience limited participation to crypto-natives
-  - Scams and rug-pulls undermined trust in the entire model
-  - Governance minimalism as reaction led to inaction and ossification
-- **Lesson:** Need balance between trustless execution and adaptive governance
+  - **Continuous millisecond tickrates:** Running 24/7 continuous token voting created speed ambushes (3am votes, flash-loan spikes) and Wikipedia-style proof-of-exhaustion wars where full-time insiders and obsessive Discord factions routinely outlasted ordinary participants with jobs and families
+  - **Rational apathy and whale coalitions:** Asking token-holders to evaluate continuous streams of technical proposals drove participation into the single digits, handing control to patient insider coalitions
+  - **Mercenary treasuries without community:** Most first-gen DAOs governed speculative 1-token-1-vote slush funds with costless exit and no real-world stakes or shared fate underneath them
+  - **Code-is-law rigidity and poor UX:** Inability to handle genuine edge cases pragmatically, combined with crypto-native friction and frequent scams, drove governance minimalism—resulting in inaction and ossification
+- **Lesson:** Trustless execution alone fails unless paired with human-scale temporal batching (tickrate), delegation that defeats rational ignorance, sunsets that make apathy shrink rather than capture the institution, and real stakes rather than speculative treasuries
 
 #### 2.7.2 Liquid Democracy
 

@@ -125,13 +125,19 @@ No early resolution. If you want agility, choose weekly. The tickrate is strict 
 
 **Events can span multiple windows.** A vote might accumulate across 3 monthly windows before resolving; interest gathering might run for a quarter. Each window boundary is a checkpoint—status visible, interim results published—but the event doesn't resolve until its allocated windows complete. This is the only architectural decision we impose; everything else is composable.
 
+**Why this won't fail like first-generation DAOs:**
+Skepticism of crypto DAOs is earned—most failed through 3am flash-voting ambushes, 24/7 Discord exhaustion wars where obsessive factions outlasted normal participants, single-digit voter turnout, and speculative 1-token-1-vote treasuries with zero real community underneath. The MVP attacks that failure stack directly rather than hoping nicer participants show up:
+- **Human-scale tickrate (above):** Eliminates speed tricks, surprise votes, and continuous monitoring burnout by batching decisions to predictable boundaries.
+- **Real-stakes initiatives, not speculative slush funds:** Escrow backs concrete, bounded projects (local infrastructure, co-ops, R&D) with explicit milestones and automatic refunds if thresholds miss.
+- **Optional Dunbar-scale delegation + low-friction exits:** Ordinary members don't have to study every proposal full-time; they can delegate inside small trusted cells or let unrenewed phases expire cleanly (*apathy buys smallness, not capture*).
+
 **What we're NOT building in MVP:**
 - Full governance replacement for existing instituxions
 - Nation-state scale systems
 - Complex lifecycle management (that's Phase 4)
 - Subsidiarity engine (that's Phase 4)
 - Advanced reputation systems (basic only)
-- Cellular delegation (available but not required)
+- Mandatory cellular delegation (supported as an optional module in MVP, not required for simple initiatives)
 - Instituxional tier (that's Fast Follow)
 
 #### 7.1.2 Fast Follow - Instituxions (DAO-as-a-Service)
