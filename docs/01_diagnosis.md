@@ -3178,6 +3178,20 @@ The case for building alternative governance infrastructure rests partly on the 
 
 This whitepaper proceeds on the assumption that the window remains open — that AI and automation can be governance *tools* rather than governance *replacements*, and that the distributed nature of the technology provides enough surface area for non-elite actors to build meaningful alternatives before the leverage gap becomes terminal. That assumption should be held consciously, not taken for granted.
 
+### 2.17 We'll See: The Order of Effects
+
+An old Chinese story tells of a farmer whose horse runs away. His neighbours say it is bad luck, and he answers, "We'll see." The horse returns leading a herd of wild ones. Good luck, say the neighbours. "We'll see." His son breaks a leg trying to ride one. Bad luck. "We'll see." Then the army comes through conscripting young men, and the son is left at home.
+
+The usual way to judge a change in how a society runs is to ask whether it did what it set out to do. That is a fair question, and it is usually answerable within a few years. The first effect of a rule is the one its authors intended. It arrives quickly, it is easy to see, and it has a constituency that will report it.
+
+The question that matters more is what happened next. People adapt to a rule, and the second effect is what their adaptations add up to. Then institutions, precedent and custom reorganize around those adaptations, and that is the third. Each stage is slower than the last, more spread out, and harder to trace to its origin. By the time the third has matured a generation has passed, and the people who could have connected it to its cause have retired.
+
+Two shortcuts fail for this reason. Reasoning from principle cannot predict the adaptations, because they depend on what millions of people will find it convenient to do. Reading the surface catches only the first effect, which is the one least in doubt. What remains is observation over time, with the judgement held open.
+
+Three things follow for this document and the ones after it. Every verdict in this diagnosis is provisional, including verdicts on reforms it counts as failures and on arrangements it counts as successes. The time needed to judge a change scales with the depth of what it touched: a tax rate shows its effects in a year or two, while a change to family, schooling or association takes a generation or longer. And a proposal should say at the outset what it would look like for it to have gone wrong, and go on being watched after its stated aim is met.
+
+The objection is that "we'll see" can excuse never acting and never concluding. The farmer in the story decides nothing. An injustice in front of you is certain and its remedy's distant effects are guesses, and the people living under it cannot be told to wait three generations for the evidence. That is right. The farmer's stance is useful only as a refusal to close the account. Act on the best present reading, keep the change small and reversible where the stakes allow (§4.19), and keep looking.
+
 ---
 
 ## Research Methodology & Sources
