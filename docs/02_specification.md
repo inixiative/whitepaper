@@ -1366,6 +1366,24 @@ The general principle: **the resolution of a society's working vocabulary is an 
 
 ---
 
+## Interlude: Optimal Complexity
+
+Two instincts dominate thinking about how societies should be run, and each is reasonable. The first says the trouble is complication. There are too many rules, agencies and exceptions, and a few clear principles honestly applied would do better. The second says the trouble is naivety. The world is intricate, every rule was written because something went wrong, and people who want to sweep rules away have not met the cases the rules were for.
+
+Each is right about the other. A society run on a few principles meets a case its principles cannot describe, and then it either forces the case into a shape that does not fit or pretends the case did not happen. That is how ideologies fail. A society that writes a rule after every incident ends up with a rulebook that describes its own past in perfect detail and has nothing useful to say about tomorrow. That is how bureaucracies fail.
+
+Statistics has names for both errors. A model with too few parts cannot represent what is in front of it, and is said to underfit. A model with a part for every observation reproduces its history exactly and fails on anything new, and is said to overfit. Both are detected the same way, by confronting the model with cases it was not built from.
+
+So is there a right amount? Ashby's law gives a floor. A system must be at least as varied as the environment it has to respond to. Tainter gives a ceiling. Each added layer of structure returns less than the last, and past some point it returns less than it costs. Between the two lies a level of complexity that is as simple as the environment allows and no simpler.
+
+The difficulty is that this level moves. The environment changes, so the structure that was sufficient for one generation is a shortfall or a surplus for the next. No design fixed in advance can sit at the optimum for long. What can be designed is the pair of processes that keep a system near it: one that adds structure when a real case cannot be handled, and one that removes structure when it has stopped earning its place.
+
+Nearly every institution has the first and lacks the second. Adding a rule has a sponsor, the person the last failure hurt. Removing one has none. So complexity ratchets upward past the point of negative return, and simplification arrives only as collapse.
+
+The strongest objection is that the optimum cannot be located. Nobody can say in advance whether a given rule is the one too many, and a standing pressure against complexity will sometimes remove a rule whose purpose was real and had been forgotten. That is true, and it is why what follows does not try to name the right level. Section 4 states constraints, the failures a system must avoid, and leaves the rest open. It treats the settings as dials that communities tune and compare. And it requires both processes, the one that adds and the one that removes, to be working at all times.
+
+---
+
 ## 4. Principles of a Cooperative Society: Requirements for Supporting a Wide Cooperation Radius
 
 This section defines an **interface specification** for governance systems—an abstract interface describing what any functional cooperative society must accomplish, independent of implementation details. The goal is not to prescribe mechanisms but to specify what any governance system must satisfy to support a wide cooperation radius up to civilizational scale.
