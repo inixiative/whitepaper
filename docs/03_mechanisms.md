@@ -2206,6 +2206,10 @@ These mechanisms don't eliminate capture risk—nothing can—but they shift str
 
 **The proposal:** Back community tokens with **energy rather than fiat or scarce commodities**. A kilowatt-hour (kWh) token represents a fixed unit of energy produced.
 
+The central claim is simpler than the mechanism. Every currency so far has been a proxy. A gold coin is worth something because other people want gold, and gold is wanted mostly because it is scarce. A dollar is worth something because a state says so and others accept it. In both cases the money stands in for value that lives somewhere else, and whoever controls the stand-in can pull it apart from the thing it stands for. That gap is where debasement and the Cantillon Effect happen.
+
+A kilowatt-hour is not a stand-in. It heats or cools a house, moves a vehicle, runs a factory or a computation, and can be turned into fuel. Everything an economy does is energy being transformed, so a claim on a fixed quantity of energy is a claim on the thing all other goods are made from. A token redeemable for a kilowatt-hour is useful to its holder whether or not anyone else agrees to accept it. Money stops being an abstraction that points at value and becomes a unit of it. The properties listed below follow from that one fact. Its condition is redemption: the token carries this value only as far as its holder can actually draw the energy, which is why verification and delivery are the hard problems of this section and not details of it.
+
 #### Why Energy Backing Makes Sense
 
 1. **Fundamental to all economic activity.** Nothing happens without energy. Unlike gold (merely valuable) or fiat (merely agreed-upon), energy has intrinsic productive use.
