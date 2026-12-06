@@ -1405,7 +1405,7 @@ Before specifying what a successor system must be, this section catalogues what 
 
 | Failure | Where the catalogue records it | Principles that answer it |
 |---|---|---|
-| Succession and leader-quality variance | Athens (no successor training), imperial Rome, communist single-party, fascist single-party, modern China, single autocrat | §4.7 (age-weighted influence). §4.9 governs the retirement of institutions, not the choice of leaders. Thinly covered. |
+| Succession and leader-quality variance | Athens (no successor training), imperial Rome, communist single-party, fascist single-party, modern China, single autocrat | §4.9A, §4.7 (age-weighted influence) |
 | Elite capture; rent that outlives its function | Roman republic, feudalism, absolutism, liberal democracy | §4.5, §4.7, §4.7A, §4.15A, §4.17A, §4.18, §4.23 |
 | Information distortion; collective judgement that can be steered | Athens, communist single-party, liberal democracy | §4.2, §4.4, §4.13, §4.14, §4.17 |
 | Over-centralization; a single point of failure | Absolutism, communist single-party, fascist single-party, modern China | §4.8, §4.12, §4.15A, §4.19 |
@@ -1414,11 +1414,11 @@ Before specifying what a successor system must be, this section catalogues what 
 | Fiscal overreach and debasement | Absolutism, liberal democracy | §4.7A, §4.18 |
 | Denied exit; the individual subordinated | Communist single-party, fascist single-party | §4.10, §4.15 |
 | Loss of continuity and memory | Athens | §4.2, §4.17B |
-| Demographic collapse | Modern China | §4.20 |
+| Demographic collapse | Modern China | §4.20, §4.21, §4.22 |
 | The scale limit | Tribal / Dunbar-scale | §4.1, §4.3, §4.8 |
 | Ossification after success | Every form that outlived its founding conditions | §4.9, §4.11, §4.16, §4.19 |
 
-Two rows are open constraints. Succession is the most frequent failure in the catalogue, in six of twelve forms, and has the thinnest answer in the principles. Dependence on war or expansion has none. A specification that claims to be a constraint set has to say where it does not yet meet one.
+Succession is the most frequent failure in the catalogue, in six of twelve forms, and has its own principle in §4.9A. One row is an open constraint: dependence on war or expansion has no principle answering it. A specification that claims to be a constraint set has to say where it does not yet meet one.
 
 **Mapping principles to failure modes.** Each §4.x principle below is the structural prophylactic against one or more catalogue entries:
 
@@ -1432,6 +1432,7 @@ Two rows are open constraints. Succession is the most frequent failure in the ca
 - **§4.7A Collective Action Against Concentrated Private Power** → against feudal rent extraction, current asset-inflation rentier feudalization.
 - **§4.8 Subsidiarity** → against absolutist over-centralization, communist top-down failure.
 - **§4.9 Lifecycle Management** → against fascism's no-successor void, absolutism's heredity lottery, autocratic quality-variance.
+- **§4.9A Succession Without Inheritance** → against the succession failures of imperial Rome, the single-party states and the single autocrat; against the closing of a governing class.
 - **§4.10 Voluntary Association and Exit Friction** → against communist exit denial; balanced against atomization-by-frictionless-exit.
 - **§4.11 Continuous Adaptation** → against every system that ossified after initial success, including modern Western liberal democracy's current ossification.
 - **§4.12 Cohesion Without Uniformity** → against communist and absolutist monoculture, where one error fails everywhere at once; against theocratic schism at the opposite extreme.
@@ -1446,6 +1447,7 @@ Two rows are open constraints. Succession is the most frequent failure in the ca
 - **§4.18 Single-Claim Assets** → against absolutist fiscal overreach and current asset-inflation transfer, both financed by claims exceeding what underlies them.
 - **§4.19 Light Touch Intervention** → against communist central-planning catastrophe (the Great Leap Forward), irreversible intervention in any form.
 - **§4.20 Reproductive Viability** → against demographic collapse (modern China's exhausted substrate).
+- **§4.21 Distinguish Care from Autonomy** and **§4.22 Sustainable Equilibrium for Women's Roles** → against the same demographic collapse; §4.21 is stated as the precondition for §4.20.
 - **§4.23 Differentiated Cohort Architecture** → against the undifferentiated Athenian assembly on one side and, on the other, the narrower cohort that rewrites the rules to entrench itself (the Roman Senate, the party-state).
 
 The §4 specification is therefore not a wish list; it is a constraint set. Each principle traces to a known historical failure mode, and a successor system must satisfy every constraint simultaneously or it will fall to a failure mode that has already killed someone else's civilization.
@@ -2631,6 +2633,39 @@ Policies get repealed. Ideas get rejected. People get condemned. Sometimes this 
 **Why this matters:** Without these mechanisms, being correct-but-early becomes a losing strategy. Heterodox research becomes suicidal. Premature policy changes become irreversible even when proven wrong. The system optimizes for immediate consensus rather than long-term truth.
 
 **Example:** Barry Marshall was ridiculed for two decades for claiming bacteria caused ulcers, eventually won a Nobel Prize. Thorium molten salt reactors were defunded in 1969; institutional knowledge was lost, making revival prohibitively expensive 50+ years later despite demonstrated success. Systems must be able to recognize and correct such errors.
+
+### 4.9A Succession Without Inheritance
+
+Most people who think about succession think about the top job: who follows the founder, the president, the king. The catalogue in §4.0 says that is the right place to look. Succession is its most frequent cause of death, recorded in six of twelve forms.
+
+The difficulty starts with an ordinary motive. People want their children to do better than they did. That wish is among the strongest forces a society can draw on, and a system that gives it no outlet loses the effort of its most capable members. But the wish has two outlets. A parent can make the child more able, through time, teaching and example. Or a parent can secure the child's position, by passing on an office, closing a profession, or bending a rule. The first takes nothing from anyone else's children. The second does. If the second is available it will be used, because it is cheaper and more certain than the first.
+
+Leaders face the same choice about their successors, with a further problem. A leader needs loyal lieutenants to govern and a capable successor to be replaced by, and the two are rarely the same people. A capable heir is a rival while the leader still holds office. Left to choose, incumbents pick for loyalty.
+
+The cases that worked took the choice away. Venice selected its doge through ten alternating rounds of lottery and election. He could not name an heir, his sons were barred from high office, and after his death a commission audited his conduct and could fine his estate. Rome's most stable run of emperors was chosen by adoption and ended when one of them had a son. Singapore has each cohort of ministers choose its own leader. The counter-case is as instructive. China's term limits produced two orderly handovers, but the limits were rules the incumbent could change, and in 2018 he changed them.
+
+Venice also shows the limit. In 1297 it closed its Great Council to a fixed set of families. No family could inherit the dogeship, so the advantage moved up a level and the whole governing class became hereditary. Blocking inheritance of an office is not enough if a group can still inherit the pool the office is drawn from.
+
+**Requirements:**
+
+- **The incumbent does not choose the successor.** An incumbent may train candidates and may recommend. The selection belongs to a body the incumbent does not control.
+- **Succession rules sit outside the incumbent's authority.** They are part of the structure anchored in the broadest cohort (§4.23), so that a leader cannot rewrite the terms of their own replacement.
+- **Neither the office nor its pool is heritable.** Entry to the group from which leaders are drawn must stay open, and no cohort may close it to newcomers.
+- **Building capability is unrestricted; restricting access is barred.** The test is the one this document applies to association: does the act raise your own child's ability, or does it limit someone else's access? A family that produces able children generation after generation has earned its standing for as long as it keeps doing so.
+- **The fall must be real.** A position held without performance lapses (§4.9). A contest in which the children of the successful cannot lose is not a contest.
+- **A broad floor.** Enough is provided generally that ability can surface wherever it appears. The floor does a second job: parents rig the contest hardest where losing is ruinous, so making a fall survivable weakens the motive to cheat.
+- **Training successors is a duty of office,** and more than one candidate is developed. Athens, with no successor training, is the catalogue's first entry.
+- **The leader's reward depends on what follows.** Post-tenure accountability (Document 3, §6.5.1) ties part of a leader's payoff to outcomes after they leave, so that a successor's success becomes the leader's own.
+
+**Failure mode if violated:** Leaders select for loyalty and quality declines with each handover, or the handover is settled by force. Where position can be passed on, effort moves from building ability to securing rules, and the governing class closes.
+
+**Success criteria:**
+- Handovers occur on schedule and without contest over the rules
+- Successors are regularly drawn from outside the incumbent's family and close circle
+- Children of office-holders are found across the range of outcomes, including ordinary ones
+- New entrants reach the leadership pool at a steady rate across generations
+
+**The trade-off:** This does not equalize outcomes and is not meant to. Families differ in what they hand down, and Clark's surname studies find that advantage persists for many generations even in the most egalitarian societies. The requirement is a fair contest with real stakes at both ends.
 
 ### 4.10 Voluntary Association and Exit Friction
 
