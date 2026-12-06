@@ -1400,7 +1400,7 @@ Society has been running on hidden defaults—parameters set by path dependence,
 
 ### 4.0 The Catalogue of Governance Failure Modes
 
-Before specifying what a successor system must be, this section catalogues what every prior system *failed at*. The §4 principles that follow are not abstract virtues, nor a wish list of features a good society would have; they are structural prophylactics against named historical failure modes. This converts the design problem from "design an ideal society" (a question that admits infinite arbitrary answers) into "satisfy this checklist of avoidance criteria" (a determinate problem). Every entry below names a governance form, its characteristic failure mode, the canonical historical case, and the underlying mechanism. The §4.x principles map onto these entries: each principle exists to prevent one or more specific failures in this table.
+Before specifying what a successor system must be, this section catalogues what every prior system *failed at*. The principles that follow are not abstract virtues, nor a wish list of features a good society would have; they are structural prophylactics against named historical failure modes. This converts the design problem from "design an ideal society" (a question that admits infinite arbitrary answers) into "satisfy this checklist of avoidance criteria" (a determinate problem). Every entry below names a governance form, its characteristic failure mode, the canonical historical case, and the underlying mechanism. The §4.x principles map onto these entries: each principle exists to prevent one or more specific failures in this table.
 
 | Governance form | Characteristic failure mode | Canonical case | Underlying mechanism |
 |---|---|---|---|
@@ -1423,53 +1423,53 @@ Before specifying what a successor system must be, this section catalogues what 
 
 | Failure | Where the catalogue records it | Principles that answer it |
 |---|---|---|
-| Succession and leader-quality variance | Athens (no successor training), imperial Rome, communist single-party, fascist single-party, modern China, single autocrat | §4.9A, §4.7 (age-weighted influence) |
-| Elite capture; rent that outlives its function | Roman republic, feudalism, absolutism, liberal democracy | §4.5, §4.7, §4.7A, §4.15A, §4.17A, §4.18, §4.23 |
-| Information distortion; collective judgement that can be steered | Athens, communist single-party, liberal democracy | §4.2, §4.4, §4.13, §4.14, §4.17 |
-| Over-centralization; a single point of failure | Absolutism, communist single-party, fascist single-party, modern China | §4.8, §4.12, §4.15A, §4.19 |
-| Legitimacy resting on claims reality can contradict; schism | Theocracy, absolutism, modern China | §4.4, §4.11, §4.12 |
-| Dependence on war or expansion | Roman republic, absolutism, fascist single-party | §4.12A |
-| Fiscal overreach and debasement | Absolutism, liberal democracy | §4.7A, §4.18 |
-| Denied exit; the individual subordinated | Communist single-party, fascist single-party | §4.10, §4.15 |
-| Loss of continuity and memory | Athens | §4.2, §4.17B |
-| Demographic collapse | Modern China | §4.20, §4.21, §4.22 |
-| The scale limit | Tribal / Dunbar-scale | §4.1, §4.3, §4.8 |
-| Ossification after success | Every form that outlived its founding conditions | §4.9, §4.11, §4.16, §4.19 |
+| Succession and leader-quality variance | Athens (no successor training), imperial Rome, communist single-party, fascist single-party, modern China, single autocrat | Succession Without Inheritance, Constraining Elites (age-weighted influence) |
+| Elite capture; rent that outlives its function | Roman republic, feudalism, absolutism, liberal democracy | Make Defection Costly, Constraining Elites, Collective Action Against Private Power, Plural Power Centres, Unbundled Language, Single-Claim Assets, Cohort Architecture |
+| Information distortion; collective judgement that can be steered | Athens, communist single-party, liberal democracy | Memory and Truth, Sensemaking, Resist the Tyranny of Metrics, Preference Intensity, Institutional Differentiation |
+| Over-centralization; a single point of failure | Absolutism, communist single-party, fascist single-party, modern China | Subsidiarity, Cohesion Without Uniformity, Plural Power Centres, Light Touch Intervention |
+| Legitimacy resting on claims reality can contradict; schism | Theocracy, absolutism, modern China | Sensemaking, Continuous Adaptation, Cohesion Without Uniformity |
+| Dependence on war or expansion | Roman republic, absolutism, fascist single-party | Binding Without War |
+| Fiscal overreach and debasement | Absolutism, liberal democracy | Collective Action Against Private Power, Single-Claim Assets |
+| Denied exit; the individual subordinated | Communist single-party, fascist single-party | Exit Friction, Rights Subsidiarity |
+| Loss of continuity and memory | Athens | Memory and Truth, Stable Differentiation |
+| Demographic collapse | Modern China | Reproductive Viability, Care and Autonomy, Women's Roles |
+| The scale limit | Tribal / Dunbar-scale | Cooperation, Scale-Free Cooperation, Subsidiarity |
+| Ossification after success | Every form that outlived its founding conditions | Lifecycle Management, Continuous Adaptation, Conscious Tuning, Light Touch Intervention |
 
-Every row has at least one principle answering it. That is a claim of coverage, not of sufficiency. Succession, the most frequent failure in the catalogue, has its own principle in §4.9A. Dependence on war is answered by §4.12A, whose requirement is met by communities of religious practice and not yet shown to be met at civic scale.
+Every row has at least one principle answering it. That is a claim of coverage, not of sufficiency. Succession, the most frequent failure in the catalogue, has its own principle, Succession Without Inheritance. Dependence on war is answered by Binding Without War, whose requirement is met by communities of religious practice and not yet shown to be met at civic scale.
 
-**Mapping principles to failure modes.** Each §4.x principle below is the structural prophylactic against one or more catalogue entries:
+**Mapping principles to failure modes.** Each principle below is the structural prophylactic against one or more catalogue entries:
 
-- **§4.1 Cooperation (Axelrod Principles)** → against Roman civil-war defection dynamics, communist defection-from-honest-reporting, current accountability-vacuum-driven defection.
-- **§4.2 Memory and Truth** → against Athenian no-continuity, communist information distortion, current epistemic fragmentation.
-- **§4.3 Scale-Free Cooperation** → against the Dunbar limit; against every form's eventual scale-related failure.
-- **§4.4 Sensemaking Infrastructure** → against communist information distortion, theocratic substrate-falsification brittleness, current epistemic fragmentation.
-- **§4.5 Make Defection Costly** → against feudalism's protection-bargain hollowing, the accountability vacuum across imperial and modern forms.
-- **§4.6 Accountability and Intent** → against imperial Roman succession coups, modern bureaucratic responsibility diffusion.
-- **§4.7 Constraining and Aligning Elites** → against the Roman / feudal / absolutist / current elite-capture pattern.
-- **§4.7A Collective Action Against Concentrated Private Power** → against feudal rent extraction, current asset-inflation rentier feudalization.
-- **§4.8 Subsidiarity** → against absolutist over-centralization, communist top-down failure.
-- **§4.9 Lifecycle Management** → against fascism's no-successor void, absolutism's heredity lottery, autocratic quality-variance.
-- **§4.9A Succession Without Inheritance** → against the succession failures of imperial Rome, the single-party states and the single autocrat; against the closing of a governing class.
-- **§4.10 Voluntary Association and Exit Friction** → against communist exit denial; balanced against atomization-by-frictionless-exit.
-- **§4.11 Continuous Adaptation** → against every system that ossified after initial success, including modern Western liberal democracy's current ossification.
-- **§4.12 Cohesion Without Uniformity** → against communist and absolutist monoculture, where one error fails everywhere at once; against theocratic schism at the opposite extreme.
-- **§4.12A Binding Without War** → against fascist mobilization that requires expansion, absolutist dependence on war, and cohesion that dissolves in peace.
-- **§4.13 Resist the Tyranny of Metrics** → against communist information distortion (the plan target reported in place of the harvest), current measurement-as-control.
-- **§4.14 Preference Intensity** → against the low-bandwidth vote shared by the Athenian assembly and modern liberal democracy, where a bare majority carries a decision whatever is at stake on each side.
-- **§4.15 Rights Subsidiarity** → against communist exit denial, fascist subordination of the individual, the unconstrained majority of direct democracy.
-- **§4.15A Plural Power Centres** → against single-party and absolutist concentration, the single point of failure at the top.
-- **§4.16 Conscious Tuning** → against the catalogue's joint finding: each form fixed one balance, could not move it, and was killed by the failure on the other side.
-- **§4.17 Institutional Differentiation** → against one function absorbing the rest: the party in communist states, the church in theocracy, finance in current liberal democracy.
-- **§4.17A Unbundled Language** → against rent that survives under the name of the function it replaced: feudal dues called protection, current extraction called property or markets.
-- **§4.17B Stable Differentiation** → against Athenian loss of institutional memory; against the dominance of one domain named under §4.17.
-- **§4.18 Single-Claim Assets** → against absolutist fiscal overreach and current asset-inflation transfer, both financed by claims exceeding what underlies them.
-- **§4.19 Light Touch Intervention** → against communist central-planning catastrophe (the Great Leap Forward), irreversible intervention in any form.
-- **§4.20 Reproductive Viability** → against demographic collapse (modern China's exhausted substrate).
-- **§4.21 Distinguish Care from Autonomy** and **§4.22 Sustainable Equilibrium for Women's Roles** → against the same demographic collapse; §4.21 is stated as the precondition for §4.20.
-- **§4.23 Differentiated Cohort Architecture** → against the undifferentiated Athenian assembly on one side and, on the other, the narrower cohort that rewrites the rules to entrench itself (the Roman Senate, the party-state).
+- **Cooperation (Axelrod Principles)** → against Roman civil-war defection dynamics, communist defection-from-honest-reporting, current accountability-vacuum-driven defection.
+- **Memory and Truth** → against Athenian no-continuity, communist information distortion, current epistemic fragmentation.
+- **Scale-Free Cooperation** → against the Dunbar limit; against every form's eventual scale-related failure.
+- **Sensemaking Infrastructure** → against communist information distortion, theocratic substrate-falsification brittleness, current epistemic fragmentation.
+- **Make Defection Costly** → against feudalism's protection-bargain hollowing, the accountability vacuum across imperial and modern forms.
+- **Accountability and Intent** → against imperial Roman succession coups, modern bureaucratic responsibility diffusion.
+- **Constraining and Aligning Elites** → against the Roman / feudal / absolutist / current elite-capture pattern.
+- **Collective Action Against Concentrated Private Power** → against feudal rent extraction, current asset-inflation rentier feudalization.
+- **Subsidiarity** → against absolutist over-centralization, communist top-down failure.
+- **Lifecycle Management** → against fascism's no-successor void, absolutism's heredity lottery, autocratic quality-variance.
+- **Succession Without Inheritance** → against the succession failures of imperial Rome, the single-party states and the single autocrat; against the closing of a governing class.
+- **Voluntary Association and Exit Friction** → against communist exit denial; balanced against atomization-by-frictionless-exit.
+- **Continuous Adaptation** → against every system that ossified after initial success, including modern Western liberal democracy's current ossification.
+- **Cohesion Without Uniformity** → against communist and absolutist monoculture, where one error fails everywhere at once; against theocratic schism at the opposite extreme.
+- **Binding Without War** → against fascist mobilization that requires expansion, absolutist dependence on war, and cohesion that dissolves in peace.
+- **Resist the Tyranny of Metrics** → against communist information distortion (the plan target reported in place of the harvest), current measurement-as-control.
+- **Preference Intensity** → against the low-bandwidth vote shared by the Athenian assembly and modern liberal democracy, where a bare majority carries a decision whatever is at stake on each side.
+- **Rights Subsidiarity** → against communist exit denial, fascist subordination of the individual, the unconstrained majority of direct democracy.
+- **Plural Power Centres** → against single-party and absolutist concentration, the single point of failure at the top.
+- **Conscious Tuning** → against the catalogue's joint finding: each form fixed one balance, could not move it, and was killed by the failure on the other side.
+- **Institutional Differentiation** → against one function absorbing the rest: the party in communist states, the church in theocracy, finance in current liberal democracy.
+- **Unbundled Language** → against rent that survives under the name of the function it replaced: feudal dues called protection, current extraction called property or markets.
+- **Stable Differentiation** → against Athenian loss of institutional memory; against the dominance of one domain named under Institutional Differentiation.
+- **Single-Claim Assets** → against absolutist fiscal overreach and current asset-inflation transfer, both financed by claims exceeding what underlies them.
+- **Light Touch Intervention** → against communist central-planning catastrophe (the Great Leap Forward), irreversible intervention in any form.
+- **Reproductive Viability** → against demographic collapse (modern China's exhausted substrate).
+- **Distinguish Care from Autonomy** and **Sustainable Equilibrium for Women's Roles** → against the same demographic collapse; the first is stated as the precondition for reproductive viability.
+- **Differentiated Cohort Architecture** → against the undifferentiated Athenian assembly on one side and, on the other, the narrower cohort that rewrites the rules to entrench itself (the Roman Senate, the party-state).
 
-The §4 specification is therefore not a wish list; it is a constraint set. Each principle traces to a known historical failure mode, and a successor system must satisfy every constraint simultaneously or it will fall to a failure mode that has already killed someone else's civilization.
+The specification is therefore not a wish list; it is a constraint set. Each principle traces to a known historical failure mode, and a successor system must satisfy every constraint simultaneously or it will fall to a failure mode that has already killed someone else's civilization.
 
 ---
 
@@ -2492,7 +2492,7 @@ The cheapest test of whether a society is working is to ask its members a handfu
 
 The objection is that people answer such questions badly. In most years that crime falls in the United States, a majority tells pollsters it is rising. The same respondents who say the country is going to ruin rate their own finances, their own school and their own representative well. If the broad signal can be this wrong, it cannot be sovereign.
 
-Look at where it goes wrong, though. People are accurate about what they deal with directly and unreliable about what reaches them through someone else's selection. In the terms of §3.1, the first answer comes from signals the person samples for themselves, and the second from a substrate that chose what to carry. An answer about national crime measures the media layer, not the street. The error sits in the substrate, not in the people.
+Look at where it goes wrong, though. People are accurate about what they deal with directly and unreliable about what reaches them through someone else's selection. The first answer comes from signals the person samples for themselves, and the second from a substrate that chose what to carry. An answer about national crime measures the media layer, not the street. The error sits in the substrate, not in the people.
 
 So a judgement should carry the most weight at the scale its holder can observe, and less at each scale beyond it. A resident's view of their town, their employer or the office they dealt with last month is evidence. Their view of the nation is mostly a report on what they were shown. This is subsidiarity applied to signals as well as to decisions: a person acts strongest at the most local scale and much more weakly at the largest shared one, and a larger scale is judged by passing the local answers up the tiers, not by asking everyone about the whole.
 
@@ -2664,13 +2664,13 @@ Succession is the most frequent cause of death in the §4.0 catalogue, recorded 
 **Requirements:**
 
 - **The incumbent does not choose the successor.** An incumbent may train candidates and may recommend. The selection belongs to a body the incumbent does not control.
-- **Succession rules sit outside the incumbent's authority.** They are part of the structure anchored in the broadest cohort (§4.23), so that a leader cannot rewrite the terms of their own replacement.
+- **Succession rules sit outside the incumbent's authority.** They are part of the structure anchored in the broadest cohort, so that a leader cannot rewrite the terms of their own replacement.
 - **Neither the office nor its pool is heritable.** Entry to the group from which leaders are drawn must stay open, and no cohort may close it to newcomers.
 - **Building capability is unrestricted; restricting access is barred.** The test is the one this document applies to association: does the act raise your own child's ability, or does it limit someone else's access? A family that produces able children generation after generation has earned its standing for as long as it keeps doing so.
 - **The fall must be real.** A position held without performance lapses (§4.9). A contest in which the children of the successful cannot lose is not a contest.
 - **A broad floor.** Enough is provided generally that ability can surface wherever it appears. The floor does a second job: parents rig the contest hardest where losing is ruinous, so making a fall survivable weakens the motive to cheat.
 - **Training successors is a duty of office,** and more than one candidate is developed. Athens, with no successor training, is the catalogue's first entry.
-- **The leader's reward depends on what follows.** Post-tenure accountability (Document 3, §6.5.1) ties part of a leader's payoff to outcomes after they leave, so that a successor's success becomes the leader's own.
+- **The leader's reward depends on what follows.** Post-tenure accountability ties part of a leader's payoff to outcomes after they leave, so that a successor's success becomes the leader's own.
 
 **Failure mode if violated:** Leaders select for loyalty and quality declines with each handover, or the handover is settled by force. Where position can be passed on, effort moves from building ability to securing rules, and the governing class closes.
 
@@ -2831,7 +2831,7 @@ Cohesion at scale has usually been supplied by an external enemy. A system that 
 
 **Mixed by design:** Service units draw across region, class and background. Members do not choose their unit by affinity for the period of service.
 
-**Form is local, existence is core:** The kind and length of service are set at the most local feasible level (§4.8) and may be tuned (§4.16). Whether the obligation exists is not a local option.
+**Form is local, existence is core:** The kind and length of service are set at the most local feasible level and may be tuned. Whether the obligation exists is not a local option.
 
 **A common project beyond maintenance:** The system sustains at least one demanding goal outside itself, whose success or failure is visible and which requires competence to pursue. The goal provides something to push against that is not another people.
 
@@ -2842,12 +2842,12 @@ Cohesion at scale has usually been supplied by an external enemy. A system that 
 **Failure mode if violated:** Cohesion decays in peace and the internal contest takes over, or leaders restore cohesion by finding an enemy, outside the system or within it.
 
 **Success criteria:**
-- Local reads of fairness and trust (§4.8) hold steady through long periods without external threat
+- Local reads of fairness and trust hold steady through long periods without external threat
 - Members of every class complete the same service under the same conditions
 - Recipients of service value it as they would paid work
 - Hostility between groups of members does not rise as external threat falls
 
-**What is established and what is open:** Binding without war is demonstrated. Communities of demanding shared practice, where membership means doing a set of recurring and costly things together, hold their members across generations with no enemy and in some cases as committed pacifists. The source of the binding is the practice. Two things remain open. The demonstrated cases are religious, and the evidence from intentional communities is that costly requirements lengthen the life of religious ones and not of secular ones. They are also small and self-selected. Whether a civic obligation binds without a sacred frame, and across a large and plural membership, is what this principle has still to show. Document 3 §5.5 sets out the service mechanism and the limits of the evidence for it.
+**What is established and what is open:** Binding without war is demonstrated. Communities of demanding shared practice, where membership means doing a set of recurring and costly things together, hold their members across generations with no enemy and in some cases as committed pacifists. The source of the binding is the practice. Two things remain open. The demonstrated cases are religious, and the evidence from intentional communities is that costly requirements lengthen the life of religious ones and not of secular ones. They are also small and self-selected. Whether a civic obligation binds without a sacred frame, and across a large and plural membership, is what this principle has still to show.
 
 ### 4.13 Resist the Tyranny of Metrics
 
