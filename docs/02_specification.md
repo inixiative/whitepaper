@@ -1401,6 +1401,25 @@ Before specifying what a successor system must be, this section catalogues what 
 
 **What the catalogue jointly forces.** Every historical system optimized for avoiding one failure mode and was killed by another. Athens prioritized broad participation and died from no continuity. Rome built the most sophisticated republican mixed constitution of antiquity and died from elite overproduction and military client-patronage. Feudalism solved local protection and died when protection nationalized but rent persisted. Absolutism solved feudal fragmentation and died of fiscal-military overreach. Liberal democracy solved arbitrary executive power and is dying of managerial-rentier capture. Communism solved capital concentration and died of information distortion and economic calculation. Fascism solved leftist class mobilization and died of war-economy dependence and successor void. **No historical system has avoided all of these failure modes simultaneously at civilizational scale.** Small-scale or specific-context survivors exist — Venice's commercial republic held ~1,000 years before Napoleon; Switzerland's federated direct democracy has held ~700; Iceland's Althing operated ~400 years before Norwegian conquest — but each operated at scales and under external conditions that did not test all the failure modes the present system must address, and none has been validated under the combination of population scale, technological substrate, and elite-capture pressure a modern successor would face. The design problem §4 addresses is therefore not "select among historical models" but "synthesize structural features no historical system has combined at scale."
 
+**The same failures, counted once.** The catalogue is organized by form of government, so a failure that recurs appears in several rows. Read by failure instead, it shows how often each one has killed a system and which principles answer it.
+
+| Failure | Where the catalogue records it | Principles that answer it |
+|---|---|---|
+| Succession and leader-quality variance | Athens (no successor training), imperial Rome, communist single-party, fascist single-party, modern China, single autocrat | §4.7 (age-weighted influence). §4.9 governs the retirement of institutions, not the choice of leaders. Thinly covered. |
+| Elite capture; rent that outlives its function | Roman republic, feudalism, absolutism, liberal democracy | §4.5, §4.7, §4.7A, §4.15A, §4.17A, §4.18, §4.23 |
+| Information distortion; collective judgement that can be steered | Athens, communist single-party, liberal democracy | §4.2, §4.4, §4.13, §4.14, §4.17 |
+| Over-centralization; a single point of failure | Absolutism, communist single-party, fascist single-party, modern China | §4.8, §4.12, §4.15A, §4.19 |
+| Legitimacy resting on claims reality can contradict; schism | Theocracy, absolutism, modern China | §4.4, §4.11, §4.12 |
+| Dependence on war or expansion | Roman republic, absolutism, fascist single-party | None yet |
+| Fiscal overreach and debasement | Absolutism, liberal democracy | §4.7A, §4.18 |
+| Denied exit; the individual subordinated | Communist single-party, fascist single-party | §4.10, §4.15 |
+| Loss of continuity and memory | Athens | §4.2, §4.17B |
+| Demographic collapse | Modern China | §4.20 |
+| The scale limit | Tribal / Dunbar-scale | §4.1, §4.3, §4.8 |
+| Ossification after success | Every form that outlived its founding conditions | §4.9, §4.11, §4.16, §4.19 |
+
+Two rows are open constraints. Succession is the most frequent failure in the catalogue, in six of twelve forms, and has the thinnest answer in the principles. Dependence on war or expansion has none. A specification that claims to be a constraint set has to say where it does not yet meet one.
+
 **Mapping principles to failure modes.** Each §4.x principle below is the structural prophylactic against one or more catalogue entries:
 
 - **§4.1 Cooperation (Axelrod Principles)** → against Roman civil-war defection dynamics, communist defection-from-honest-reporting, current accountability-vacuum-driven defection.
@@ -1415,6 +1434,19 @@ Before specifying what a successor system must be, this section catalogues what 
 - **§4.9 Lifecycle Management** → against fascism's no-successor void, absolutism's heredity lottery, autocratic quality-variance.
 - **§4.10 Voluntary Association and Exit Friction** → against communist exit denial; balanced against atomization-by-frictionless-exit.
 - **§4.11 Continuous Adaptation** → against every system that ossified after initial success, including modern Western liberal democracy's current ossification.
+- **§4.12 Cohesion Without Uniformity** → against communist and absolutist monoculture, where one error fails everywhere at once; against theocratic schism at the opposite extreme.
+- **§4.13 Resist the Tyranny of Metrics** → against communist information distortion (the plan target reported in place of the harvest), current measurement-as-control.
+- **§4.14 Preference Intensity** → against the low-bandwidth vote shared by the Athenian assembly and modern liberal democracy, where a bare majority carries a decision whatever is at stake on each side.
+- **§4.15 Rights Subsidiarity** → against communist exit denial, fascist subordination of the individual, the unconstrained majority of direct democracy.
+- **§4.15A Plural Power Centres** → against single-party and absolutist concentration, the single point of failure at the top.
+- **§4.16 Conscious Tuning** → against the catalogue's joint finding: each form fixed one balance, could not move it, and was killed by the failure on the other side.
+- **§4.17 Institutional Differentiation** → against one function absorbing the rest: the party in communist states, the church in theocracy, finance in current liberal democracy.
+- **§4.17A Unbundled Language** → against rent that survives under the name of the function it replaced: feudal dues called protection, current extraction called property or markets.
+- **§4.17B Stable Differentiation** → against Athenian loss of institutional memory; against the dominance of one domain named under §4.17.
+- **§4.18 Single-Claim Assets** → against absolutist fiscal overreach and current asset-inflation transfer, both financed by claims exceeding what underlies them.
+- **§4.19 Light Touch Intervention** → against communist central-planning catastrophe (the Great Leap Forward), irreversible intervention in any form.
+- **§4.20 Reproductive Viability** → against demographic collapse (modern China's exhausted substrate).
+- **§4.23 Differentiated Cohort Architecture** → against the undifferentiated Athenian assembly on one side and, on the other, the narrower cohort that rewrites the rules to entrench itself (the Roman Senate, the party-state).
 
 The §4 specification is therefore not a wish list; it is a constraint set. Each principle traces to a known historical failure mode, and a successor system must satisfy every constraint simultaneously or it will fall to a failure mode that has already killed someone else's civilization.
 
