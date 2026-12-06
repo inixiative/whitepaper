@@ -1418,7 +1418,7 @@ Before specifying what a successor system must be, this section catalogues what 
 | The scale limit | Tribal / Dunbar-scale | §4.1, §4.3, §4.8 |
 | Ossification after success | Every form that outlived its founding conditions | §4.9, §4.11, §4.16, §4.19 |
 
-Every row has at least one principle answering it. That is a claim of coverage, not of sufficiency. Succession, the most frequent failure in the catalogue, has its own principle in §4.9A. Dependence on war is answered by §4.12A, which states a requirement not yet shown to be satisfiable.
+Every row has at least one principle answering it. That is a claim of coverage, not of sufficiency. Succession, the most frequent failure in the catalogue, has its own principle in §4.9A. Dependence on war is answered by §4.12A, whose requirement is met by communities of religious practice and not yet shown to be met at civic scale.
 
 **Mapping principles to failure modes.** Each §4.x principle below is the structural prophylactic against one or more catalogue entries:
 
@@ -2802,7 +2802,7 @@ Cohesion at scale has usually been supplied by an external enemy. A system that 
 
 **Requirements:**
 
-**A standing shared obligation:** Every member contributes a defined portion of their time to work for the whole, as a period of service or as a recurring share. The obligation does not depend on the presence of a threat.
+**A standing shared obligation:** Every member contributes a defined portion of their time to work for the whole, as a period of service or as a recurring share. The obligation does not depend on the presence of a threat. A recurring practice binds more than a single episode, so a period of service is a floor and not the whole of the obligation.
 
 **Universal, with no purchasable exemption:** The binding effect comes from composition: every class in the same institution under the same conditions. Exemption by payment, status or connection voids it. Incapacity changes the form of service, not the obligation.
 
@@ -2826,7 +2826,7 @@ Cohesion at scale has usually been supplied by an external enemy. A system that 
 - Recipients of service value it as they would paid work
 - Hostility between groups of members does not rise as external threat falls
 
-**Open question:** Whether anything short of real danger binds as strongly is untested. This principle states a requirement the specification cannot yet show to be satisfiable. Document 3 §5.5 sets out the service mechanism and the limits of the evidence for it.
+**What is established and what is open:** Binding without war is demonstrated. Communities of demanding shared practice, where membership means doing a set of recurring and costly things together, hold their members across generations with no enemy and in some cases as committed pacifists. The source of the binding is the practice. Two things remain open. The demonstrated cases are religious, and the evidence from intentional communities is that costly requirements lengthen the life of religious ones and not of secular ones. They are also small and self-selected. Whether a civic obligation binds without a sacred frame, and across a large and plural membership, is what this principle has still to show. Document 3 §5.5 sets out the service mechanism and the limits of the evidence for it.
 
 ### 4.13 Resist the Tyranny of Metrics
 
