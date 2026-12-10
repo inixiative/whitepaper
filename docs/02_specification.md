@@ -2563,6 +2563,10 @@ We're not prescribing specific governance templates. We're requiring that system
 - Specialized decisions become incompetent (uninformed majority rules)
 - Temporary powers become permanent (emergency authorities never sunset)
 
+**Aside: The Thin-Waist Constraint (Why Subsidiarity Keeps Eroding)**
+
+Subsidiarity is not hard merely because rulers like power; it fights a real economic force. Standardized law and predictability across borders (international commercial law, safe travel, enforceable contracts) generate enormous short-term wealth, which creates continuous pressure from merchants, multinationals, and central courts to keep thickening the shared layer until local cultural membranes dissolve and N parallel experiments collapse into an N = 1 monoculture (see Document 1, `§2.4`). Surviving that trade-off requires a **thin-waist architecture**, analogous to TCP/IP in networking: standardize only the minimal inter-jurisdictional protocol required for physical safety of travelers, trade, contract settlement, and peaceful exit, while placing high constitutional friction against letting that shared layer swallow internal family law, schooling, and cultural charters. Interoperability enables commerce; capping how thick the interoperable waist can grow is what keeps civilizational diversity alive.
+
 ### 4.9 Lifecycle Management for All Institutions
 
 Olson's research on institutional sclerosis shows that stable societies accumulate rules and organizations until calcified into "institutional arteriosclerosis." The problem: institutions almost never sunset voluntarily. Each rule made sense when created, but rules don't expire when circumstances change. The result is regulatory accumulation until the system becomes impenetrable.
