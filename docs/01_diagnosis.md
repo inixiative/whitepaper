@@ -1448,6 +1448,10 @@ Both failure modes are fatal. A society cannot survive when its institutions eit
 
 ### 2.7 Why Previous Reform Attempts Failed
 
+<!-- REHOMED FROM §1.4b — integrate when editing §2.7 (coordinate with Federalist 51 in §2.1A) -->
+**The personnel trap.** Every major reform movement of the last 250 years has been personnel substitution—replacing bourgeoisie with proletariat, male elites with female elites, old insiders with "the people's elites." Each assumed that swapping who sits in the chair changes how power behaves. None succeeded, because the behavior of power is shaped by the constraint architecture channeling it, not the identity of the holder. Madison's *Federalist 51*—*"If men were angels, no government would be necessary"*—worked one layer deeper: build constraints that channel whoever holds office, across *both* overt and relational failure channels.
+<!-- /REHOMED -->
+
 Numerous attempts have been made to improve governance through technology and novel institutional designs. Understanding their failure modes is critical to designing systems that avoid repeating these mistakes.
 
 #### 2.7.1 Blockchain DAOs
@@ -1558,6 +1562,39 @@ Climate change requires 50-year thinking but gets 4-year election cycles. Emerge
 **Lesson:** Reform attempts failed because they either doubled down on quantification (prediction markets, social credit) or provided tools without power (e-democracy, participatory budgeting) or created rigid systems that couldn't adapt (DAOs, liquid democracy). Successful governance must balance measurement with illegibility, delegation with accountability, and adapt decision timeframes to match problem horizons.
 
 ### 2.8 Epistemic Fragmentation (The Sense-Making Crisis)
+
+<!-- REHOMED FROM §1.2a — integrate when editing §2.8 -->
+**Cargo Cult Thinking: The epistemological trap of complexity.** Physicist Richard Feynman coined "cargo cult science" after observing Pacific Islanders who, having seen military cargo planes deliver goods during WWII, built wooden runways and control towers hoping to summon the planes back. They copied the *form* without understanding the *function*—and genuinely expected results.
+
+This error is endemic to modern complexity. When systems become too intricate to understand, people copy surface features of successful processes without grasping why they work:
+
+- Corporations adopt "agile methodology" or "design thinking" as ritual, expecting innovation to follow from the vocabulary
+- Universities copy Harvard's structure without Harvard's endowment or selection effects
+- Governments implement "best practices" from Singapore or Denmark without the underlying conditions that made them work
+- Individuals mimic successful people's morning routines, reading lists, productivity systems—form without function
+
+The error is *sincere*. Cargo cult thinkers genuinely believe the rituals will produce results. They're not cynical—they're lost in complexity, grasping at visible patterns because the actual causal mechanisms are invisible. In a world too complex to understand from first principles, copying what seems to work elsewhere feels like the only available strategy.
+
+**HyperNormalisation: The inverse error.** Documentary filmmaker Adam Curtis, drawing on historian Alexei Yurchak's study of late Soviet society, identifies the opposite failure mode. Where cargo cult thinking is sincere belief in broken processes, HyperNormalisation is *resigned participation* in processes everyone knows are broken—because alternatives seem unimaginable or, more precisely, because the system actively crushes anyone who proposes them.
+
+The cynicism is *learned*. People watch alternatives get rejected, reformers get punished, deviants get crushed. After enough iterations, "no point trying" becomes the rational conclusion. This isn't passive resignation—it's resignation produced by observing the system's immune response to change. The result looks like cynicism, but it's really learned helplessness at institutional scale.
+
+Curtis argues that the 1970s marked a critical shift in how elites governed. When reality became too complex to manage—oil shocks, stagflation, geopolitical chaos in the Middle East, the collapse of Keynesian certainties—political and financial elites stopped trying to solve actual problems. Instead, they created a **simplified fake world** and governed that.
+
+This took three forms:
+
+**Financialization as control illusion:** The explosion of financial instruments, risk models, and derivatives wasn't just about profit—it was about creating the **illusion of control** over an uncontrollable economy. By turning everything into tradeable risk instruments, elites convinced themselves (and the public) that complex economic realities could be modeled, priced, and managed. The 2008 financial crisis revealed this as fantasy: the models were fundamentally wrong, but by then entire institutions had organized around them.
+
+**Metrics and dashboards as reality-substitutes:** McNamara's Vietnam body counts, corporate KPIs, school test scores, economic indicators—all became proxies for actual reality. Scott's critique of legibility operates here: when you can only manage what you can measure, you start optimizing the measurements rather than the underlying reality. This is Goodhart's Law at civilizational scale: when a measure becomes a target, it ceases to be a good measure. CPI is the canonical example: hedonic adjustments assume your "better" phone offsets its higher price, substitution effects assume you'll buy chicken when beef gets expensive, owner's equivalent rent replaces actual housing costs. The methodology changes whenever the number gets inconvenient. The measure matters for policy, so the measure gets managed.
+
+**Narrative management over problem-solving:** Rather than fix underlying dysfunctions (declining wages, institutional sclerosis, social fragmentation), elites managed **perception** of the dysfunctions. Marketing, PR, think tanks, media coordination—all designed to shape how people experienced reality rather than changing the reality itself. Everyone knew it was fake (hypernormalization), but the alternative—admitting that problems were unsolvable within existing frameworks—was too threatening to contemplate.
+
+**Connection to other mechanisms:** Curtis's thesis explains the cultural dimension of what the other theorists describe structurally. Tainter shows institutions becoming too complex to manage. Jiang shows bureaucracies optimizing metrics over mission. Curtis shows how this complexity collapse manifests psychologically: elites retreat into simplified models, metrics, and narratives because the actual system has become ungovernable. The fake world is easier to manage than the real one, so the fake world becomes the official reality.
+
+This is why resisting the tyranny of metrics is essential. The hypernormalization trap—governing legible proxies rather than illegible reality—is a failure mode baked into how modern institutions operate. Breaking it requires acknowledging that some forms of value cannot and should not be quantified, and that governance systems must have principled limits on their own measurement imperatives.
+
+**Standard of care as emergent synthesis:** Cargo cult thinkers (naive, sincere believers) and HyperNormalised participants (resigned, knowing it's broken) coexist in the same institutions. They have opposite epistemological states but identical behavior: follow the established process. "Standard of care" is the emergent protective behavior that works for both. The naive say "I followed protocol" believing it should have worked. The resigned say "I followed protocol" knowing it wouldn't. Both are protected. The institution doesn't need to know—or care—which type you are. Conformity is rewarded; deviation is punished; internal belief state is irrelevant. This is why broken processes are so stable: the liability structure protects everyone who conforms, regardless of whether they're fooled or have simply learned not to try. Standard of care isn't imposed from above—it's the Nash equilibrium that emerges when a mixed population of believers and the resigned all need protection from consequences.
+<!-- /REHOMED -->
 
 **What fails:** Governance is impossible if participants cannot agree on a shared reality. The mechanisms for establishing shared truth (media, academia, experts) have been captured or fragmented by the attention economy.
 
@@ -1905,6 +1942,12 @@ The net result: the institutional space contains no productive successor faction
 **Violates:** Every principle of the specification, because the productive equilibrium decays in any society that lacks them. Specifically: 4.5 (Make Defection Costly—elite extraction without consequence), 4.6 (Accountability and Intent—rent without service), 4.7 (Constraining and Aligning Elites—the entire principal-agent problem at civilizational scale), 4.7A (Collective Action Against Concentrated Private Power—the missing institutional channels), and 4.11 (Continuous Adaptation—elites locked into the cost-structure of yesterday's protection bargain).
 
 ### 2.12B The Illegible Channel: Relationship-Contingent Rule Application
+
+<!-- REHOMED FROM §1.4b — integrate when editing §2.12B -->
+**Lord Acton's asymmetry—and why this is a constraint problem, not a ban-by-demographics problem.** Power corrupts universally, but its failure profile differs across channels. Overt coalitional power, left unchecked, fails through **parasitism, dominance, violence, and insider concealment** (protecting bad actors inside the team). Civilization spent millennia building formal constraint architecture against that failure mode—separation of powers, due process, contract law, antitrust, electoral accountability. Relational and offense-threshold power, left unchecked, fails through a different signature: **barrier removal, conformity enforcement, reputation-based exclusion, and arena degradation** (analyzed in full in the Illegible Channel section later in this document). Historical and religious traditions maintained separate spheres as an implicit, unarticulated Chesterton's fence against mixing unmatched roles—often defended with false folk theories that were rightly rejected, while the underlying channel asymmetry went unexamined.
+
+Crucially, as the Illegible Channel analysis demonstrates in detail, **demographic composition shifts the baseline substrate, while channel geometry, explicit rules, and legal liability (*Griggs*, *Meritor*, *Harris*) pull the trigger.** Because male and female trait distributions overlap widely—even with shifted means and variances—an institution that enforces validated, output-tied selection criteria and protects adversarial protocols draws high-performing leaders from the right tail of *both* sexes, without turning off filters to force 50/50 ratios (disparate impact) and without blanket demographic exclusion that discards capable people.
+<!-- /REHOMED -->
 
 **First, what "rules" means here.** This section argues that rules are essential and that rule *proliferation* is a disease. These are not in tension, because they concern different quantities. The earlier argument attacks **volume**: the accretion of procedure that substitutes compliance for judgment. This section defends **predictability**: that whatever rules exist are applied the same way to everyone, and can be known in advance. A complex system cannot coordinate without rules any more than a language can function without grammar. What it can do without is a rulebook nobody can read and an application nobody can predict.
 
