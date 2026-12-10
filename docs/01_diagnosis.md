@@ -661,6 +661,10 @@ Yet Curtis's warning from **Occupy Wall Street** and the **Arab Spring** exposes
 
 ### 1.5c Legal Capture and the Domestication of Institutions
 
+Durable civic orders are never standalone blueprints; they are **cultural packages with hidden upstream dependencies**. Just as the American Founders built a constitutional republic on top of an unspoken bedrock of Christian covenant and local civic duty, and watched the republic fray once that underlying layer thinned, three thousand years of Western common law, separation of powers, due process, and open adversarial debate were engineered against one specific threat model: the male failure modes of overt violence, arbitrary tyranny, cartel capture, and rentier extraction.
+
+That entire stack silently relied on separate spheres keeping a second, distinct set of failure modes outside formal state machinery. Opening universities, courts, corporations, and government to women brought real gains in talent and autonomy, yet it also changed the operating environment. Bringing any new cohort into institutions engineered around an older threat model brings new failure modes along with it. It does not mean women cannot participate in public life; it means Western constitutionalism had built almost zero brakes against those new failure modes, at the exact moment it was also dismantling its old brakes on male financial and bureaucratic extraction.
+
 #### The Great Feminization and the Third-Party Enforcer
 
 In her October 2025 essay *"The Great Feminization,"* journalist Helen Andrews advanced a blunt thesis: what modern commentators call "wokeness" and cancel culture is the institutional consequence of women reaching critical mass inside universities, law schools, journalism, human resources, and corporate bureaucracies. As demographic majorities shifted, institutional norms shifted alongside them, replacing male-coded coalitional defaults (adversarial debate, blunt criticism, strict dispassionate proceduralism) with female-coded relational defaults (emotional safety, consensus, harm-avoidance, and social ostracism).
