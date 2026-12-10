@@ -620,11 +620,42 @@ In practice, evaporative cooling operates as an active **loyalty test selecting 
 
 ### 1.5b Risk Calibration Under Saturation
 
-Human cooperation sensors adjust risk appetite alongside trust boundaries. Under wide cooperation horizons, steady incremental effort pays off, so biology favors patience, preservation, and risk aversion.
+Human cooperation sensors regulate more than trust boundaries. They recalibrate risk appetite itself.
 
-Once saturation blocks conventional paths to status and family formation, that math inverts. Playing it safe guarantees exclusion, permanent status deprivation, and reproductive dead-ends. When conservative paths yield zero payoff, biology recalibrates toward high-risk, high-variance gambles. That behavioral inversion powers Turchin's elite overproduction crisis from the inside: political extremism surges as locked-out aspirants bet on tearing down systems that exclude them; institutional barrier removal dismantles quality filters to force entry; YOLO financial gambling replaces steady saving; deaths of despair become the final exit when every strategy fails; and career and academic oversink consumes fertile decades. "Chaos is a ladder" reflects a predictable biological shift once carrying-capacity saturation shuts down ordinary ladders.
+Under wide cooperation horizons and an expanding niche, steady incremental work pays off. Show up, learn a trade, save patiently, marry, raise children, and leave the next generation slightly better off than you started. When conservative paths reliably deliver dignity and family formation, evolved psychology favors patience, preservation, and risk aversion. You have something concrete to lose, so you protect the village.
 
-This is the inverse of HyperNormalisation. When the status quo is visibly failing and every promised fix proves hollow, "try anything else" takes over even when alternatives look grim. And when the only visible alternatives are recycled failures from earlier centuries, that poverty of options is itself proof of institutional stagnation.
+Once carrying-capacity saturation and institutional capture close off those conventional ladders, the math inverts completely. Playing by the old rules no longer delivers modest security; it guarantees permanent exclusion from home ownership, standing, and family formation. In a globalized economy, that squeeze extends far beyond one country's borders: ordinary young cohorts worldwide find themselves bidding for status, housing, and stable niches against entrenched global elites and incumbent cohorts who already hold the seats, suppressing reproduction everywhere beneath the top tier. When playing it safe guarantees loss, biology flips toward high-risk, high-variance gambles. Swinging wildly for the fences stops looking reckless once the safe road ends in a brick wall.
+
+#### When Elites Rig the Game Against Failure
+
+What pushes a society over that edge is less inequality by itself than the destruction of **social mobility**.
+
+Every successful parent wants to give their children a head start, and there is a sharp boundary between healthy parental investment and systemic rot. Giving your children great schooling, strong habits, books, and mentorship while leaving the institutional arena open keeps them in real competition and real contact with reality. They hold advantages, yet they can still fail if they perform poorly, and capable outsiders can still climb past them.
+
+The beginning of the downfall arrives when entrenched elites cross that line and **structurally rewire the society so their children cannot fail**: legacy admissions, occupational licensing moats, zoning locks, bailouts, and rigged credential gates that eliminate downward mobility for insiders while sealing off upward mobility for everyone else. Societies with high inequality and real mobility endure for centuries; societies with high inequality and near-zero mobility topple. Once the village locks its doors so incumbents cannot lose, disrupting the village becomes the only rational move left for the unseated.
+
+#### High-Variance Gambles and the Breaking of Cynical Compliance
+
+An African proverb captures what happens next in one sentence: *"The child who is not embraced by the village will burn it down to feel its warmth."*
+
+That risk recalibration is the behavioral engine driving Peter Turchin's elite overproduction crisis from the inside, visible across completely different arenas at once:
+
+- **Political extremism:** Excluded cohorts and locked-out counter-elites bet on tearing down institutions that offer them no seat, because disruption is the only move that reshuffles the board.
+- **Institutional barrier removal:** Frustrated entrants attack quality filters, exams, and standards from outside in order to force entry into closed hierarchies.
+- **Financial gambling:** When patient saving cannot keep pace with inflated housing and financialized assets, young workers pour paychecks into meme stocks, leveraged options, sports betting, and speculative crypto, taking YOLO bets because slow accumulation no longer buys a middle-class life.
+- **Pathological status oversink and deaths of despair:** Some aspirants push into Beautiful Ones oversink, burning their entire twenties and thirties chasing hyper-competitive credentials without ever forming families; others hit the final exit through addiction, withdrawal, and deaths of despair once every available path fails.
+
+In a saturated, extractive economy, institutional destruction becomes individually rational even while collectively catastrophic. *"Chaos is a ladder"* is a predictable biological response once safe ladders are pulled up.
+
+That shift also breaks the psychological equilibrium that holds late-stage institutions together long past their expiration date.
+
+> **Concept: Enlightened False Consciousness.** Formulated by philosopher Peter Sloterdijk (*Critique of Cynical Reason*) and popularized by Slavoj Zizek (*The Sublime Object of Ideology*): classical ideology and Section 1.5a's Cargo Cult Thinking describe sincere actors who *"do not know what they are doing, yet they do it."* Enlightened false consciousness describes cynical compliance: *"they know very well what they are doing, yet they are doing it anyway."* Inside a frozen institution, sincere believers and cynical insiders who know the ritual is dead end up performing the exact same broken standard-of-care compliance, because stepping out of line means personal ruin.
+
+Documentary filmmaker Adam Curtis (*HyperNormalisation*, 2016) traced how that cynical equilibrium became a governing strategy across the modern world. Borrowing anthropologist Alexei Yurchak's account of the late Soviet Union, where everyone knew the official system was failing yet played along because no alternative felt real, Curtis showed Western political and financial elites retreating from ungovernable complexity into a simplified, managed fake world. In Russia, Kremlin strategist Vladislav Surkov turned that insight into deliberate theater, funding and amplifying contradictory political movements across every side simultaneously until citizens lost all ability to tell what was real or mount coherent opposition. Western media and algorithmic feeds converged on a similar fog of managed confusion.
+
+Risk recalibration under saturation is what finally cracks that cynical trance. HyperNormalisation holds only while keeping your head down still feels safer than moving. Once staying quiet guarantees permanent exclusion and every promised reform proves hollow, resigned compliance snaps into its inverse: *"try anything else."*
+
+Yet Curtis's warning from **Occupy Wall Street** and the **Arab Spring** exposes the trap waiting on the other side of that snap. Decades inside the managed fake world have already hollowed out the institutional bench and atrophied people's capacity to build durable organizations. Leaderless uprisings know with fierce clarity what they despise, yet possess no working institutional replacement to install once they storm the square. Without a real alternative ready to build, the revolt either dissolves back into the existing machine or drives locked-out young generations toward the only visible hammers left on the shelf: recycled twentieth-century ideologies like democratic socialism and communism, reached for less because they worked historically than because frozen institutions stopped generating anything new.
 
 ---
 
