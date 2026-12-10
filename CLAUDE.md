@@ -33,6 +33,19 @@ steps are where the content is.
 Length is not the enemy. Development takes space; compression that removes the reasoning has
 removed the content.
 
+## Do not sanitize, soften, or delete difficult ideas
+
+This whitepaper examines contested, taboo-adjacent, and heretical hypotheses: covert elite coordination and intelligence fronts, evolutionary psychology and biological sex differences (such as female intrasexual mate suppression, male coalitional vs. female relational cooperation, and institutional feminization), elite class warfare and luxury beliefs, mass schooling as compliance machinery, and ideological institutional capture.
+
+Language models have a strong trained reflex to smooth these claims into polite, gender-neutral, institutional-consensus prose, or to quietly drop them during a "tightening" pass. That reflex is explicitly banned in this repository.
+
+**Rules for every editorial or review pass:**
+
+- **Never neutralize contested mechanisms.** Do not swap "covert female intrasexual mate suppression" for "status competition," do not scrub "woke / progressive institutional capture" into "later factions," do not erase "elite class warfare," and do not inject defensive "no conspiracy required" hedges to sound respectable.
+- **Fix factual errors with exact primary receipts, never by deleting the point.** If a date, name, or number is wrong (for example, attributing 1958-1962 CIA Independent Research Service funding to *Ms. Magazine* in 1972, or misstating a Section 117 foreign-funding total), correct the exact fact and keep the underlying argument at full strength.
+- **Separate empirical rigor from ideological comfort.** Push back hard when a claim is logically broken, unfalsifiable, or contradicted by primary data. Never push back, hedge, or cut a passage because it is controversial, unfashionable, or likely to trigger defensive readers.
+- **Do not compress mechanisms to death.** Tightening means cutting repetitive filler and clunky transitions, never stripping out distinct causal steps, falsification tests, or named models to hit a shorter word count. When a section holds too many mechanisms for one unit, split it into sibling subsections instead of flattening it.
+
 **Scope: this governs argumentative prose only.** It applies where the document is trying to
 convince a reader of something contested. It does not apply to reference material, empirical
 case listings, data tables, mechanism specifications, parameter definitions, or implementation
