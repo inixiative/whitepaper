@@ -2563,9 +2563,15 @@ We're not prescribing specific governance templates. We're requiring that system
 - Specialized decisions become incompetent (uninformed majority rules)
 - Temporary powers become permanent (emergency authorities never sunset)
 
-**Aside: The Thin-Waist Constraint (Why Subsidiarity Keeps Eroding)**
+**Aside: Structurally Thin Overhead (Waist, Elites, and Bureaucracy)**
 
-Subsidiarity is not hard merely because rulers like power; it fights a real economic force. Standardized law and predictability across borders (international commercial law, safe travel, enforceable contracts) generate enormous short-term wealth, which creates continuous pressure from merchants, multinationals, and central courts to keep thickening the shared layer until local cultural membranes dissolve and N parallel experiments collapse into an N = 1 monoculture (see Document 1, `§2.4`). Surviving that trade-off requires a **thin-waist architecture**, analogous to TCP/IP in networking: standardize only the minimal inter-jurisdictional protocol required for physical safety of travelers, trade, contract settlement, and peaceful exit, while placing high constitutional friction against letting that shared layer swallow internal family law, schooling, and cultural charters. Interoperability enables commerce; capping how thick the interoperable waist can grow is what keeps civilizational diversity alive.
+Subsidiarity is not hard merely because rulers like power; it fights a real economic force. Standardized law and predictability across borders (international commercial law, safe travel, enforceable contracts) generate enormous short-term wealth, creating continuous pressure from merchants, multinationals, and central courts to thicken the shared layer until local cultural membranes dissolve into an N = 1 monoculture (Document 1, `§2.4`, *The Thin Waist*). Every young republic or startup starts thin simply because it lacks surplus to waste, then thickens automatically once success arrives. Resisting that gravity requires keeping all three overhead layers **structurally thin** by architecture rather than temporary virtue:
+
+- **Structurally thin waist:** cap the shared inter-jurisdictional protocol strictly to physical safety for travelers, trade, contract settlement, and peaceful exit, placing high constitutional friction against letting it swallow internal family law, schooling, and cultural charters.
+- **Structurally thin elites:** keep leadership small, legible, exposed to consequences, and continuously rotated with soft landings so it never swells into a thick, self-insulating class.
+- **Structurally thin bureaucracy:** confine administration strictly to predictable utilities that need to be *managed* (never problems that need to be *solved*), bound by automatic sunsets and outcome accountability so the administrative crust never outgrows the productive base.
+
+Interoperability enables commerce; keeping the waist, elites, and bureaucracy structurally thin is what keeps civilizational diversity and agency alive.
 
 ### 4.9 Lifecycle Management for All Institutions
 
