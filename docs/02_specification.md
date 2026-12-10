@@ -3273,7 +3273,7 @@ Thinking through how coordination mechanisms must have evolved suggests a sequen
 
 **Dynamic → Intelligent:** Multiple dynamic switches integrate around a *single* goal. A goal is a preferred state the system actively maintains—expending energy to restore when perturbed. This is proto-homeostasis. The goal doesn't exist in any individual switch; it emerges from their integration. This might be the origin of life itself.
 
-**Intelligent → Conscious:** Multiple intelligent systems develop within the same organism. Each maintains its own goal. At first, these goals are *orthogonal*—they can run in parallel without interfering. Fat storage does its job. Thermoregulation does its job. No coordination needed.
+**Intelligent → Conscious:** Multiple intelligent systems develop within the same organism. Each maintains its own goal. At first, these goals are *orthogonal*: they run in parallel without interfering. Digestion does its job. Immune clearance does its job. No coordination is needed.
 
 But as organisms become mobile and face complex environments, goals become *perpendicular*—they collide. "Move toward food" conflicts with "move away from predator" when the predator is between you and the food. "Conserve energy" conflicts with "escape now." You cannot satisfy both. Something must arbitrate.
 
@@ -3287,7 +3287,7 @@ But as organisms become mobile and face complex environments, goals become *perp
 
 Consciousness is the expensive, flexible end of this spectrum. It evolves where simpler solutions don't work.
 
-**The hypothermia example:** You can freeze to death with plenty of fat stores. Fat metabolism maintains its preferred state (keep the fat). Thermoregulation maintains its preferred state (stay warm). These systems are mostly orthogonal—they rarely conflict—so tight integration never evolved. In the rare case where they should coordinate (release fat to generate heat), they don't. You die. This isn't a bug; it's evolution satisficing. Integration is expensive. If hypothermia is rare enough, the cost of tight integration exceeds the benefit.
+**Anaphylaxis and refeeding syndrome:** You do not need to look far to see competent subsystems killing their own host when an edge case breaks their separation. In anaphylaxis or a cytokine storm, the immune alarm pursues its local goal (clear a perceived threat at all costs) straight into circulatory collapse, because the inflammatory cascade was never wired into a central arbitration loop that weighs whole-body blood pressure. In refeeding syndrome, starvation-adapted metabolism collides with a sudden surge of glucose, pulling phosphorus and potassium inside cells fast enough to stop the heart, because sudden feast after prolonged famine was too rare in the ancestral environment to pay for tight arbitration between the two subsystems. Neither case is a simple malfunction; both are evolution satisficing. Integration is expensive, and when a collision is rare enough, the cost of wiring up central arbitration exceeds the benefit.
 
 This shows you can have multiple intelligent subsystems *without* consciousness. They run in parallel, occasionally failing catastrophically. Consciousness isn't automatic with complexity—it's specifically the solution to frequent goal-collision.
 
@@ -3335,15 +3335,16 @@ This is why evolution selects for it: the integration changes what the system do
 
 ### The Progression
 
-Zooming out, the framework suggests a nested hierarchy—each layer a response to a coordination problem at the layer below, each producing emergent behavior unpredictable from its substrate:
+Zooming out, the framework suggests a nested hierarchy. Each layer answers a coordination problem at the layer below, and each produces emergent behavior its substrate cannot predict:
 
-1. **Reality** selects for stability. Physics and chemistry produce persistent structures. No replication, just configurations that endure.
-2. **Life** adds replication with variation. Selection operates across generations—faster than waiting for stable configurations by chance.
-3. **Intelligence** adds goal-directed behavior. Systems maintain preferred states, updating before terminal feedback—faster than generational selection.
-4. **Consciousness** adds goal-conflict arbitration. Multiple intelligent subsystems with perpendicular goals need a workspace to coordinate—a buffer for comparison and resolution.
-5. **Self-consciousness** adds modeling the integrator. The system models itself as an agent, enabling theory of mind and coordination with other self-modelers.
+1. **Reality** selects for stability. Physics and chemistry produce persistent structures. No replication, just configurations that endure under perturbation.
+2. **Life** adds replication with variation. Selection operates across generations, faster than waiting for stable configurations by chance.
+3. **Intelligence** adds goal-directed behavior. Systems maintain preferred states, updating before terminal feedback, faster than generational selection. You can have intelligence without self: a thermostat, an enzyme feedback loop, or a stateless AI model optimizes toward a setpoint without actively defending its own boundary.
+4. **Selfness** adds active boundary maintenance. A pattern actively distinguishes "me" from "not-me" and enforces that line against dissolution: a cell membrane, Gerald Callahan's thymus-trained immune system in *Lousy Sex* (see `§3.1b`), colony-odor chemistry, or institutional membership. Without an active discrimination organ, a composite body dissolves back into competing parts. With one, every bounded self inherits the same two failure modes: autoimmunity when the boundary tightens too far, and cancer when defectors pass as self.
+5. **Consciousness** adds goal-conflict arbitration. Multiple intelligent subsystems inside a bounded self develop perpendicular goals and need a central workspace (a `2N` buffer) to hold, compare, and resolve them before action.
+6. **Self-consciousness** adds modeling the integrator. The system models itself as an agent, enabling theory of mind and coordination with other self-modelers.
 
-Each layer is a shortcut that accelerates adaptation. Each produces behavior its substrate cannot predict. This is emergence applied recursively.
+Each layer is a shortcut that accelerates adaptation, and selfness repeats recursively at every scale jump. Cells pattern into organisms, insects pattern into colonies, and self-conscious humans pattern into institutions and civilizations. Every climb to a larger self solves a scaling ceiling by building a new signaling substrate and a new boundary-maintenance organ, until energy, population, or information speed jumps again and forces the next architectural upgrade.
 
 ### Cellular Precedent
 
