@@ -80,6 +80,21 @@ Coordination at scale shows similar convergence. Across biological organisms, hi
 
 ### 3.1 Multiscale Competency: The Cancer Problem and Governance as Bioelectricity
 
+**The Progression: From Stability to Larger Selves**
+
+Before breaking down how signals hold institutions together or tear them apart, it helps to see the larger ladder they sit on. Complex systems across physics, biology, mind, and society form a nested hierarchy. Each layer answers a coordination problem at the layer below, and each produces emergent behavior its substrate cannot predict:
+
+1. **Reality** selects for stability. Physics and chemistry produce persistent structures. No replication, just configurations that endure under perturbation.
+2. **Life** adds replication with variation. Selection operates across generations, faster than waiting for stable configurations by chance.
+3. **Intelligence** adds goal-directed behavior. Systems maintain preferred states, updating before terminal feedback, faster than generational selection. You can have intelligence without self: a thermostat, an enzyme feedback loop, or a stateless AI model optimizes toward a setpoint without actively defending its own boundary.
+4. **Selfness** adds active boundary maintenance. A pattern actively distinguishes "me" from "not-me" and enforces that line against dissolution: a cell membrane, Gerald Callahan's thymus-trained immune system in *Lousy Sex* (see `§3.1b`), colony-odor chemistry, or institutional membership. Without an active discrimination organ, a composite body dissolves back into competing parts. With one, every bounded self inherits the same two failure modes: autoimmunity when the boundary tightens too far, and cancer when defectors pass as self.
+5. **Consciousness** adds goal-conflict arbitration. Multiple intelligent subsystems inside a bounded self develop perpendicular goals and need a central workspace (a `2N` buffer) to hold, compare, and resolve them before action (developed further in the [Postscript](#postscript-on-observation-and-the-nature-of-coordination)).
+6. **Self-consciousness** adds modeling the integrator. The system models itself as an agent, enabling theory of mind and coordination with other self-modelers.
+
+Each layer is a shortcut that accelerates adaptation, and selfness repeats recursively at every scale jump. Cells pattern into organisms, insects pattern into colonies, and self-conscious humans pattern into institutions and civilizations. Every climb to a larger self solves a scaling ceiling by building a new signaling substrate and a new boundary-maintenance organ, until energy, population, or information speed jumps again and forces the next architectural upgrade.
+
+That recursive jump is why the signaling framework and four axes below matter. A larger self only exists for as long as its parts can read the signals that hold its boundary and align its goals.
+
 **The Signaling Hypothesis**
 
 We begin with a theoretical claim: **multi-scale coordination requires signaling.** You cannot have parts coordinating without information flowing between them. This is not yet an explanation of mechanism—it is a structural prediction. Wherever we observe emergent coordination across scales (cells forming organs, individuals forming institutions, institutions forming civilizations), we should predict a signaling substrate exists, whether or not we can observe it directly.
@@ -126,7 +141,7 @@ Both mechanisms reduce uncertainty about whether the other will cooperate, but t
 
 Selection operates at every level — genes, cells, organisms, groups, cultures, civilizations. But not every level has equally robust infrastructure for **storing and transmitting** the information that encodes its patterns. The persistence of any pattern depends not just on its adaptiveness but on whether the information that specifies it can be copied with sufficient fidelity across generations. Selection can only preserve what can be reliably reproduced.
 
-This is the Postscript's first principle applied recursively. "Reality selects for stability" — physics and chemistry produce persistent structures, configurations that endure. Before life, before replication, the universe is already filtering: what persists? What is stable under perturbation? Every subsequent layer in the progression faces the same question. Life answers it with DNA. Intelligence answers it with goal-maintenance. Culture answers it — or fails to answer it — with whatever information infrastructure it manages to build. **Stability is the ur-selection pressure.** Fitness determines which patterns *should* persist. Stability — the stickiness of the information substrate — determines which patterns *actually* persist. These are independent axes: a highly adaptive pattern in a low-fidelity substrate drifts and vanishes; a mediocre pattern in a high-fidelity substrate endures for millennia.
+This is the first principle of the progression above applied recursively. Reality selects for stability: physics and chemistry produce persistent structures, configurations that endure. Before life, before replication, the universe is already filtering for what holds under perturbation. Every subsequent layer in the progression faces the same question. Life answers it with DNA. Intelligence answers it with goal-maintenance. Selfness answers it with active boundary enforcement. Culture answers it, or fails to answer it, with whatever information infrastructure it manages to build. **Stability is the ur-selection pressure.** Fitness determines which patterns *should* persist; stability (the stickiness of the information substrate) determines which patterns *actually* persist. These are independent axes: a highly adaptive pattern in a low-fidelity substrate drifts and vanishes, while a mediocre pattern in a high-fidelity substrate endures for millennia.
 
 DNA replication has an error rate of roughly 10⁻⁸ per base pair per generation, plus proofreading and repair mechanisms. This is why genetic patterns persist for millions of years. The storage medium is extraordinarily high-fidelity. But DNA is also incomplete — as Denis Noble emphasizes, there is no gene for a cell membrane. Genes provide molecular components; the *organization* of those components into functional wholes requires additional information channels (bioelectric gradients, epigenetic marks, maternal effects) that are lower-fidelity and partially reset each generation.
 
@@ -2548,6 +2563,16 @@ We're not prescribing specific governance templates. We're requiring that system
 - Specialized decisions become incompetent (uninformed majority rules)
 - Temporary powers become permanent (emergency authorities never sunset)
 
+**Aside: Structurally Thin Overhead (Waist, Elites, and Bureaucracy)**
+
+Subsidiarity is not hard merely because rulers like power; it fights a real economic force. Standardized law and predictability across borders (international commercial law, safe travel, enforceable contracts) generate enormous short-term wealth, creating continuous pressure from merchants, multinationals, and central courts to thicken the shared layer until local cultural membranes dissolve into an N = 1 monoculture (Document 1, `§2.4`, *The Thin Waist*). Every young republic or startup starts thin simply because it lacks surplus to waste, then thickens automatically once success arrives. Resisting that gravity requires keeping all three overhead layers **structurally thin** by architecture rather than temporary virtue:
+
+- **Structurally thin waist:** cap the shared inter-jurisdictional protocol strictly to physical safety for travelers, trade, contract settlement, and peaceful exit, placing high constitutional friction against letting it swallow internal family law, schooling, and cultural charters.
+- **Structurally thin elites:** keep leadership small, legible, exposed to consequences, and continuously rotated with soft landings so it never swells into a thick, self-insulating class.
+- **Structurally thin bureaucracy:** confine administration strictly to predictable utilities that need to be *managed* (never problems that need to be *solved*), bound by automatic sunsets and outcome accountability so the administrative crust never outgrows the productive base.
+
+Interoperability enables commerce; keeping the waist, elites, and bureaucracy structurally thin is what keeps civilizational diversity and agency alive.
+
 ### 4.9 Lifecycle Management for All Institutions
 
 Olson's research on institutional sclerosis shows that stable societies accumulate rules and organizations until calcified into "institutional arteriosclerosis." The problem: institutions almost never sunset voluntarily. Each rule made sense when created, but rules don't expire when circumstances change. The result is regulatory accumulation until the system becomes impenetrable.
@@ -3273,7 +3298,7 @@ Thinking through how coordination mechanisms must have evolved suggests a sequen
 
 **Dynamic → Intelligent:** Multiple dynamic switches integrate around a *single* goal. A goal is a preferred state the system actively maintains—expending energy to restore when perturbed. This is proto-homeostasis. The goal doesn't exist in any individual switch; it emerges from their integration. This might be the origin of life itself.
 
-**Intelligent → Conscious:** Multiple intelligent systems develop within the same organism. Each maintains its own goal. At first, these goals are *orthogonal*—they can run in parallel without interfering. Fat storage does its job. Thermoregulation does its job. No coordination needed.
+**Intelligent → Conscious:** Multiple intelligent systems develop within the same organism. Each maintains its own goal. At first, these goals are *orthogonal*: they run in parallel without interfering. Digestion does its job. Immune clearance does its job. No coordination is needed.
 
 But as organisms become mobile and face complex environments, goals become *perpendicular*—they collide. "Move toward food" conflicts with "move away from predator" when the predator is between you and the food. "Conserve energy" conflicts with "escape now." You cannot satisfy both. Something must arbitrate.
 
@@ -3287,7 +3312,7 @@ But as organisms become mobile and face complex environments, goals become *perp
 
 Consciousness is the expensive, flexible end of this spectrum. It evolves where simpler solutions don't work.
 
-**The hypothermia example:** You can freeze to death with plenty of fat stores. Fat metabolism maintains its preferred state (keep the fat). Thermoregulation maintains its preferred state (stay warm). These systems are mostly orthogonal—they rarely conflict—so tight integration never evolved. In the rare case where they should coordinate (release fat to generate heat), they don't. You die. This isn't a bug; it's evolution satisficing. Integration is expensive. If hypothermia is rare enough, the cost of tight integration exceeds the benefit.
+**Anaphylaxis and refeeding syndrome:** You do not need to look far to see competent subsystems killing their own host when an edge case breaks their separation. In anaphylaxis or a cytokine storm, the immune alarm pursues its local goal (clear a perceived threat at all costs) straight into circulatory collapse, because the inflammatory cascade was never wired into a central arbitration loop that weighs whole-body blood pressure. In refeeding syndrome, starvation-adapted metabolism collides with a sudden surge of glucose, pulling phosphorus and potassium inside cells fast enough to stop the heart, because sudden feast after prolonged famine was too rare in the ancestral environment to pay for tight arbitration between the two subsystems. Neither case is a simple malfunction; both are evolution satisficing. Integration is expensive, and when a collision is rare enough, the cost of wiring up central arbitration exceeds the benefit.
 
 This shows you can have multiple intelligent subsystems *without* consciousness. They run in parallel, occasionally failing catastrophically. Consciousness isn't automatic with complexity—it's specifically the solution to frequent goal-collision.
 
@@ -3333,17 +3358,7 @@ The buffer isn't passive. Its outputs feed back into action systems. Signals ent
 
 This is why evolution selects for it: the integration changes what the system does next. Consciousness is causal—but not in the "magic free will" sense. The integration process is causal. The experience is what that process feels like from inside.
 
-### The Progression
-
-Zooming out, the framework suggests a nested hierarchy—each layer a response to a coordination problem at the layer below, each producing emergent behavior unpredictable from its substrate:
-
-1. **Reality** selects for stability. Physics and chemistry produce persistent structures. No replication, just configurations that endure.
-2. **Life** adds replication with variation. Selection operates across generations—faster than waiting for stable configurations by chance.
-3. **Intelligence** adds goal-directed behavior. Systems maintain preferred states, updating before terminal feedback—faster than generational selection.
-4. **Consciousness** adds goal-conflict arbitration. Multiple intelligent subsystems with perpendicular goals need a workspace to coordinate—a buffer for comparison and resolution.
-5. **Self-consciousness** adds modeling the integrator. The system models itself as an agent, enabling theory of mind and coordination with other self-modelers.
-
-Each layer is a shortcut that accelerates adaptation. Each produces behavior its substrate cannot predict. This is emergence applied recursively.
+In `§3.1`, we laid out the full nested progression from physical stability through replication, intelligence, selfness, consciousness, and self-consciousness. What we traced above zooms into Steps 5 and 6 of that ladder: once a bounded self accumulates perpendicular intelligent subsystems, a central `2N` workspace becomes the cheapest way to arbitrate their collisions, and the tickrate of that workspace sets what the system can perceive as a single present.
 
 ### Cellular Precedent
 

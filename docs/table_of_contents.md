@@ -77,26 +77,33 @@ Three distinct registers run through the work, and keeping them separate makes i
 ### Contents
 
 #### Section 1: Background: How I Got Here
-- 1.0 The Question That Started Everything (Graeber, energy curve, nuclear/thorium, Edelson's Law, Bostrom's Black Ball)
+- 1.0 The Question (Graeber, Vinge's energy ladder, nuclear/molten-salt fission)
 
 **THEME 1: The Meta-Frame (WHY THIS MATTERS NOW)**
-- 1.1 Daniel Schmachtenberger — The Metacrisis and Governance as Technology
-- 1.2a The 1971 Economic Inflection — When Multiple Crises Converged
-- 1.2b Social Infrastructure Collapse — The Human Costs of Economic Inflection
-- 1.2c Mass Compulsory Schooling — Class Warfare as Cultural Suicide
+- 1.1 The Stakes (Jevons paradox, Bayesian futures, Schmachtenberger's metacrisis, Bostrom's Black Ball)
+- 1.2a The 1971 Economic Inflection
+- 1.2b Family, Childhood, and Schooling
+- 1.2c The Unbinding of Elites
 
 **THEME 2: Structural Collapse Dynamics (HOW it fails)**
-- 1.3 Peter Turchin — Cliodynamics & Structural-Demographic Crisis Theory
-- 1.3A Polybius — Anacyclosis: The Original Cyclical Theory
-- 1.4 Reproductive Suppression, Competitive Saturation, and Universe 25
-- 1.5 The Cooperation Radius
-- 1.6 Joseph Tainter — The Collapse of Complex Societies
-- 1.7 Jiang — Death by Meritocracy & Death by Bureaucracy
+- 1.3 Peter Turchin: Secular Cycles and the Wealth Pump
+- 1.3A Polybius and the Fire Sale
+- 1.4 Boom, Bust, Moral Decay, and Manipulative Reproductive Suppression
+- 1.4a Peacock Feathers, Costly Signals, and Luxury Beliefs
+- 1.4b Sex Differences, Hierarchy, and Institutional Feminization
+- 1.4c Failure of Cultural Transmission: Universe 25 and Dunbar's Number
+- 1.5 Jagged Cooperation: Game Theory, Honor, and the Conditions of Trust
+- 1.5a How Live Institutions Freeze
+- 1.5b Risk Calibration Under Saturation
+- 1.5c Legal Capture and the Great Feminization
+- 1.5d How Institutions Domesticate and Decay
+- 1.6 Joseph Tainter: The Collapse of Complex Societies
+- 1.7 Death by Meritocracy and Bureaucracy
 
-**THEME 3: The Trap (WHY we can't fix it)**
-- 1.8 Mancur Olson — Institutional Accretion & Interest Groups
+**THEME 3: The Trap (Why We Cannot Fix It)**
+- 1.8 Mancur Olson: Collective Action, Scale, and Institutional Arteriosclerosis
 - 1.9 Douglass North — Adaptive vs. Allocative Efficiency
-- 1.10 James Burke — Connections, Innovation, and the Mechanism Behind Edelson's Law
+- 1.10 James Burke: Connections, Edelson's Law, and AI Synthesis
 - 1.11 David Graeber — Debt: The First 5000 Years
 - 1.12 James C. Scott — Seeing Like a State
 - 1.13 McGilchrist — The Divided Brain: Why Facts Don't Matter
