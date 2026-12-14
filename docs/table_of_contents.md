@@ -148,7 +148,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 #### Section 3: Design Frameworks & Methodologies
 - 3.0 Evolutionary Thinking: Selection as the Path to Truth
 - 3.1 Multiscale Competency: The Cancer Problem and Governance as Bioelectricity
-- 3.1b Concentric Selves: Multiscale Identity, Boundaries, and Intermediate Institutions
+- 3.1b Multiscale Selves: Overlapping Identity, Boundaries, and Intermediate Institutions
 - 3.1c Costly Display: Why Rational-Choice Models Misread Culture
 - 3.2 Chemistry Thinking: Activation Energy, Polymorphs, and the Limits of Reform
 - 3.3 Incentive Design: Rules Shape Behavior More Than Leaders Do
