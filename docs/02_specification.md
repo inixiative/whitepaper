@@ -1502,7 +1502,7 @@ If someone defects, retaliate. Don't be a doormat. The system must distinguish c
 
 The strategy must be legible. Others must be able to predict your behavior and reciprocate. Rules can't be opaque or require insider knowledge.
 
-**Requires:** Transparent rules, encoded in executable form (smart contracts), not subject to arbitrary interpretation.
+**Requires:** Transparent rules, encoded in executable, auditable software, not subject to arbitrary interpretation.
 
 **Connection to the Wealth Pump:** Opacity is being actively exploited. Some people understand the system (insiders, professionals, those who can afford lawyers/accountants) and others don't. This information asymmetry drives wealth extraction—those who understand the rules can game them, those who don't get exploited. Tax codes, financial regulations, legal procedures are intentionally complex to create informational rents. Clarity isn't just fair—it prevents exploitation.
 
@@ -1687,7 +1687,7 @@ The wrong friction kills participation. Too much friction at entry (paperwork, c
 
 Opaque rules create two-tier systems: insiders who know how to navigate, outsiders who don't. This information asymmetry is a transaction cost—you must invest time learning the system before you can participate. (the Clear principle)
 
-**Requirement:** Clear, legible rules encoded in executable form (smart contracts). The system teaches users how it works through use. No insider knowledge required.
+**Requirement:** Clear, legible rules encoded in executable, auditable software. The system teaches users how it works through use. No insider knowledge required.
 
 **5. Subsidiarity: Route problems to appropriate scale**
 
@@ -3137,7 +3137,7 @@ The previous section established function-based categorization. This section add
 
 This is the core mechanism behind the K-shaped economy. It's not that some people work harder or invest smarter—it's that proximity to claim-duplication infrastructure determines who can multiply their claims on underlying value while everyone else's claims get diluted. The Cantillon Effect is a special case: new money creation is just one form of claim duplication. The general principle is that **anywhere claims can exceed underlying, extraction will occur**.
 
-**Requirement:** Non-extractive systems must enforce **one valid claim per unit of underlying value**, cryptographically verified. Blockchain or equivalent distributed ledger enables this—each asset has exactly one owner at any time, with transfer recorded immutably. No rehypothecation without explicit multi-party consent and transparent tracking. No fractional reserve without full disclosure that deposits are lent out. No claims that cannot trace to verified underlying with 1:1 correspondence.
+**Requirement:** Non-extractive systems must enforce **one valid claim per unit of underlying value**, cryptographically verified. An auditable ledger (conventional or distributed, depending on custody needs) enables this: each asset has exactly one owner at any time, with transfer recorded immutably. No rehypothecation without explicit multi-party consent and transparent tracking. No fractional reserve without full disclosure that deposits are lent out. No claims that cannot trace to verified underlying with 1:1 correspondence.
 
 **The test:** Can someone sell what they don't own? Can collateral be pledged twice without all parties knowing? Can total claims outstanding exceed the supply of underlying? If yes to any, extraction vectors remain open. If no—if every claim must trace to verified underlying—the duplicate-claim vector closes.
 
@@ -3284,7 +3284,7 @@ The principles of a cooperative society provided the requirements specification 
 
 These are not suggestions—they're structural requirements. Violate them and you experience predictable failure modes documented in the Diagnosis.
 
-**Document 3 (Mechanisms)** explores the design space of novel mechanisms now possible thanks to smart contracts, cryptographic verification, and digital coordination. It's the research catalog: what tools exist, what they can do, how they might be combined.
+**Document 3 (Mechanisms)** explores the design space of novel mechanisms now possible thanks to modern software, cryptographic verification, and digital coordination. It's the research catalog: what tools exist, what they can do, how they might be combined.
 
 **Document 4 (MVP)** presents the concrete implementation: what we're actually building first, the minimum viable product for testing these ideas with real communities, and the roadmap from theory to deployed system.
 

@@ -27,7 +27,7 @@ This whitepaper proposes **Inixiative**: governance and collective-action infras
 
 **Document 2: The Specification (Sections 3–4)** — What any functional cooperative society must accomplish, independent of implementation. Section 3 lays out the design frameworks and complexity lenses; Section 4 defines the concrete requirements specification — an abstract API for cooperation at scale.
 
-**Document 3: The Mechanisms (Sections 5–6)** — Candidate tools for satisfying the specification. Section 5 catalogs proven mechanisms with empirical precedent (land value tax, commons governance, radical markets, network states, mandatory service, intrinsic motivation). Section 6 explores novel mechanisms enabled by modern software and smart contracts: long-horizon alignment, governance tickrates, leadership accountability, rule-application audits, cellular delegation, cultural charters, and spatial/arena membranes. These are tools, not prescriptions—communities mix and match as needed.
+**Document 3: The Mechanisms (Sections 5–6)** — Candidate tools for satisfying the specification. Section 5 catalogs proven mechanisms with empirical precedent (land value tax, commons governance, radical markets, network states, mandatory service, intrinsic motivation). Section 6 explores novel mechanisms enabled by modern software and cryptographic verification: long-horizon alignment, governance tickrates, leadership accountability, rule-application audits, cellular delegation, cultural charters, and spatial/arena membranes. These are tools, not prescriptions; communities mix and match as needed.
 
 **Document 4: The MVP (Sections 7–10)** — A practical implementation blueprint focused on low-friction collective action: resource pooling, decision-making, and initiative coordination with dramatically reduced transaction costs, plus the roadmap and failure-mode risk register.
 
@@ -201,7 +201,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 **File:** [03_mechanisms.md](03_mechanisms.md) (~3,095 lines, ~39,800 words)
 
-**Purpose:** Catalogs both empirically proven governance mechanisms and novel mechanisms enabled by modern software and smart contracts, maintaining an explicit boundary between "this works" and "this is proposed."
+**Purpose:** Catalogs both empirically proven governance mechanisms and novel mechanisms enabled by modern software and cryptographic verification, maintaining an explicit boundary between "this works" and "this is proposed."
 
 ### Contents
 
@@ -253,7 +253,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 7.4 User Flow: Initiative Lifecycle
 - 7.5 What's NOT in MVP
 - 7.6 Success Metrics for MVP
-- 7.7 Fast Follow: Institutions (DAO-as-a-Service)
+- 7.7 Fast Follow: Institutions (Governance-as-a-Service)
 
 #### Section 8: Roadmap
 - 8.1 Phase 1: Theory + Whitepaper
@@ -272,7 +272,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 9.7 Legitimacy Crisis (Legacy States Shut It Down)
 - 9.8 Fragmentation (Balkanization Without Coordination)
 - 9.9 Lack of Adoption (Nobody Uses It)
-- 9.10 Smart Contract Vulnerabilities
+- 9.10 Execution & Custody Vulnerabilities
 
 #### Section 10: Conclusion
 

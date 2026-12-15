@@ -1291,7 +1291,7 @@ Governance fails when:
 
 Daniel Schmachtenberger provides the methodological key that unlocks the solution space: **governance is technology**—designed systems that coordinate human behavior, not natural law or evolutionary inevitability. And like all technology, governance can be well-designed or poorly-designed, adaptive or obsolete, adequate for its era or catastrophically mismatched to current conditions.
 
-This realization transforms the problem. We're not fighting nature or evolution. We're updating software that was designed for one era and has become obsolete in another. Burke showed that gunpowder and printing forced new governance in the past. We now have technologies—blockchain, cryptographic verification, algorithmic coordination, digital identity—that make new governance possible today.
+This realization transforms the problem. We're not fighting nature or evolution. We're updating software that was designed for one era and has become obsolete in another. Burke showed that gunpowder and printing forced new governance in the past. We now have technologies (verifiable software, cryptographic audit trails, algorithmic coordination, digital identity) that make new governance possible today.
 
 **POSIWID: The Purpose Of A System Is What It Does**
 
@@ -1435,7 +1435,7 @@ The complexity of the diagnosis demands an equally sophisticated response. Simpl
 
 **Balaji Srinivasan's** network state framework enables voluntary association-based governance: cloud-first communities that build social cohesion online, crowdfund territory, and eventually seek diplomatic recognition. Real-world proto-network states include Próspera (Honduras charter city), Cabin (~500 members globally), and Praxis ($15M+ raised). The framework enables governance pluralism and competitive pressure through easy exit—addressing the "voice vs. exit" problem that makes legacy governance reform so difficult.
 
-**Glen Weyl's** Radical Markets mechanisms—quadratic voting for preference aggregation and Harberger taxes for monopoly rent extraction—were previously impossible due to technical barriers (continuous voting, Sybil resistance, tamper-proof counting). Smart contracts now make these mechanisms feasible. Quadratic voting solves the preference intensity problem that plagues one-person-one-vote systems; Harberger taxes solve the allocative efficiency problem that makes property rights create deadweight loss.
+**Glen Weyl's** Radical Markets mechanisms—quadratic voting for preference aggregation and Harberger taxes for monopoly rent extraction—were previously impossible due to technical barriers (continuous voting, Sybil resistance, tamper-proof counting). Modern software and cryptographic verification now make these mechanisms feasible. Quadratic voting solves the preference intensity problem that plagues one-person-one-vote systems; Harberger taxes solve the allocative efficiency problem that makes property rights create deadweight loss.
 
 Together, these precedents and frameworks suggest that coordination problems *can* be solved with the right architecture—**the 25% path exists because predecessors found pieces of it.**
 
