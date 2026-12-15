@@ -1,6 +1,6 @@
 # Project Inixiative: The MVP
 
-**[← Full Project Navigation](TABLE_OF_CONTENTS.md)**
+**[← Full Project Navigation](table_of_contents.md)**
 
 ---
 
@@ -28,7 +28,7 @@ Two immediate objections deserve a direct answer before the architecture begins.
 
 **Document 2 (The Specification)** defined the requirements: design frameworks from evolutionary biology and systems theory, plus the core principles any functional cooperative society must satisfy.
 
-**Document 3 (The Mechanisms)** explored the design space: the catalog of governance primitives now possible through smart contracts and cryptographic infrastructure.
+**Document 3 (The Mechanisms)** explored the design space: the catalog of governance primitives now possible through modern software, auditable state machines, and cryptographic verification.
 
 **This document (The MVP)** presents the concrete implementation: what we're actually building, the minimum viable product for testing these ideas with real communities, the roadmap from theory to deployment, and comprehensive risk analysis.
 
@@ -148,7 +148,7 @@ Skepticism of crypto DAOs is earned—most failed through 3am flash-voting ambus
 - Mandatory cellular delegation (supported as an optional module in MVP, not required for simple initiatives)
 - Instituxional tier (that's Fast Follow)
 
-#### 7.1.2 Fast Follow - Instituxions (DAO-as-a-Service)
+#### 7.1.2 Fast Follow - Instituxions (Governance-as-a-Service)
 
 **The key distinction:**
 
@@ -162,7 +162,7 @@ While the MVP focuses on proving inixiatives work (one-off collective actions), 
 
 **The pitch: "Governance infrastructure for instituxions"**
 
-Organizations can use the platform not just for individual inixiatives, but as their core governance layer - managing persistent operations, spawning child inixiatives, handling lifecycle management for both the instituxion itself and its initiatives. Think of it as **DAO-as-a-Service** or **governance modules** that plug into existing instituxions or enable new ones to form.
+Organizations can use the platform not just for individual inixiatives, but as their core governance layer - managing persistent operations, spawning child inixiatives, handling lifecycle management for both the instituxion itself and its initiatives. Think of it as **Governance-as-a-Service** or **modular governance components** that plug into existing instituxions or enable new ones to form.
 
 **Why instituxions want this:** Top-down budgeting is disconnected from ground-level knowledge, engagement is low, and coordination costs are high. Initiative-based governance addresses these through structured participation, skin-in-the-game accountability, and transparent execution. Full pain-point analysis in the instituxional deployment section below.
 
@@ -171,7 +171,7 @@ Organizations can use the platform not just for individual inixiatives, but as t
 - **Non-Profits:** Grant allocation, volunteer coordination, board governance, multi-stakeholder governance
 - **Universities:** Research funding, student governance, curriculum development, administrative transparency
 - **Municipalities:** Participatory budgeting, community improvement projects, advisory councils, transparency dashboards
-- **DAOs & Crypto Projects:** Protocol governance, treasury management, contributor compensation, working group formation
+- **Online Collectives & Open-Source Foundations:** Treasury management, contributor compensation, working group formation, optional Web3 protocol governance
 
 **The progression:** Prove inixiatives work (MVP) → Add instituxional governance layer (Fast Follow) → Instituxions spawn many inixiatives → Platform becomes infrastructure for both time-bounded projects and persistent organizations.
 
@@ -195,10 +195,10 @@ The MVP focuses on four primary capabilities that transform initiatives from cli
    - What are the measurable outcomes?
 
 2. **Resource Requirements**
-   - How much money? (escrow in smart contract)
+   - How much money? (held in programmable escrow)
    - How much time? (volunteer hour commitments)
    - What expertise? (skills needed, roles to fill)
-   - What legal structure? (LLC, co-op, DAO, informal collective)
+   - What legal structure? (LLC, co-op, nonprofit, informal collective, or DAO)
 
 3. **Participation Rules**
    - Who can join? (open, vouched, credential-based, token-gated)
@@ -273,13 +273,13 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
 
 **Initiative-specific access:**
 - Geographic: Proof of residency/property ownership
-- Shareholder: Proof of share ownership (on-chain or via broker integration)
+- Shareholder: Proof of share ownership (via broker/cap-table integration or optional cryptographic proof)
 - Professional: Credential verification (licensed engineer, certified teacher)
-- Membership: Token-gating, NFT ownership, or vouching from existing members
+- Membership: Verified membership records, vouching from existing members, or optional token-gating
 
 **Privacy preservation:**
-- Identity verification happens off-chain (via partner services)
-- On-chain address is pseudonymous
+- Identity verification happens through privacy-preserving partner services
+- Public participation identifiers can be pseudonymous where appropriate
 - Users control what each initiative can see
 - Zero-knowledge proofs for sensitive verification (prove you're a resident without revealing address)
 
@@ -319,13 +319,13 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
 
 **Problem:** Petitions have no skin in the game. Traditional coordination requires trusting organizers with funds before seeing results.
 
-**Solution:** Smart contract escrow with conditional release
+**Solution:** Programmable escrow with conditional release
 
 **How escrow works:**
 
 1. **Commitment phase:**
    - Initiative specifies: "We need $50k from 1,000 people to execute"
-   - Supporters commit funds to smart contract escrow
+   - Supporters commit funds to programmable escrow
    - Money is locked but not released
    - Commitment is binding (can't withdraw before deadline unless initiative allows)
 
@@ -347,11 +347,11 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
 
 **Types of commitments:**
 
-**Financial (Smart Contract Escrow):**
+**Financial (Programmable Escrow):**
 - One-time: "I'll contribute $100 to this project"
 - Recurring: "I'll contribute $10/month for 1 year"
 - Conditional: "I'll match up to $500 if we hit 100 supporters"
-- Streaming: Real-time money streaming (via Sablier or similar) releases funds continuously
+- Milestone or streaming: Scheduled or continuous disbursement tied to verified deliverables
 
 **Time/Labor (Attestation + Reputation):**
 - "I'll volunteer 10 hours if we get 20 volunteers"
@@ -404,7 +404,7 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
 **Safeguards (from Document 2):**
 - **Lifecycle management:** Initiatives can sunset automatically if engagement drops
 - **Exit rights:** Participants can withdraw and reclaim proportional uncommitted funds
-- **Transparency:** All votes, fund flows, and decisions are public on-chain
+- **Transparency:** All votes, fund flows, and decisions are publicly verifiable in a tamper-evident audit log
 - **Accountability:** Initiative leaders must report progress against stated metrics
 
 #### 7.2.6 Basic Reputation & Contribution Tracking
@@ -450,42 +450,35 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
 - **UI Components:** Modular design system for initiative creation, flow builder, discovery dashboard
 - **Mobile:** Mobile-responsive, progressive web app (install like native app)
 - **Accessibility:** WCAG 2.1 AA compliance, keyboard navigation, screen reader support
-- **User experience:** Designed for non-technical users; abstract crypto complexity
+- **User experience:** Designed for non-technical users; zero crypto wallet friction required
 
 **Flow Builder:**
 - **Visual editor:** Drag-and-drop interface for governance workflows (inspired by n8n, Zapier)
 - **Real-time preview:** See execution pathway before committing
 - **Template library:** Pre-built flows for common initiative types
 
-**Backend (Hybrid Web2/Web3):**
-- **Smart contracts:** Solidity on Ethereum L2 (Optimism, Arbitrum, or Base)
-- **Indexing:** The Graph for querying blockchain data
-- **Storage:** IPFS for initiative metadata, proposals, deliberation threads (large data off-chain)
-- **Authentication:** Wallet Connect, social login (for non-crypto users via account abstraction)
-- **APIs:** RESTful API for fiat on-ramps, identity verification, notifications
+**Backend (Verifiable Web Stack + Optional Web3 Settlement):**
+- **Core application:** Standard web backend with deterministic state machines for governance, voting, and lifecycle rules
+- **Verifiable audit log:** Cryptographically signed, append-only ledger (Merkle-anchored) so any participant can independently verify vote tallies, rule versions, and fund releases
+- **Storage:** Content-addressed, versioned storage for initiative specs, flow definitions, and deliberation archives
+- **Authentication:** Standard accounts (email, passkey, OAuth) with optional wallet sign-in for Web3-native communities
+- **Payment & escrow rails:** Regulated fiat payment and escrow partners (e.g., Stripe Connect / bank escrow APIs) by default, with an **optional non-custodial Web3 settlement adapter** for communities that specifically want crypto-native custody or cross-border stablecoin rails
 
-**Why L2:** Lower gas costs (sub-cent transactions), faster finality (~1s), better UX while maintaining Ethereum L1 security guarantees via optimistic rollups or ZK-rollups.
+#### 7.3.2 Core Platform Architecture
 
-**Fiat Integration:**
-- **On-ramps:** Stripe, Wyre, or Ramp for credit card → stablecoin conversion
-- **Off-ramps:** For refunds and payouts
-- **Escrow compatibility:** Smart contracts accept both native crypto and fiat-backed stablecoins
+**Core modules:**
 
-#### 7.3.2 Smart Contract Architecture
-
-**Core contracts:**
-
-1. **InitiativeFactory:** Creates new initiatives, manages lifecycle
-   - Deploys initiative-specific contracts from templates
-   - Tracks all active/completed initiatives
+1. **InitiativeFactory:** Creates new initiatives and manages lifecycle
+   - Instantiates initiative state machines from open templates
+   - Tracks all active and completed initiatives
    - Enforces creation rules (identity tier, staking requirements)
 
 2. **Escrow Module:** Holds committed funds with conditional release logic
-   - Multi-token support (ETH, USDC, DAI, custom tokens)
+   - Multi-rail support (fiat escrow accounts by default; optional stablecoin/Web3 adapter where needed)
    - Threshold checks (funding targets)
-   - Milestone-based releases (triggered by votes or conditions)
+   - Milestone-based releases (triggered by verified votes or conditions)
    - Automatic refunds (if threshold not met or termination voted)
-   - Streaming payments (via Sablier integration for continuous releases)
+   - Scheduled and streaming disbursements for ongoing work
 
 3. **Governance Module:** Handles voting and decision-making
    - Pluggable voting mechanisms (plurality, quadratic, point-vote, approval)
@@ -493,10 +486,10 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
    - Proposal creation and execution
    - Vote tallying and threshold enforcement
 
-4. **Identity Registry:** Maps addresses to verification tiers
-   - Off-chain identity verification (via partners like Civic, Gitcoin Passport)
-   - On-chain attestation (ZK proofs for privacy-preserving verification)
-   - Initiative-specific access control (geographic, credential-based, token-gated)
+4. **Identity Registry:** Maps participants to verification tiers
+   - Privacy-preserving identity verification via external verification partners
+   - Cryptographic attestations (including ZK proofs where needed to prove residency or eligibility without exposing personal data)
+   - Initiative-specific access control (geographic, credential-based, vouched, or membership-gated)
 
 5. **Reputation Tracker:** Stores contribution history with privacy safeguards
    - Commitment tracking (promised vs. delivered)
@@ -505,34 +498,34 @@ Inspiration from web2 workflow builders (Zapier, n8n, etc.) applied to governanc
    - Context isolation (initiative-specific reputation)
 
 6. **Flow Execution Engine:** Interprets and executes governance workflows
-   - Reads flow definitions from IPFS
+   - Loads versioned, content-hashed flow definitions
    - Triggers conditional logic (if/then, milestone completion)
-   - Integrates with escrow (fund releases), governance (votes), and external oracles (real-world data)
+   - Integrates with escrow (fund releases), governance (votes), and external verification feeds
 
-**Upgradeability:**
-- **Proxy pattern:** Enables bug fixes and feature additions without losing state
-- **Time-locked upgrades:** 7-day delay on critical changes (allows users to exit if they disagree)
-- **Multi-sig governance:** 3-of-5 or 5-of-9 admin multi-sig for upgrades (transitioning to community governance)
+**Change Control & Integrity:**
+- **Versioned rules:** Every rule change is content-addressed and logged before taking effect
+- **Time-locked upgrades:** 7-day notice window on critical platform changes (allows communities to exit or export state if they disagree)
+- **Multi-party custody controls:** Multi-approval signing for treasury operations and critical upgrades
 
 **Security:**
-- **Professional audits:** Trail of Bits, Certora, or OpenZeppelin before mainnet launch
-- **Bug bounties:** Immunefi program with rewards up to $500k for critical vulnerabilities
-- **Formal verification:** For escrow and fund transfer logic (highest risk)
+- **Independent security audits:** External audits of escrow, state-transition, and cryptographic audit code before broad launch
+- **Bug bounties:** Public vulnerability disclosure and bounty program
+- **Deterministic state verification:** Formal or property-based testing on escrow and fund-transfer logic (highest risk)
 - **Rate limiting:** Prevent spam attacks and rapid-fire exploits
-- **Emergency pause:** Circuit breaker for critical bugs (multi-sig activated, time-limited)
+- **Emergency pause:** Time-limited circuit breaker for critical bugs, publicly logged
 
 #### 7.3.3 Data Model
 
-**On-chain (public, immutable):**
-- Initiative specifications (IPFS CID hash)
+**Public, verifiable audit ledger (signed, append-only):**
+- Initiative specifications (content hash)
 - Escrow commits and releases (amounts, timestamps, conditions)
 - Governance votes and tallies
 - Milestone completions and approvals
 - Fund transfers (treasury → recipients)
-- Reputation scores (with opt-out for privacy)
+- Reputation events (with opt-out for privacy)
 - Flow execution logs (which steps triggered, when, by whom)
 
-**Off-chain (IPFS, content-addressed):**
+**Content-addressed document store:**
 - Full initiative text (mission, goals, execution plan)
 - Flow builder definitions (visual workflows, conditional logic)
 - Deliberation threads and comments
@@ -552,8 +545,8 @@ The platform supports two primary user journeys: **creating initiatives** and **
 
 #### 7.4.1 Creating an Initiative (Founder Flow)
 
-1. **Connect & Verify**
-   - Link wallet or create account via social login (email/Google/Twitter)
+1. **Sign In & Verify**
+   - Create account via email, passkey, or OAuth (with optional wallet login for Web3 groups)
    - Verify identity to required tier (minimum Tier 2 for initiative creation)
    - Set up profile (optional: name, bio, expertise, past initiatives)
 
@@ -562,7 +555,7 @@ The platform supports two primary user journeys: **creating initiatives** and **
    - **Goals:** What does success look like? Measurable outcomes?
    - **Resource requirements:** Money ($X), time (Y volunteer hours), expertise (roles needed)
    - **Participation rules:** Who can join? (open, vouched, credential-gated, geographic)
-   - **Legal structure:** LLC, co-op, DAO, or informal collective
+   - **Legal structure:** LLC, co-op, nonprofit, informal collective, or DAO
 
 3. **Build the Execution Flow (Flow Builder)**
    - Choose template (infrastructure project, grant program, co-op formation, etc.) or start blank
@@ -572,7 +565,7 @@ The platform supports two primary user journeys: **creating initiatives** and **
      - Voting gates: "60% approval required to proceed to next phase"
      - Escape hatches: "Refund if no progress in 6 months"
    - Preview execution pathway
-   - Publish flow (saved to IPFS, hash stored on-chain)
+   - Publish flow (versioned and content-hashed in the public audit log)
 
 4. **Configure Governance**
    - **Voting mechanism:** Direct, point-voting, quadratic, cellular delegation, hybrid
@@ -615,12 +608,12 @@ The platform supports two primary user journeys: **creating initiatives** and **
    - Ask questions (public Q&A forum, direct message to creator)
 
 3. **Commit Resources**
-   - **Financial:** One-time or recurring contribution (credit card → stablecoin or direct crypto)
+   - **Financial:** One-time or recurring contribution (standard payment rails by default, or optional Web3 settlement)
    - **Time:** Pledge volunteer hours (tracked via check-ins)
    - **Expertise:** Offer skills (contractor, legal, design, etc.)
    - **Assets:** Contribute non-monetary resources (equipment, space, materials)
    - Review escrow terms (refund conditions, release schedule)
-   - Confirm commitment (funds locked in smart contract)
+   - Confirm commitment (funds held in programmable escrow)
 
 4. **Participate in Governance**
    - **Vote directly:** On budget allocations, contractor selection, milestone approvals
@@ -632,7 +625,7 @@ The platform supports two primary user journeys: **creating initiatives** and **
    - **Dashboard:** See all your active initiatives, commitments, upcoming votes
    - **Notifications:** Milestones reached, votes needed, fund releases, updates
    - **Reports:** Read progress updates from initiative leaders
-   - **Transparency:** Audit on-chain fund flows and vote results
+   - **Transparency:** Audit verified fund flows and vote results in the public ledger
 
 6. **Exit or Renew**
    - **Withdraw:** Reclaim uncommitted funds if conditions allow (before threshold or via termination vote)
@@ -660,7 +653,7 @@ The platform supports two primary user journeys: **creating initiatives** and **
 **Day 50 (Contractor Selection):**
 - 4 contractors submit bids
 - Supporters vote → Select contractor C ($22k bid)
-- Smart contract releases $5k for design phase
+- Escrow releases $5k for design phase
 
 **Day 75 (Design Approval):**
 - Contractor presents design
@@ -708,7 +701,7 @@ Features reserved for later phases after proving the initiative-based cooperatio
 **Institutional features:**
 - White-label deployment for existing organizations
 - Enterprise integrations (HR systems, accounting, legal compliance)
-- Hybrid governance (traditional + on-chain)
+- Hybrid governance (traditional hierarchy + modular initiative governance)
 
 **Why not:** These are advanced features requiring the basic initiative platform to be proven first. We need real-world usage data, user feedback, and demonstrated demand before adding complexity. Build the foundation, prove it works, then layer sophistication.
 
@@ -756,7 +749,7 @@ From "Algorithms to Live By": Systems should minimize cognitive burden on users.
 - Becomes the default tool for collective action
 - People spend LESS time on governance while achieving BETTER outcomes
 
-### 7.7 Fast Follow: Institutions (DAO-as-a-Service)
+### 7.7 Fast Follow: Institutions (Governance-as-a-Service)
 
 **The opportunity beyond grassroots initiatives:**
 
@@ -764,7 +757,7 @@ While the MVP focuses on bottom-up initiatives (groups forming to solve problems
 
 **The pitch: "Governance infrastructure for institutions"**
 
-Organizations can deploy initiative-style governance for specific internal functions while maintaining traditional structures for others. Think of it as **DAO-as-a-Service** or **governance modules** that plug into existing institutions.
+Organizations can deploy initiative-style governance for specific internal functions while maintaining traditional structures for others. Think of it as **Governance-as-a-Service** or **modular governance components** that plug into existing institutions.
 
 #### 7.7.1 Use Cases for Institutional Deployment
 
@@ -792,11 +785,11 @@ Organizations can deploy initiative-style governance for specific internal funct
 - **Advisory councils:** Replace appointed committees with open participation + cellular delegation
 - **Transparency dashboards:** Public audit trails for spending, contracts, policy decisions
 
-**DAOs & Crypto Projects:**
-- **Protocol governance:** Token holders use initiative framework instead of forum-based governance
+**Online Collectives & Open-Source Foundations:**
+- **Shared-project governance:** Contributors use the initiative framework instead of chaotic forum threads
 - **Treasury management:** Proposals include escrow milestones, refund conditions, continuous accountability
 - **Contributor compensation:** Track contributions, distribute retroactive public goods funding
-- **Working group formation:** Teams self-organize with clear mandates, budgets, success metrics
+- **Working group formation:** Teams self-organize with clear mandates, budgets, success metrics (with optional Web3 settlement for crypto-native groups)
 
 #### 7.7.2 Why Institutions Want This
 
@@ -812,7 +805,7 @@ Organizations can deploy initiative-style governance for specific internal funct
 - **Skin in the game:** People commit resources (time, budget, reputation), filtering serious proposals from noise
 - **Transparent execution:** Everyone can audit decision flows, fund releases, milestone completion
 - **Modular adoption:** Deploy for specific functions (budgeting, hiring, projects) without rebuilding entire org
-- **Reduced coordination friction:** Smart contracts handle escrow, voting, disbursement automatically
+- **Reduced coordination friction:** Automated workflows handle escrow, voting, and milestone disbursement without manual bureaucracy
 
 #### 7.7.3 Implementation Models
 
@@ -867,7 +860,7 @@ Organizations can deploy initiative-style governance for specific internal funct
 
 **The timing:** This is a "fast follow" — not in MVP, but high priority after proving the grassroots initiative model works. Once we have working escrow, governance modules, flow builder, and reputation tracking for public initiatives, adapting for institutional use is straightforward.
 
-**The positioning:** Inixiative isn't just for grassroots activism. It's **infrastructure for any group that wants to cooperate better.** Whether that's 50 neighbors fixing a park, 5,000 employees allocating a company budget, or 50,000 DAO members governing a protocol.
+**The positioning:** Inixiative isn't just for grassroots activism. It's **infrastructure for any group that wants to cooperate better.** Whether that's 50 neighbors fixing a park, 5,000 employees allocating a company budget, or 50,000 members governing a shared cooperative or open-source network.
 
 **Cooperation-as-a-Service, at every scale.**
 
@@ -880,7 +873,7 @@ Organizations can deploy initiative-style governance for specific internal funct
 
 **Deliverables:**
 - This whitepaper (diagnosis, requirements, novel mechanisms, MVP spec)
-- Technical specification for smart contracts
+- Technical specification for core governance state machines and escrow modules
 - User experience mockups
 - Security audit plan
 
@@ -889,9 +882,8 @@ Organizations can deploy initiative-style governance for specific internal funct
 **Goal:** Deploy minimal viable product focused on low-friction cooperation
 
 **Scope:**
-- Core features: Initiative creation, escrow, flow builder, governance modules, reputation
-- Web2 frontend + web3 backend
-- Deploy on Ethereum L2 (Optimism or Base)
+- Core features: Initiative creation, programmable escrow, flow builder, governance modules, reputation
+- Standard web application + verifiable append-only audit log (plus optional Web3 escrow adapter where needed)
 - Target: 50-200 pilot initiatives across diverse domains
 
 **Success criteria:**
@@ -911,7 +903,7 @@ Organizations can deploy initiative-style governance for specific internal funct
 - **Local/Geographic:** Neighborhood improvements, community solar, mutual aid networks
 - **Economic:** Worker co-ops, community land trusts, shareholder coordination
 - **Advocacy:** Research funding, open-source projects, issue-based campaigns
-- **DAOs:** Protocol governance, treasury management, working groups
+- **Online Collectives:** Open-source projects, distributed guilds, and optional Web3 communities
 
 **Activities:**
 - Onboard initiatives at scale
@@ -929,7 +921,7 @@ Organizations can deploy initiative-style governance for specific internal funct
 
 ### 8.4 Phase 4: Institutional Tier + Advanced Features
 
-**Goal:** Launch DAO-as-a-Service for organizations; add sophisticated mechanisms based on pilot learnings
+**Goal:** Launch Governance-as-a-Service for organizations; add sophisticated mechanisms based on pilot learnings
 
 **New features (based on actual user needs):**
 - **Institutional deployment:** White-label, enterprise integrations, hybrid governance
@@ -944,7 +936,7 @@ Organizations can deploy initiative-style governance for specific internal funct
 - Corporations (internal innovation funds, departmental budgeting)
 - Non-profits (grant allocation, volunteer coordination)
 - Universities (research funding, student governance)
-- DAOs & crypto projects (protocol governance, contributor compensation)
+- Open-source foundations and distributed collectives (grant allocation, contributor compensation)
 
 **Condition for adding complexity:** Only add features that solve real problems encountered by active initiatives/institutions. Resist feature creep.
 
@@ -1030,7 +1022,7 @@ Every governance system has failure modes. Acknowledging them is not weakness—
 - Multi-tier identity with increasing anti-Sybil strength
 - Convex voting costs make bulk buying expensive
 - Reputation bankruptcy prevents permanent laundering value
-- Transparent on-chain audit trails enable detection
+- Transparent, verifiable audit trails enable detection
 - Community-specific tuning of parameters
 - Rapid iteration when exploits discovered
 
@@ -1128,7 +1120,7 @@ Every governance system has failure modes. Acknowledging them is not weakness—
 **Mitigations:**
 - Start voluntary and non-threatening (cooperation infrastructure, not government replacement)
 - Operate in friendly jurisdictions first
-- Decentralized infrastructure (IPFS, blockchain) harder to shut down
+- Open-source, self-hostable software (and optional decentralized settlement rails) harder to shut down
 - Demonstrate value to existing institutions (complementary, not competitive)
 - Build political coalitions (libertarians + cooperatives + reformers)
 - Network effects: too useful to ban once adoption reaches critical mass
@@ -1169,28 +1161,27 @@ Every governance system has failure modes. Acknowledging them is not weakness—
 
 **Mitigations:**
 - Focus MVP on genuine pain points (coordination friction)
-- Make UX simple enough for non-technical users
-- Abstract away crypto complexity (social login, fiat on-ramps)
-- Start with communities already seeking alternatives (co-ops, DAOs)
+- Make UX simple enough for non-technical users (standard accounts and fiat payment rails by default)
+- Start with communities already seeking alternatives (co-ops, neighborhood groups, open-source collectives)
 - Demonstrate clear value quickly
 - Viral growth through genuine utility, not hype
 
 **Residual risk:** Very High. Most new platforms fail at adoption. This is the primary execution risk.
 
-### 9.10 Smart Contract Vulnerabilities
+### 9.10 Execution & Custody Vulnerabilities
 
-**Risk:** Bugs in smart contracts lead to loss of funds, manipulation of votes, or system failures.
+**Risk:** Bugs in state-transition logic, escrow integrations, or optional Web3 settlement adapters lead to loss of funds, manipulation of votes, or system failures.
 
 **Mitigations:**
-- Professional security audits (Trail of Bits, Certora)
-- Formal verification where possible
-- Bug bounties for white-hat hackers
-- Upgradeable contracts with time-locks
-- Multi-sig admin controls
-- Conservative initial treasury limits
-- Insurance against exploits
+- Independent security audits before broad launch
+- Property-based and formal verification on escrow and fund-transfer logic
+- Bug bounties for white-hat researchers
+- Versioned upgrades with notice windows and state export
+- Multi-party custody controls
+- Conservative initial escrow limits
+- Insurance and clear custody agreements
 
-**Residual risk:** Medium. Smart contract risk is well-understood; industry best practices exist.
+**Residual risk:** Medium. Software custody and settlement risk are well-understood; disciplined engineering and conservative limits keep blast radius bounded.
 
 ### Summary: Failure Modes We Can't Eliminate
 
@@ -1214,7 +1205,7 @@ This whitepaper does not prescribe **the** solution. That would be hubris. Gover
 
 **What we propose instead is infrastructure for discovering solutions.**
 
-Smart contracts and web3 technology enable cooperation mechanisms that were previously impossible: trustless execution of complex incentives, transparent audit trails, programmable accountability at scale, and rapid experimentation across thousands of communities simultaneously.
+Modern software, cryptographic verification, and programmable escrow enable cooperation mechanisms that were previously impossible: deterministic execution of complex incentives, tamper-evident audit trails, programmable accountability at scale, and rapid experimentation across thousands of communities simultaneously (with optional Web3 settlement where groups need self-custody).
 
 **Inixiative is a platform for governance experimentation** — a toolkit of modular components that communities can configure, test, and evolve. Point-voting systems. Lifecycle management. Reputation engines with forgiveness mechanisms. Financial coordination without banks. All composable. All auditable. All voluntary.
 
@@ -1228,7 +1219,7 @@ Smart contracts and web3 technology enable cooperation mechanisms that were prev
 
 **Third, execution humility.** The risk analysis above catalogs the many ways this could fail: capture, gaming, overcomplexity, cultural mismatch, lack of adoption. We don't pretend these risks don't exist. We design structural mitigations and accept that some risks — eternal vigilance against capture, resistance to complexity growth — cannot be eliminated, only managed.
 
-**The opportunity is this:** For the first time in history, we can make cooperation as cheap as communication. The transaction costs of collective action have plummeted. What used to require lawyers, bank accounts, bylaws, and years of organizing can now happen with smart contracts, templates, and a weekend. This changes what's possible.
+**The opportunity is this:** For the first time in history, we can make cooperation as cheap as communication. The transaction costs of collective action have plummeted. What used to require lawyers, manual escrow agents, custom bylaws, and years of organizing can now happen with auditable software, open templates, and a weekend. This changes what's possible.
 
 **The vision is not revolution but evolution.** Not replacing nation-states but providing better tools for coordination. Individuals bring the platform into existing institutions because it outperforms alternatives. Traditional organizations adopt successful mechanisms. "Shadow governance" emerges that demonstrates superior cooperation efficiency. Over time, adaptive governance becomes normal and static governance seems antiquated.
 
@@ -1236,7 +1227,7 @@ Smart contracts and web3 technology enable cooperation mechanisms that were prev
 
 **The next step is building.** This whitepaper is Phase 1: intellectual foundations. Phase 2 is deploying an MVP focused on low-friction cooperation — no grand ambitions, just making it easier for small groups to pool resources and make decisions. If that works, we iterate. If communities find value, they'll bring others. Network effects take over.
 
-We don't know if this will work. But we know the current trajectory—elite overproduction, institutional bloat, cooperation decay—is unsustainable. We know that smart contracts enable novel coordination mechanisms. And we know that the only way to discover what works is to build it, test it, and let communities decide.
+We don't know if this will work. But we know the current trajectory—elite overproduction, institutional bloat, cooperation decay—is unsustainable. We know that modern verifiable software enables novel coordination mechanisms. And we know that the only way to discover what works is to build it, test it, and let communities decide.
 
 **Cooperation can be engineered — not through ideology, but through adaptive architecture.**
 

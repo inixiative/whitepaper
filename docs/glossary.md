@@ -54,9 +54,9 @@ Infrastructure that makes collective action cheap and scalable, similar to how c
 ## D
 
 **DAO (Decentralized Autonomous Organization)**
-An organization governed by smart contracts and token-based voting rather than hierarchical management. Enables trustless coordination but often suffers from plutocracy and low participation.
+An online organization governed by smart contracts and token-based voting rather than hierarchical management. Referenced in this whitepaper primarily as an empirical case study in governance failure modes (24/7 voting fatigue, plutocracy, mercenary treasuries).
 
-**DAO-as-a-Service**
+**Governance-as-a-Service**
 The instituxional tier of Project Inixiative, allowing existing organizations to deploy modular governance tools without rebuilding their entire structure. White-label governance infrastructure.
 
 **Dunbar Number**
@@ -76,7 +76,7 @@ An experimental monetary system where units represent kilowatt-hours (kWh) of en
 The breakdown of shared sense-making capacity across society. Caused by credentialism destroying generalist expertise, information overload, institutional illegibility, and the loss of cross-domain synthesis ability.
 
 **Escrow & Conditional Release**
-Smart contract mechanism that holds committed resources (money, time, expertise) until predetermined thresholds are met. Automatically refunds if conditions fail; releases to execution if successful. Core to inixiative funding model.
+Programmable escrow (via conventional payment rails or an optional Web3 settlement layer) that holds committed resources until predetermined thresholds are met. Automatically refunds if conditions fail; releases to execution as milestones verify. Core to the inixiative funding model.
 
 **Evolutionary Light Cone**
 The time horizon and information available to a mechanism when making decisions. Determines what second-order effects and long-term consequences a system can "see" and respond to.
@@ -110,7 +110,7 @@ A system where asset holders self-assess value, pay tax on that valuation, and m
 A time-bounded collective action where participants commit real resources (money, time, expertise) to achieve a specific goal. When thresholds are met, escrow releases and execution begins. Examples: install bike lanes, fund research, form worker co-ops, coordinate shareholders.
 
 **Instituxion**
-A persistent entity that spawns and manages multiple inixiatives over time. The "parent" organization with long-term goals and lifecycle management. Examples: neighborhood associations, companies using participatory budgeting, DAOs coordinating initiatives, universities managing research funding.
+A persistent entity that spawns and manages multiple inixiatives over time. The "parent" organization with long-term goals and lifecycle management. Examples: neighborhood associations, companies using participatory budgeting, cooperatives, universities managing research funding.
 
 **Institutional Sclerosis**
 Mancur Olson's concept: the gradual accumulation of special interest groups and regulatory complexity that ossifies institutions and prevents adaptation. Leads to declining productivity and innovation capacity.
@@ -214,7 +214,7 @@ The group whose support is necessary to maintain power. Bruce Bueno de Mesquita'
 A security threat where one entity creates multiple fake identities to gain disproportionate influence in voting, reputation, or resource allocation systems. Mitigated through identity verification (KYC) and stake-based mechanisms.
 
 **Smart Contract**
-Self-executing code on a blockchain that enforces agreements without trusted intermediaries. Enables trustless coordination, transparent execution, and programmable incentives at scales previously impossible.
+Self-executing code on a blockchain. Optional settlement layer for communities that specifically need self-custody or censorship-resistant asset registries; not required for core governance workflows.
 
 **Subsidiarity**
 The principle that decisions should be made at the lowest competent level. Problems handled locally unless they genuinely require higher-level coordination. Prevents inappropriate escalation and preserves metis.
@@ -226,8 +226,8 @@ The principle that decisions should be made at the lowest competent level. Probl
 **Tragedy of the Commons**
 Garrett Hardin's concept: shared resources get depleted because individuals capture full benefit of exploitation but share costs of degradation. Ostrom showed this is not inevitable—properly designed governance can sustain commons.
 
-**Trustless Execution**
-Systems where agreements are enforced by code and cryptography rather than requiring trust in human intermediaries. Smart contracts enable trustless execution of complex conditional logic.
+**Verifiable Execution**
+Systems where published rules execute deterministically and produce cryptographically signed, publicly auditable logs, reducing reliance on opaque human discretion. Can run on standard auditable software or an optional blockchain settlement layer.
 
 ---
 

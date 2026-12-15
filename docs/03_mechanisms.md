@@ -1,6 +1,6 @@
 # Project Inixiative: The Mechanisms
 
-**[← Full Project Navigation](TABLE_OF_CONTENTS.md)**
+**[← Full Project Navigation](table_of_contents.md)**
 
 ---
 
@@ -10,7 +10,7 @@
 
 **Document 2 (The Specification)** defined what any functional cooperative society must accomplish—the design frameworks and formal requirements.
 
-**This document (The Mechanisms)** explores the design space of novel governance mechanisms now possible thanks to smart contracts, cryptographic verification, and digital coordination infrastructure.
+**This document (The Mechanisms)** explores the design space of novel governance mechanisms now possible thanks to modern software, cryptographic verification, and digital coordination infrastructure.
 
 **This is the research catalog, not the implementation blueprint.** We're mapping mechanism-space, showing what's possible, analyzing how different mechanisms shift equilibria and create different Schelling points. Communities can choose which tools fit their context.
 
@@ -18,7 +18,7 @@
 
 ---
 
-This is **Part 3** of the whitepaper: examples of governance mechanisms that were previously impossible but are now feasible through smart contracts and web3 infrastructure.
+This is **Part 3** of the whitepaper: examples of governance mechanisms that were previously impossible or prohibitively expensive, now feasible through modern software, auditable state machines, and cryptographic verification (with optional Web3 settlement rails where a community needs self-custody).
 
 ### Mechanism Design, Not Prescription
 
@@ -35,6 +35,10 @@ Every governance mechanism creates incentives. Those incentives shape behavior. 
 
 **All of these are legitimate choices.** The platform provides tools. Communities discover what works for them through experimentation, not ideology.
 
+### What Mechanisms Cannot Do
+
+No mechanism is capture-proof in advance, and no voting rule can save a population that refuses to pay attention or accept responsibility for its own choices. A system that keeps leaders in check while citizens never have to check anything is not democracy; it is an aristocracy hoped to stay benign. Good mechanism design does not replace human agency or guarantee good outcomes. It lowers the cost of seeing what is happening, keeps consequences local and unsubsidized, and gives people concrete levers to build and adapt their own defenses when capture begins. Today, most citizens do not even hold the levers: feeds are black boxes, budgets hide trade-offs in deficits, laws never expire, and jurisdiction only ratchets upward. The mechanisms below do not run governance on autopilot. They replace a rigged floor with tools that make self-defense possible.
+
 ### The Platform Approach
 
 Rather than proposing a single governance system, we're building a **cooperation-as-a-service platform**. Communities select from modular components:
@@ -47,9 +51,9 @@ Rather than proposing a single governance system, we're building a **cooperation
 - **Accountability mechanisms:** continuous alignment, prediction markets, KPI tracking
 - **Delegation systems:** human delegation, AI agents, hybrid approaches
 
-### Smart Contracts as Enabling Technology
+### Verifiable Software as Enabling Technology
 
-The key insight: **smart contracts enable trustless execution of complex incentive structures** that would have required massive bureaucratic overhead or been vulnerable to corruption in previous eras. We can now program accountability, automate lifecycle management, and create transparent incentive systems at scales that were impossible with paper-based or centralized digital systems.
+The key insight: **auditable software and cryptographic logs allow deterministic execution of complex incentive structures** that would have required massive bureaucratic overhead or invited quiet discretion in previous eras. We can now program accountability, automate lifecycle management, and maintain tamper-evident audit trails at scales that were impossible on paper. Where a community needs self-custody or censorship-resistant settlement, an optional Web3 rail can plug in underneath, without forcing blockchain complexity onto groups that do not need it.
 
 ### Computational Kindness as Design Principle
 
@@ -65,7 +69,7 @@ Low engagement by ordinary citizens is success, not failure—as long as it refl
 
 The first part of this document presents proven mechanisms—governance tools that have been tested in practice with measurable results. These aren't theoretical proposals; they're working systems with empirical evidence.
 
-The second part explores novel mechanisms made possible by smart contracts and digital infrastructure—proposals that are theoretically sound but not yet proven at scale.
+The second part explores novel mechanisms made possible by modern software and cryptographic verification—proposals that are theoretically sound but not yet proven at scale.
 
 ---
 
@@ -210,7 +214,7 @@ Applied to leadership: position holder sets "buy out" price, pays ongoing taxes,
 
 **Data dignity:** Individuals own and control their data, with ability to port between platforms. Breaks platform lock-in, creates competition on service quality.
 
-**Why these were previously impossible:** Quadratic voting requires continuous low-friction voting, budget tracking across issues, Sybil resistance, tamper-proof results with transparent counting without trusted intermediaries. Smart contracts enable all of this.
+**Why these were previously impossible:** Quadratic voting requires continuous low-friction voting, budget tracking across issues, Sybil resistance, and tamper-evident counting without relying on opaque intermediaries. Modern software and cryptographic verification enable all of this.
 
 **Key insight:** The constraint on better governance is often not political will but technical feasibility. Now that technical barriers have fallen, we can experiment with mechanisms that were previously pure theory.
 
@@ -504,21 +508,21 @@ Different types of association require different identity and membership models.
 - **Nature:** Location-independent. Think fandoms, open-source projects, ideological communities, professional networks.
 - **Membership:** Self-selected based on shared values, interests, or goals
 - **Verification needs:** Minimal - often just email/identity to prevent Sybil attacks
-- **Examples:** DAO governance, fan communities managing shared IP, distributed research collaboratives
+- **Examples:** Open-source projects, fan communities managing shared IP, distributed research collaboratives, online collectives
 - **KYC requirement:** Low to moderate - mainly anti-Sybil, not geographic verification
 
 **3. Contractual/Ownership Association**
 - **Nature:** Determined by formal legal relationships. Shareholders in a company, members of a co-op, token holders in a protocol.
 - **Membership:** Provable ownership of shares/tokens/membership units
-- **Verification needs:** On-chain proof for tokens, legal documentation for traditional entities
-- **Examples:** Corporate governance, housing co-ops, shareholder decisions, protocol DAOs
-- **KYC requirement:** Varies - may need full KYC for securities compliance, or just wallet verification for pure on-chain governance
+- **Verification needs:** Legal registries, broker/cap-table integrations, or cryptographic ownership proof where assets are tokenized
+- **Examples:** Corporate governance, housing co-ops, shareholder decisions, member-owned protocols
+- **KYC requirement:** Varies - may need full KYC for securities compliance, or lightweight cryptographic verification for informal or tokenized groups
 
 #### 6.2.2 Hybrid and Overlapping Models
 
 Many real communities combine multiple models:
 - **Housing co-op:** Geographic (residents) + Contractual (shareholders)
-- **Local DAO:** Geographic (city-based) + Abstract (voluntary participation)
+- **Local civic collective:** Geographic (city-based) + Abstract (voluntary participation)
 - **Company with community:** Contractual (shareholders) + Abstract (users/contributors)
 
 The platform must allow communities to configure which association models apply and how they interact.
@@ -542,7 +546,7 @@ Regardless of association type, verification should preserve maximum privacy:
 **Tier selection by community type:**
 - Geographic associations typically require Tier 3+
 - Abstract associations often work fine with Tier 1-2
-- Contractual associations need proof of ownership (on-chain or legal docs)
+- Contractual associations need proof of ownership (legal registries or optional on-chain proof)
 
 #### 6.2.4 Preventing Jurisdiction Shopping
 
@@ -550,7 +554,7 @@ A failure mode: people claiming membership in communities where they have no sta
 
 **Mitigations:**
 - Geographic associations verify residency/property ownership through multiple sources
-- Contractual associations verify ownership on-chain or through legal registries
+- Contractual associations verify ownership through legal registries or cryptographic ownership records
 - Abstract associations accept that membership is self-selected (that's the point)
 - Communities can require "skin in the game" - financial stake, time commitment, reputation bond
 
@@ -1300,7 +1304,7 @@ These domains remain in the realm of informal social evaluation, where they belo
 
 #### 6.6.6 Implementation Notes
 
-- Reputation data stored on-chain for transparency but with privacy-preserving techniques (zero-knowledge proofs where appropriate)
+- Reputation data stored in tamper-evident audit logs for transparency, with privacy-preserving techniques (zero-knowledge proofs where appropriate)
 - Users control what reputation data follows them between communities
 - Reputation bankruptcy available once per year with 3-month cooldown
 - Negative reputation decays at 20% per year (configurable by community)
@@ -1326,7 +1330,7 @@ These domains remain in the realm of informal social evaluation, where they belo
 **Tier 2: Formal Claims (Staked Speech)**
 - **Cost:** Requires staking points (amount proportional to claim strength and domain)
 - **Scope:** Predictions, factual assertions, policy proposals, truth claims
-- **Visibility:** Permanently on-chain, attached to your identity/reputation
+- **Visibility:** Permanently logged in the verifiable audit trail, attached to your identity/reputation
 - **Adjudication:** Time-based—does the claim hold up? Do predictions come true? Do policies work?
 - **Consequences:** Stake returned + reputation bonus if claim validates; stake forfeited + reputation penalty if claim fails
 - **Example:** "Policy X will reduce traffic congestion by 20% within 6 months" — specific, falsifiable, staked
@@ -1424,13 +1428,13 @@ When controversy is detected, the system doesn't pick a "winner." Instead, it au
 **Mechanism:**
 
 **Prediction/claim registry:**
-- All staked claims stored on-chain with: claim text, stake amount, timestamp, adjudication criteria, resolution date
+- All staked claims stored in a tamper-evident public registry with: claim text, stake amount, timestamp, adjudication criteria, resolution date
 - Publicly auditable—anyone can verify someone's track record
 - Claims tagged by domain (policy, economics, technical, social, etc.)
 
 **Automated adjudication where possible:**
 - Falsifiable predictions: "Policy X will reduce metric Y by Z% within T months" — system automatically checks if metric Y changed as predicted
-- KPI-linked claims: Smart contracts can verify whether stated goals were achieved
+- KPI-linked claims: Automated verifiers can check whether stated measurable goals were achieved
 - Community voting for non-automated claims: "This policy improved quality of life" requires subjective community assessment
 
 **Time-based resolution:**
@@ -1457,7 +1461,7 @@ When controversy is detected, the system doesn't pick a "winner." Instead, it au
 - This is influence, not control—low-reputation members can still make claims and build credibility
 
 **Anti-gaming safeguards:**
-- Can't delete failed predictions post-hoc (immutable on-chain)
+- Can't delete failed predictions post-hoc (append-only cryptographically signed log)
 - Can't game easy predictions for reputation farming (system tracks prediction difficulty, adjusts reputation gain accordingly)
 - Can't Sybil attack (KYC tier requirements)
 
@@ -1631,7 +1635,7 @@ Telegraph, rail, broadcast media, instant global capital, and the internet/AI co
 
 **Failure modes:**
 
-- **Authority creep:** Leaders expand Act→Ratify scope beyond delegated domains. Mitigation: All actions logged on-chain, community can revoke delegation via meta-governance vote.
+- **Authority creep:** Leaders expand Act→Ratify scope beyond delegated domains. Mitigation: All actions recorded in a tamper-evident public log; community can revoke delegation via meta-governance vote.
 - **False emergencies:** Leaders claim "emergency" to bypass approval. Mitigation: Emergency designation requires threshold support or faces immediate review; pattern of false emergencies damages reputation.
 - **Rubber-stamp approval:** Community passively accepts everything in Act→Ratify mode. Mitigation: Engagement metrics track participation; low engagement triggers warnings; policies with minimal scrutiny get flagged.
 
@@ -2104,7 +2108,7 @@ Small coalitions optimize for private goods rather than public goods. Cellular d
 - **Volume control benefit:** National-level citizens don't see neighborhood parking disputes; this prevents cognitive overload as population scales
 
 **Transparent expectations:**
-- Routing rules are encoded in smart contracts (executable, auditable)
+- Routing rules are encoded in executable, auditable software
 - No insider knowledge required to understand which level handles which decisions
 - Clear jurisdictional magisteria prevent ambiguity about who has authority
 - System teaches users through use: "This proposal affects 3 neighborhoods—escalating to city level"
@@ -2278,17 +2282,17 @@ The burn mechanic is the key anti-capture property: kWh coins cannot be hoarded 
 
 #### Quantized Energy Leases — The Satoshi-kWh Interaction Model
 
-**Core idea:** On-chain energy interactions are not continuous streams — they are **quantized leases**. The smallest trackable unit of energy defines the granularity of all transactions.
+**Core idea:** Ledger energy interactions are not continuous streams — they are **quantized leases**. The smallest trackable unit of energy defines the granularity of all transactions.
 
 **Consumption side (drawing energy from the grid):** A participant pays one token unit (e.g., one satoshi-equivalent of energy value) and receives **one power quantum** — a discrete, indivisible unit of energy (e.g., the smallest kWh fraction the system tracks). This is not real-time metering; it is a quantized claim. You pay, you get one quantum of power, the token burns. The chain doesn't need to monitor continuous consumption — it only needs to verify that a discrete unit was claimed and the corresponding token was destroyed.
 
 **Production side (feeding energy into the grid):** The inverse operation. When a producer completes delivery of one discrete unit of energy (the same smallest trackable unit), the system **credits their account** — minting a token or marking an action-completed delta. Production verification is also quantized: the chain doesn't track continuous generation, it registers completed units.
 
-**The delta ledger:** What the chain actually maintains is a **quantized delta** — a running account of discrete units consumed (burned) and discrete units produced (minted). Each participant's balance reflects completed atomic transactions, not continuous flows. This keeps on-chain state manageable: no streaming data, no real-time sensor feeds, just completed discrete events.
+**The delta ledger:** What the ledger actually maintains is a **quantized delta** — a running account of discrete units consumed (burned) and discrete units produced (minted). Each participant's balance reflects completed atomic transactions, not continuous flows. This keeps ledger state manageable: no streaming data, no real-time sensor feeds, just completed discrete events.
 
 **Why quantization matters:**
 1. **Tractable verification.** Continuous metering requires trusted hardware and real-time data feeds — an unsolved problem at scale. Quantized units reduce verification to: did this discrete block of energy get produced/consumed? Binary yes/no is far easier to validate than continuous measurement.
-2. **Clean on-chain semantics.** Smart contracts handle discrete state transitions well. They handle continuous streams poorly. One atomic unit produced → one credit. One atomic unit consumed → one debit. No floating-point rounding, no streaming reconciliation.
+2. **Clean ledger semantics.** Auditable ledgers (and optional settlement contracts) handle discrete state transitions well. They handle continuous streams poorly. One atomic unit produced → one credit. One atomic unit consumed → one debit. No floating-point rounding, no streaming reconciliation.
 3. **Natural rate-limiting.** The quantization granularity (the size of the smallest power quantum) acts as a built-in throttle on how frequently participants interact with the chain. This bounds transaction volume without artificial gas limits.
 4. **Fraud surface reduction.** Disputing a discrete power quantum ("was this unit of energy produced/consumed?") is simpler than disputing a continuous flow ("was the meter accurate for every millisecond of this hour?").
 
@@ -2395,17 +2399,17 @@ George identified that landowners extract rent as society becomes productive—l
 
 **Market share** - Percentage of industry revenue/activity
 
-**DAO treasuries** - Platform-enforceable via smart contracts on accumulated holdings
+**Shared community treasuries** - Platform-enforceable via programmable escrow rules on accumulated holdings
 
-**Token concentration** - Platform-enforceable penalties on largest holders to prevent governance plutocracy
+**Ownership concentration** - Platform-enforceable penalties on largest holders to prevent governance plutocracy
 
 The principle is consistent: concentrated control becomes increasingly expensive, creating natural pressure toward distribution.
 
-#### On-Chain Implementation: What the Platform Can Enforce
+#### Platform-Level Implementation: What the Platform Can Enforce
 
 **Scope limitation:** The platform cannot enforce economy-wide wealth taxes or corporate penalties. That requires nation-state authority. **But within participating communities:**
 
-**DAO treasury size:** Smart contracts track holdings, automatically calculate progressive tax, redistribute to members or commons. Cannot be evaded—transparent on-chain.
+**Community treasury size:** Programmable treasury rules track holdings, automatically calculate progressive assessments, and redistribute to members or commons on an auditable ledger.
 
 **Token concentration:** Track distribution, apply progressive tax or dilution to largest holders, incentivize distribution to prevent governance plutocracy.
 
@@ -2550,27 +2554,27 @@ Since then, we've invented:
 - **Game theory** (1940s-1950s): Formal models of strategic interaction, Nash equilibria, mechanism design
 - **Public key cryptography** (1970s): Trustless verification without central authorities
 - **The internet** (1990s): Near-instantaneous global communication at near-zero marginal cost
-- **Smart contracts** (2010s): Self-executing code that cannot be corrupted or captured
+- **Verifiable software and programmable escrow** (2010s–present): Auditable state machines, append-only cryptographic logs, and automated escrow rails (conventional or Web3) that execute published rules deterministically
 
 Yet our governance systems have barely changed. We're running 18th-century software on 21st-century hardware. **We're due for a reimagining.**
 
-The governance mechanisms described in this section were impossible or impractical in previous eras. Smart contracts and web3 infrastructure create fundamentally new capabilities:
+The governance mechanisms described in this section were impossible or impractical in previous eras. Modern software, cryptographic verification, and programmable settlement rails create fundamentally new capabilities:
 
-#### 6.14.1 Trustless Execution
+#### 6.14.1 Deterministic Execution
 
 **Previously:** Complex incentive structures required trusted intermediaries (bureaucrats, accountants, auditors) who could be corrupted, captured, or simply overwhelmed by complexity.
 
-**Now:** Smart contracts execute deterministically. If a policy passes review, payments happen automatically. If a policy is revoked, payments cease automatically. No human discretion, no corruption, no bureaucratic delay.
+**Now:** Published rules execute deterministically in auditable software. If a policy passes review, payments release automatically. If a policy is revoked, payments stop automatically. Discretion and quiet bureaucratic delay shrink dramatically, and communities that want self-custody can optionally settle those rules on a Web3 rail.
 
-**Example:** Long-horizon leader compensation requires tracking policy persistence and calculating payments over years or decades. In a traditional system, this would require a dedicated agency subject to budget cuts, political interference, and administrative bloat. With smart contracts, it's a few hundred lines of Solidity that execute perfectly forever.
+**Example:** Long-horizon leader compensation requires tracking policy persistence and calculating payments over years or decades. In a traditional system, this would require a dedicated agency subject to budget cuts, political interference, and administrative bloat. In verifiable software backed by programmable escrow, the payout schedule is open, deterministic, and auditable by every participant.
 
 #### 6.14.2 Transparent Audit Trails
 
 **Previously:** Governance decisions were opaque. Who voted for what? What deals were made? Transparency required FOIA requests, investigative journalism, or insider leaks.
 
-**Now:** Every vote, every resource allocation, every reputation change is publicly auditable on-chain. Sunlight as disinfectant becomes structural rather than aspirational.
+**Now:** Every vote tally, every resource allocation, and every rule change can be recorded in a cryptographically signed, append-only audit log. Sunlight as disinfectant becomes structural rather than aspirational.
 
-**Caveat:** Must balance transparency with privacy (zero-knowledge proofs for sensitive votes, encryption for deliberation).
+**Caveat:** Must balance transparency with privacy (zero-knowledge proofs or cryptographic secret ballots for sensitive votes, encryption for deliberation).
 
 #### 6.14.3 Programmable Incentives at Scale
 
@@ -2578,7 +2582,7 @@ The governance mechanisms described in this section were impossible or impractic
 
 **Now:** Algorithmic incentives scale to millions of participants with near-zero marginal cost. The complexity that would have required a bureaucratic agency now runs as automated code.
 
-**Example:** Point-allocation voting with convex cost curves and time-decay mechanisms would be administratively impossible at scale. Smart contracts make it trivial.
+**Example:** Point-allocation voting with convex cost curves and time-decay mechanisms would be administratively impossible at scale. Modern software makes it trivial.
 
 #### 6.14.4 Cooperation-as-a-Service
 
@@ -2586,22 +2590,22 @@ The governance mechanisms described in this section were impossible or impractic
 
 **Now:** Governance becomes composable. Communities can deploy tested modules:
 - "We'll use quadratic voting for budgets, simple plurality for leadership, and exponential backoff for policy review"
-- One-click deployment via smart contract templates
+- One-click deployment from open governance templates
 - Interoperability between different governance systems
 
-**Analogy:** Just as AWS made servers cooperation-as-a-service (no need to buy hardware and manage data centers), we're making governance cooperation-as-a-service (no need to write constitutions and manage election infrastructure).
+**Analogy:** Just as AWS made servers infrastructure-as-a-service (no need to buy hardware and manage data centers), we're making governance cooperation-as-a-service (no need to write constitutions and manage election infrastructure from scratch).
 
-#### 6.14.5 Blockchain-as-a-Service for Financial Coordination
+#### 6.14.5 Programmable Escrow and Financial Coordination
 
-**Previously:** Pooling resources required banks, escrow services, and complex legal structures. International coordination was prohibitively expensive.
+**Previously:** Pooling resources required banks, manual escrow agents, and complex legal structures. Cross-border coordination was prohibitively expensive.
 
-**Now:** Communities can spawn L2 systems de novo:
-- Deploy a token for internal accounting
-- Create multi-sig wallets for shared resources
+**Now:** Communities can spin up programmable financial coordination with minimal overhead:
+- Escrow accounts with milestone-gated disbursement (fiat payment rails by default, or optional Web3 rails for non-custodial or cross-border groups)
+- Multi-party approval controls for shared treasuries
 - Automated payment splitters for contributor compensation
-- Cross-border participation without correspondent banking
+- Transparent accounting ledger attached directly to governance votes
 
-**Example:** A global open-source project can pool funds, vote on expenditures, and distribute payments to contributors worldwide—without incorporating, opening bank accounts, or hiring accountants.
+**Example:** A local neighborhood group or global open-source project can pool funds, vote on expenditures, and release payments only as milestones verify, without hiring a full-time finance department.
 
 #### 6.14.6 Network Effects and Composability
 
