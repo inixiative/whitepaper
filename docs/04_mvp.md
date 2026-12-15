@@ -1,6 +1,6 @@
 # Project Inixiative: The MVP
 
-**[← Full Project Navigation](TABLE_OF_CONTENTS.md)**
+**[← Full Project Navigation](table_of_contents.md)**
 
 ---
 
