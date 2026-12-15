@@ -1205,7 +1205,7 @@ This whitepaper does not prescribe **the** solution. That would be hubris. Gover
 
 **What we propose instead is infrastructure for discovering solutions.**
 
-Modern software, cryptographic verification, and programmable escrow enable cooperation mechanisms that were previously impossible: deterministic execution of complex incentives, tamper-evident audit trails, programmable accountability at scale, and rapid experimentation across thousands of communities simultaneously (with optional Web3 settlement where groups need non-custodial custody).
+Modern software, cryptographic verification, and programmable escrow enable cooperation mechanisms that were previously impossible: deterministic execution of complex incentives, tamper-evident audit trails, programmable accountability at scale, and rapid experimentation across thousands of communities simultaneously (with optional Web3 settlement where groups need self-custody).
 
 **Inixiative is a platform for governance experimentation** — a toolkit of modular components that communities can configure, test, and evolve. Point-voting systems. Lifecycle management. Reputation engines with forgiveness mechanisms. Financial coordination without banks. All composable. All auditable. All voluntary.
 

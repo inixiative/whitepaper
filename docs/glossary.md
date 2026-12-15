@@ -214,7 +214,7 @@ The group whose support is necessary to maintain power. Bruce Bueno de Mesquita'
 A security threat where one entity creates multiple fake identities to gain disproportionate influence in voting, reputation, or resource allocation systems. Mitigated through identity verification (KYC) and stake-based mechanisms.
 
 **Smart Contract**
-Self-executing code on a blockchain. Optional settlement layer for communities that specifically need non-custodial custody or censorship-resistant asset registries; not required for core governance workflows.
+Self-executing code on a blockchain. Optional settlement layer for communities that specifically need self-custody or censorship-resistant asset registries; not required for core governance workflows.
 
 **Subsidiarity**
 The principle that decisions should be made at the lowest competent level. Problems handled locally unless they genuinely require higher-level coordination. Prevents inappropriate escalation and preserves metis.

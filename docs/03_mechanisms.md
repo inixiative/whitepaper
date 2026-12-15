@@ -18,7 +18,7 @@
 
 ---
 
-This is **Part 3** of the whitepaper: examples of governance mechanisms that were previously impossible or prohibitively expensive, now feasible through modern software, auditable state machines, and cryptographic verification (with optional Web3 settlement rails where a community needs non-custodial custody).
+This is **Part 3** of the whitepaper: examples of governance mechanisms that were previously impossible or prohibitively expensive, now feasible through modern software, auditable state machines, and cryptographic verification (with optional Web3 settlement rails where a community needs self-custody).
 
 ### Mechanism Design, Not Prescription
 
@@ -53,7 +53,7 @@ Rather than proposing a single governance system, we're building a **cooperation
 
 ### Verifiable Software as Enabling Technology
 
-The key insight: **auditable software and cryptographic logs allow deterministic execution of complex incentive structures** that would have required massive bureaucratic overhead or invited quiet discretion in previous eras. We can now program accountability, automate lifecycle management, and maintain tamper-evident audit trails at scales that were impossible on paper. Where a community needs non-custodial custody or censorship-resistant settlement, an optional Web3 rail can plug in underneath, without forcing blockchain complexity onto groups that do not need it.
+The key insight: **auditable software and cryptographic logs allow deterministic execution of complex incentive structures** that would have required massive bureaucratic overhead or invited quiet discretion in previous eras. We can now program accountability, automate lifecycle management, and maintain tamper-evident audit trails at scales that were impossible on paper. Where a community needs self-custody or censorship-resistant settlement, an optional Web3 rail can plug in underneath, without forcing blockchain complexity onto groups that do not need it.
 
 ### Computational Kindness as Design Principle
 
@@ -2564,7 +2564,7 @@ The governance mechanisms described in this section were impossible or impractic
 
 **Previously:** Complex incentive structures required trusted intermediaries (bureaucrats, accountants, auditors) who could be corrupted, captured, or simply overwhelmed by complexity.
 
-**Now:** Published rules execute deterministically in auditable software. If a policy passes review, payments release automatically. If a policy is revoked, payments stop automatically. Discretion and quiet bureaucratic delay shrink dramatically, and communities that want non-custodial custody can optionally settle those rules on a Web3 rail.
+**Now:** Published rules execute deterministically in auditable software. If a policy passes review, payments release automatically. If a policy is revoked, payments stop automatically. Discretion and quiet bureaucratic delay shrink dramatically, and communities that want self-custody can optionally settle those rules on a Web3 rail.
 
 **Example:** Long-horizon leader compensation requires tracking policy persistence and calculating payments over years or decades. In a traditional system, this would require a dedicated agency subject to budget cuts, political interference, and administrative bloat. In verifiable software backed by programmable escrow, the payout schedule is open, deterministic, and auditable by every participant.
 
