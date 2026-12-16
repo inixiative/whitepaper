@@ -2668,6 +2668,7 @@ Succession is the most frequent cause of death in the catalogue of failure modes
 - **Building capability is unrestricted; restricting access is barred.** The test is the one this document applies to association: does the act raise your own child's ability, or does it limit someone else's access? A family that produces able children generation after generation has earned its standing for as long as it keeps doing so.
 - **The fall must be real.** A position held without performance lapses. A contest in which the children of the successful cannot lose is not a contest.
 - **A broad floor.** Enough is provided generally that ability can surface wherever it appears. The floor does a second job: parents rig the contest hardest where losing is ruinous, so making a fall survivable weakens the motive to cheat.
+- **A survivable exit for outgoing leaders.** Accountability must punish abuse without turning ordinary loss of office into ruin or prosecution. Where leaving power looks fatal, incumbents dig in to the bitter end even when holding on destroys the system.
 - **Training successors is a duty of office,** and more than one candidate is developed. Athens, with no successor training, is the catalogue's first entry.
 - **The leader's reward depends on what follows.** Post-tenure accountability ties part of a leader's payoff to outcomes after they leave, so that a successor's success becomes the leader's own.
 
