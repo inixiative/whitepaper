@@ -469,6 +469,8 @@ Read this section as a design space, not a design. Each mechanism asks: "What wo
 
 The mechanisms are modular by design. No community needs to implement all of them. Most will implement a small subset, learn from it, and adjust. The goal is not to prescribe a governance system but to make the design space legible so communities can navigate it deliberately rather than by accident.
 
+**Nothing here works in isolation.** Every standalone governance rule leaves an attack surface behind it, just as a living body never relies on skin alone, antibodies alone, or fever alone to stay alive. Real failure modes come from too many directions at once for any single widget to hold the line. The engineering target is **lean layering**: favor primitives that close multiple failure modes at once so the system stays legible, and stack complementary layers so the gap left open by one mechanism is caught by another. Evaluating any tool below on its own misses how complex systems actually survive; the real test is how a chosen stack behaves together under adversarial pressure, and which cross-layer tensions still stay open.
+
 **The Spanning Set: Primitives vs. Failure Modes (Work-in-Progress Map)**
 
 No single mechanism stops every failure mode; governance works as a minimal spanning set where each primitive closes a specific attack surface and hands the rest off cleanly:
