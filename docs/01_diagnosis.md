@@ -1616,12 +1616,19 @@ In governance, the Interoperability Ratchet is waist-thickening in slow motion. 
 
 We have not yet experienced terminal N = 1 collapse, yet the early signature of correlated failure is already visible. Total fertility rates are plunging in lockstep across radically different cultures (South Korea, Italy, China, Iran, Thailand, Brazil, and the United States) once they plug into the same urban, credentialed, smartphone-mediated monoculture, echoing the synchronized financial contagion of 2008 and synchronized policy lockstep of 2020. Historically, when one society adopted a maladaptive norm or broken institution, dozens of insulated neighbors stayed outside the blast radius and provided living alternatives to copy from. Worse, a uniform monoculture does not merely wait passively for bad luck. Just as a clonal crop invites parasites that only need to pick one genetic lock, a single standardized system actively rewards rent-seekers, ideologues, and shocks that learn to exploit its one set of rules. Inside N = 1, a single bad norm hits the entire species at once, and nobody has a working control group left to compare against.
 
+#### The Prize-Concentration Effect
+
+Centralization creates a second failure that has nothing to do with bureaucratic incompetence: **putting power in one place turns that chair into the biggest prize on the board.** When decisions stay local and small, the payoff to corrupting a town council is bounded by what a town controls. When authority, money, military reach, and regulatory veto accumulate at one center, the return on capturing that center grows without limit.
+
+After World War II, Washington replaced Europe as the primary center of global wealth, finance, and force. Almost immediately, American politics became the highest-stakes target on Earth, pulling in exponentially more domestic cartels, lobbying capital, ideological factions, and foreign governments to fight over it. Experimental economics shows that even inside completely fair, transparent rules, participants overbid in winner-take-all contests, burning more combined effort than the prize is worth, and political contests are worse because losers still pay what they spent. Fair procedures cut down defensive politicking, where people only work the refs because the rules look rigged. They do not eliminate status and coalition warfare on their own when a giant zero-sum pot sits in the middle of a single stage.
+
 **Why it matters:** Wrong-scale problem-solving and unchecked homogenization cause:
 - Inappropriate one-size-fits-all solutions
 - Externalities ignored (coordination failure)
 - Democratic disconnect (decisions remote from affected people)
 - Inefficiency (knowledge problem: the center cannot see local context)
 - Correlated civilizational risk (collapsing N parallel experiments into one monoculture with no backup)
+- Amplified capture incentives (concentrating power at the top enlarges the prize worth fighting over and corrupting)
 
 **Violates:** Principle 3.4 (Enforce Subsidiarity Automatically) - No mechanism for routing issues to appropriate scale. Escalation happens through political pressure, not structural logic.
 
