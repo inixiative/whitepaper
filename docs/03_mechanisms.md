@@ -148,7 +148,7 @@ Cities have always been net negative for population growth. Demographers call it
 | Children died | Children are delayed or forgone |
 | Constraint: survival | Constraint: housing cost, competitive oversink, weak transmission |
 
-With over half the global population now urban (and digital networks recreating metropolitan comparison pools even inside low-density suburbs—visible in the sharp fertility inflection tracking 4G/smartphone adoption around 2008 in the West and 2013 across developing nations), the demographic headwind is structural.
+With over half the global population now urban, projected to approach roughly 70 percent by 2050 as the rural reservoir that historically refilled cities empties out (and digital networks recreating metropolitan comparison pools even inside low-density suburbs, visible in the sharp fertility inflection tracking 4G/smartphone adoption around 2008 in the West and 2013 across developing nations), the demographic headwind is structural.
 
 **What Georgist Land Policy Actually Solves (and What It Doesn't)**
 
@@ -483,6 +483,12 @@ No single mechanism stops every failure mode; governance works as a minimal span
 | **Graph-Distance Rule Audits (§6.8A)** | Covert relationship-contingent enforcement (§2.12B) with no single auditable incident | **Open hole:** *quis custodiet* (capturing the auditor itself) |
 | **Anti-Capture, Energy Standard & Anti-Monopoly (§6.12–6.13)** | Monetary Cantillon extraction, regulatory capture, concentration spirals | Physical metering / off-chain verification; legacy state friction |
 | **Self-Curation, Cultural Charter & Spatial Membranes (§6.16–6.19)** | Attention exhaustion, norm drift, unbounded competitive oversink, reproductive externality | **WIP / open:** full mechanisms for Doc 2 §4.21–4.23 (Care/Autonomy & Differentiated Cohorts) and bootstrapping legitimacy |
+
+**Open Experimental Tensions to Test in Live Deployments:** Because Section 6 is an experimental toolkit rather than a finished machine, four known mechanism trade-offs stay explicitly on the test bench:
+- **Subsidy annuities under persistence pay (`§6.5` × `§6.3.1`):** testing safeguards so concentrated beneficiary blocs cannot out-vote diffuse payers across exponential review windows and turn narrow rents into lifetime author royalties.
+- **Layered public vs. private voting (`§6.12.5` × `§6.3`):** balancing public auditability against receipt-freeness (for example, keeping ordinary citizen ballots private via ZK or anti-collusion tooling so linear vote-buying cannot bypass quadratic costs, while keeping elected leaders' and delegates' votes fully public).
+- **Quiet-steward battery drain vs. delegated autopilot (`§6.7A.1` × `§6.3.4` × `§6.9`):** calibrating decay rates and delegation rules so satisfied passive citizens neither starve low-drama infrastructure stewards nor hand silent renewal power to delegate cartels or unmonitored AI agents.
+- **Horizon vs. comfort telemetry (`§6.15.2`–`§6.15.4`):** anchoring surveys on process fairness and generational horizon questions (whether people would bet thirty years and raise children under the rules) rather than short-term comfort, so experimental search does not reward 25-year liquidation sprints.
 
 ### 6.1 Definitions
 
@@ -2673,15 +2679,15 @@ A Putnam-style legitimacy instrument:
 
 These questions require supermajority positive response—not simple majority. Governance that works for 51% while the other 49% feel unheard has not achieved legitimacy; it has merely achieved temporary control.
 
-**Legitimacy Threshold as Dissolution Trigger**
+**Banded Legitimacy Triggers (Meta-Governed Escalation)**
 
-If a community's legitimacy score falls below a configurable threshold—sustained over a measurement window long enough to filter noise—the system triggers automatic remediation or dissolution. Communities configure:
+Rather than a single binary cliff where one unhappy minority can force instant self-destruction, legitimacy scores feed into **configurable, banded escalation triggers** tuned by the broadest meta-governance cohort over windows long enough to filter short-term noise:
 
-- **The threshold:** What score constitutes failed legitimacy (e.g., fewer than two-thirds of participants reporting positive felt legitimacy across all dimensions)
-- **The window:** How long below threshold before trigger activates, preventing overreaction to temporary disruption
-- **The consequence:** Remediation mode (forced governance review, fresh elections, mechanism audit) vs. full dissolution with asset redistribution per pre-agreed rules
+- **Upper warning band (e.g., dipping below supermajority):** Mandatory governance review, mechanism audit, and accelerated leadership battery drain.
+- **Middle band (sustained low legitimacy):** Automatic jurisdictional demotion of failing programs or mandatory leadership recall and replacement.
+- **Bottom dissolution band (deep, sustained collapse or explicit supermajority dissolution vote):** Automatic wind-down for revocable initiatives, or formal institutional dissolution with asset redistribution per pre-agreed rules.
 
-This operationalizes the sunset principle already built into the approval system: governance structures that lose the felt confidence of their members cannot indefinitely self-perpetuate. The dissolution trigger is not a punishment. It is recognition that legitimacy is the precondition of function—a system that has lost legitimacy has already ceased to be a governance system in any meaningful sense. The formal dissolution just makes the reality legible.
+Communities set how broad or narrow each band is through meta-governance, and pair process questions with generational horizon questions (whether members trust the community enough to build a thirty-year life and raise children inside it). If a community tunes its bands too loosely it drifts into sclerosis; if it tunes them so hair-trigger that petty complaining blows up working institutions, outer selection prunes it. The formal escalation bands make lost legitimacy legible before collapse forces the issue.
 
 #### 6.15.3 Communities Mix and Match
 
