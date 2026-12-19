@@ -54,6 +54,8 @@ The dynamics described here — reproductive suppression, elite overproduction, 
 
 **A note on methodology:** This connective approach owes much to James Burke's *Connections*—the recognition that synthesis across silos reveals what specialization hides. It was also built through human-AI research collaboration, which collapsed the latency of cross-domain synthesis across dozens of fields while human judgment supplied the unifying frame and direction.
 
+Many of the seemingly unrelated examples in these pages grew out of the same question. If a mechanism observed in one field also operates in another, what should be visible there? In those cases, the author made a prediction before consulting the literature in the second field, then used AI to check it against what researchers there had found.
+
 ### How to read claims here: strong opinions, loosely held
 
 This whitepaper is **not** written like a defensive grant proposal hedging every claim for committee approval. Progress in hard domains stalls when nobody is willing to put bold, falsifiable claims on the table until every corner is already settled. Throughout these four documents, you will find ambitious cross-domain syntheses and derived predictions stated plainly so they can be attacked, tested, and broken.
