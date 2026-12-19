@@ -65,17 +65,9 @@ From "Algorithms to Live By": Good systems should minimize cognitive burden on u
 
 Low engagement by ordinary citizens is success, not failure—as long as it reflects satisfied delegation and trust, not apathy and alienation.
 
-### The Following Sections
+## 5. Established Precedents and Prior Proposals
 
-The first part of this document presents proven mechanisms—governance tools that have been tested in practice with measurable results. These aren't theoretical proposals; they're working systems with empirical evidence.
-
-The second part explores novel mechanisms made possible by modern software and cryptographic verification—proposals that are theoretically sound but not yet proven at scale.
-
----
-
-## 5. Proven Mechanisms: What Works
-
-This section contains **only mechanisms with empirical validation**. The epistemic boundary is crucial: we distinguish between "this works, we have evidence" and "this should work, we have theory."
+Ostrom studied communities already managing their commons. Srinivasan describes a network state he thinks people could build. Both give us ideas to examine, but only the first gives us a record of how those communities fared. For each case, ask what people have tried, what happened, and how far the evidence carries. Section 6 draws on these ideas to propose further experiments.
 
 ### 5.1 Henry George — Land Value Tax
 

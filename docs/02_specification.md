@@ -6,23 +6,15 @@
 
 ## Document Overview
 
-**Document 1 (The Diagnosis)** established why modern governance systems fail—elite overproduction, institutional sclerosis, competition saturation, epistemic fragmentation, and the convergent crisis they create.
+The town meeting in [§1.1](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) has two ways to go wrong. Let debate run indefinitely and the people who can stay the latest get to decide. Let the chairman end it whenever he likes and he can call the vote just before he has to recognize an opponent.
 
-**This document (The Specification)** defines what any functional cooperative society must accomplish. It operates at two levels:
+What would we ask of a better rule? People who have to go home at nine should still have a say. So should the person the chairman would rather nobody heard. We can insist on both while we are still arguing about how to run the meeting.
 
-**Design Frameworks & Methodologies** — The meta-level thinking tools from evolutionary biology, complex systems theory, information theory, and software engineering that inform how to design governance systems. Think of this as the design philosophy layer.
-
-**Principles of a Cooperative Society** — The concrete requirements specification, an abstract interface for governance. Any system that violates these principles will experience predictable failure modes.
-
-This is not an implementation guide—that comes in Documents 3 and 4. This is the requirements document: what we're searching for, independent of how we build it.
+That is the step this document takes between diagnosis and remedy. Section 3 develops ways to think through how a failure arises and what people will do when the rules change. Section 4 collects the failures a design has to guard against and turns them into requirements. A proposal earns its keep by showing how it meets several of them at once.
 
 ---
 
 ## 3. Design Frameworks & Methodologies
-
-Document 1 diagnosed what is broken through the lens of various thinkers and synthesized those diagnoses into recurring failure patterns. This section provides the meta-frameworks for thinking about solutions—not specific mechanisms but the conceptual tools and mental models that inform how to design governance systems.
-
-Think of this as the design philosophy layer: the principles and frameworks from evolutionary biology, complex systems theory, information theory, and software engineering that guide our approach to institutional architecture.
 
 **Why ambitious synthesis despite cultural caution:** The 20th century taught us to fear grand theories—we saw what happens when they're implemented by states with guns. The overcorrection was intellectual timidity: specialization, incrementalism, suspicion of cross-domain synthesis. But this left us unable to think at civilizational scale right when we needed it most. The generalist died. The challenge is ambitious synthesis without totalizing certainty—search mechanisms rather than prescribed endpoints, infrastructure for experimentation rather than the final answer.
 
@@ -1389,7 +1381,7 @@ Society has been running on hidden defaults—parameters set by path dependence,
 
 ### 4.0 The Catalogue of Governance Failure Modes
 
-Before specifying what a successor system must be, this section catalogues what every prior system *failed at*. The principles that follow are not abstract virtues, nor a wish list of features a good society would have; they are structural prophylactics against named historical failure modes. This converts the design problem from "design an ideal society" (a question that admits infinite arbitrary answers) into "satisfy this checklist of avoidance criteria" (a determinate problem). Every entry below names a governance form, its characteristic failure mode, the canonical historical case, and the underlying mechanism. The principles map onto these entries: each principle exists to prevent one or more specific failures in this table.
+For each form of government below, ask what went wrong, how it happened, and where the same failure could turn up under a different set of rules. The last question is the reason for making a catalogue. A society can do away with a king and still have no orderly way to replace a leader. The requirement that survives the change is a way to settle succession.
 
 | Governance form | Characteristic failure mode | Canonical case | Underlying mechanism |
 |---|---|---|---|
@@ -3285,19 +3277,11 @@ Specific mechanisms — what the cohorts are, what powers each has, how qualific
 
 ## What Comes Next
 
-**The Specification is complete.** We've defined:
+Suppose we give everyone a week to vote after the meeting. Now the parents who went home at nine can vote. Who decided which motions made it onto the ballot?
 
-The design frameworks provided the design philosophy—evolutionary light cones, incentive design, complex systems thinking, engineering mindset, and problem space navigation. These are the conceptual frameworks that inform all mechanism design.
+A proposal can meet one requirement and leave another wide open. It can also expose a failure we missed. In either case we learn something, provided we can say which part of the argument needs another pass.
 
-The principles of a cooperative society provided the requirements specification — what any functional cooperative society must satisfy: make cooperation cheap, enable sensemaking infrastructure, make defection costly, maintain thin elites, enforce subsidiarity, manage institutional lifecycles, enable voluntary association, support continuous adaptation, balance cohesion with variety, resist metric tyranny, capture preference intensity, protect individual sovereignty, and maintain reproductive viability, among others.
-
-These are not suggestions—they're structural requirements. Violate them and you experience predictable failure modes documented in the Diagnosis.
-
-**Document 3 (Mechanisms)** explores the design space of novel mechanisms now possible thanks to modern software, cryptographic verification, and digital coordination. It's the research catalog: what tools exist, what they can do, how they might be combined.
-
-**Document 4 (MVP)** presents the concrete implementation: what we're actually building first, the minimum viable product for testing these ideas with real communities, and the roadmap from theory to deployed system.
-
-The Specification establishes **what we're searching for**. The Mechanisms show **what's now possible to find**. The MVP demonstrates **how to begin the search**.
+Document 3 collects precedents and ideas to try against these requirements. Document 4 sketches a first experiment in pooling resources and making decisions together.
 
 ---
 
