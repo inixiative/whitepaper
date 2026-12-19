@@ -6,7 +6,7 @@
 
 ## Overview
 
-[How much do we agree on?](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) Often quite a lot about how things are going, less about what went wrong, and less still about what to do. The specification gives us a way to make progress while we disagree about the remedy.
+[Why spend so much time on diagnosis?](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) A remedy for one failure can cause another. The specification sets out the failures any proposed remedy has to guard against.
 
 1. **[The Diagnosis](01_diagnosis.md)** traces recurring failures and asks what caused them.
 2. **[The Specification](02_specification.md)** develops ways to reason about those failures and spells out what any proposed remedy must guard against.

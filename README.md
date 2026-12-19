@@ -8,7 +8,7 @@ Modern societies are not failing because we keep electing the wrong people. They
 
 ## Diagnosis, Specification, Mechanisms, Proposal
 
-People often agree about how well things are going. Agreement gets harder when we ask what's wrong, and harder still when we ask what to do about it. [The town meeting in §1.1](docs/01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) shows why.
+People often agree on which parts of society are failing. There is less agreement about why, and less still about [what to do about it](docs/01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents).
 
 Most of these 200,000 words go into the first two documents. They trace how institutions fail and spell out what a better arrangement would have to guard against, including the failures a well-meant reform can introduce.
 

@@ -6,11 +6,9 @@
 
 ## Document Overview
 
-The town meeting in [§1.1](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) has two ways to go wrong. Let debate run indefinitely and the people who can stay the latest get to decide. Let the chairman end it whenever he likes and he can call the vote just before he has to recognize an opponent.
+Between [diagnosis and remedy](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) lies a question people can often answer even while they disagree about what to do. What failures would any solution have to prevent?
 
-What would we ask of a better rule? People who have to go home at nine should still have a say. So should the person the chairman would rather nobody heard. We can insist on both while we are still arguing about how to run the meeting.
-
-That is the step this document takes between diagnosis and remedy. Section 3 develops ways to think through how a failure arises and what people will do when the rules change. Section 4 collects the failures a design has to guard against and turns them into requirements. A proposal earns its keep by showing how it meets several of them at once.
+Section 3 develops ways to reason about how institutions fail and how people respond when the rules change. Section 4 turns the recurring failures into requirements. The difficult part is satisfying them together.
 
 ---
 
@@ -1381,7 +1379,7 @@ Society has been running on hidden defaults—parameters set by path dependence,
 
 ### 4.0 The Catalogue of Governance Failure Modes
 
-For each form of government below, ask what went wrong, how it happened, and where the same failure could turn up under a different set of rules. The last question is the reason for making a catalogue. A society can do away with a king and still have no orderly way to replace a leader. The requirement that survives the change is a way to settle succession.
+The same failure can recur under very different forms of government. The catalogue below traces how each failure arose. The requirements that follow identify what a successor system has to guard against, including the dangers introduced by earlier attempts at reform.
 
 | Governance form | Characteristic failure mode | Canonical case | Underlying mechanism |
 |---|---|---|---|
@@ -3277,9 +3275,7 @@ Specific mechanisms — what the cohorts are, what powers each has, how qualific
 
 ## What Comes Next
 
-Suppose we give everyone a week to vote after the meeting. Now the parents who went home at nine can vote. Who decided which motions made it onto the ballot?
-
-A proposal can meet one requirement and leave another wide open. It can also expose a failure we missed. In either case we learn something, provided we can say which part of the argument needs another pass.
+A requirement can be clear even when no one knows how to meet it. A proposed remedy may satisfy it at the expense of another, or expose a failure the catalogue missed. Either discovery helps narrow the search.
 
 Document 3 collects precedents and ideas to try against these requirements. Document 4 sketches a first experiment in pooling resources and making decisions together.
 

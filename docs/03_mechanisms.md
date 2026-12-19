@@ -67,7 +67,7 @@ Low engagement by ordinary citizens is success, not failure—as long as it refl
 
 ## 5. Established Precedents and Prior Proposals
 
-Ostrom studied communities already managing their commons. Srinivasan describes a network state he thinks people could build. Both give us ideas to examine, but only the first gives us a record of how those communities fared. For each case, ask what people have tried, what happened, and how far the evidence carries. Section 6 draws on these ideas to propose further experiments.
+Ostrom studied communities already managing their commons. Srinivasan describes a network state he thinks people could build. The first offers a record of how communities fared. The second offers a proposal to test. For each case, ask what people have tried, what happened, and how far the evidence carries. Section 6 draws on these ideas to propose further experiments.
 
 ### 5.1 Henry George — Land Value Tax
 
