@@ -67,15 +67,13 @@ Low engagement by ordinary citizens is success, not failure—as long as it refl
 
 ### The Following Sections
 
-The first part of this document presents proven mechanisms—governance tools that have been tested in practice with measurable results. These aren't theoretical proposals; they're working systems with empirical evidence.
-
-The second part explores novel mechanisms made possible by modern software and cryptographic verification—proposals that are theoretically sound but not yet proven at scale.
+Document 2 set out the requirements a working system would have to meet. Section 5 looks at how earlier efforts have addressed them. Section 6 proposes mechanisms that communities could combine and test against those same requirements.
 
 ---
 
-## 5. Proven Mechanisms: What Works
+## 5. Established Precedents and Prior Proposals
 
-This section contains **only mechanisms with empirical validation**. The epistemic boundary is crucial: we distinguish between "this works, we have evidence" and "this should work, we have theory."
+Ostrom studied communities already managing their commons. Srinivasan describes a network state he thinks people could build. The first offers a record of how communities fared. The second offers a proposal to test. For each case, ask what people have tried, what happened, and how far the evidence carries.
 
 ### 5.1 Henry George — Land Value Tax
 

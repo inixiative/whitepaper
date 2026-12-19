@@ -6,12 +6,12 @@
 
 ## Overview
 
-This project is organized as a four-layer engineering design arc — the same sequence used to build any complex system:
+[Why spend so much time on diagnosis?](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) A remedy for one failure can cause another. The specification sets out the failures any proposed remedy has to guard against.
 
-1. **[The Diagnosis](01_diagnosis.md)** — Figure out what is wrong and enumerate the failure surface across scales
-2. **[The Specification](02_specification.md)** — Describe the shape of any working solution as an abstract requirements interface
-3. **[The Mechanisms](03_mechanisms.md)** — Propose candidate mechanisms (separating empirically proven tools from novel ones)
-4. **[The MVP](04_mvp.md)** — Scope the smallest real system worth building and testing with live participants
+1. **[The Diagnosis](01_diagnosis.md)** traces recurring failures and asks what caused them.
+2. **[The Specification](02_specification.md)** develops ways to reason about those failures and spells out what any proposed remedy must guard against.
+3. **[The Mechanisms](03_mechanisms.md)** collects precedents and candidate remedies to test against those requirements.
+4. **[The MVP](04_mvp.md)** sketches a first experiment with live groups.
 
 ---
 
@@ -27,7 +27,7 @@ This whitepaper proposes **Inixiative**: governance and collective-action infras
 
 **Document 2: The Specification (Sections 3–4)** — What any functional cooperative society must accomplish, independent of implementation. Section 3 lays out the design frameworks and complexity lenses; Section 4 defines the concrete requirements specification — an abstract API for cooperation at scale.
 
-**Document 3: The Mechanisms (Sections 5–6)** — Candidate tools for satisfying the specification. Section 5 catalogs proven mechanisms with empirical precedent (land value tax, commons governance, radical markets, network states, mandatory service, intrinsic motivation). Section 6 explores novel mechanisms enabled by modern software and cryptographic verification: long-horizon alignment, governance tickrates, leadership accountability, rule-application audits, cellular delegation, cultural charters, and spatial/arena membranes. These are tools, not prescriptions; communities mix and match as needed.
+**Document 3: The Mechanisms (Sections 5–6)** — Candidate tools for satisfying the specification. Section 5 examines established precedents alongside proposals such as Radical Markets and Network States. Section 6 explores novel mechanisms enabled by modern software and cryptographic verification: long-horizon alignment, governance tickrates, leadership accountability, rule-application audits, cellular delegation, cultural charters, and spatial/arena membranes. These are tools, not prescriptions; communities mix and match as needed.
 
 **Document 4: The MVP (Sections 7–10)** — A practical implementation blueprint focused on low-friction collective action: resource pooling, decision-making, and initiative coordination with dramatically reduced transaction costs, plus the roadmap and failure-mode risk register.
 
@@ -201,11 +201,11 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 **File:** [03_mechanisms.md](03_mechanisms.md) (~3,095 lines, ~39,800 words)
 
-**Purpose:** Catalogs both empirically proven governance mechanisms and novel mechanisms enabled by modern software and cryptographic verification, maintaining an explicit boundary between "this works" and "this is proposed."
+**Purpose:** Examines how earlier approaches worked, what remains untested, and which new combinations might meet the requirements in Document 2.
 
 ### Contents
 
-#### Section 5: Proven Mechanisms: What Works
+#### Section 5: Established Precedents and Prior Proposals
 - 5.1 Henry George — Land Value Tax
 - 5.2 Elinor Ostrom — Commons Governance
 - 5.3 Glen Weyl & Eric Posner — Radical Markets

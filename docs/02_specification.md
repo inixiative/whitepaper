@@ -6,7 +6,9 @@
 
 ## Document Overview
 
-**Document 1 (The Diagnosis)** established why modern governance systems fail—elite overproduction, institutional sclerosis, competition saturation, epistemic fragmentation, and the convergent crisis they create.
+**Document 1 (The Diagnosis)** traced recurring failures in modern governance, including elite overproduction, institutional sclerosis, competition saturation, and epistemic fragmentation. As [§1.1](01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents) points out, even a correct explanation of a failure leaves open what would fix it.
+
+It is often possible to say what a remedy must guard against well before it is clear which remedy will work.
 
 **This document (The Specification)** defines what any functional cooperative society must accomplish. It operates at two levels:
 
@@ -3285,7 +3287,7 @@ Specific mechanisms — what the cohorts are, what powers each has, how qualific
 
 ## What Comes Next
 
-**The Specification is complete.** We've defined:
+A requirement can be clear even when no one knows how to meet it. The harder question is how to meet several at once without creating a new failure in the process.
 
 The design frameworks provided the design philosophy—evolutionary light cones, incentive design, complex systems thinking, engineering mindset, and problem space navigation. These are the conceptual frameworks that inform all mechanism design.
 

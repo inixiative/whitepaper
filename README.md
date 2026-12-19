@@ -8,7 +8,9 @@ Modern societies are not failing because we keep electing the wrong people. They
 
 ## Diagnosis, Specification, Mechanisms, Proposal
 
-The work spans upwards of 200,000 words across four documents (mostly diagnosis and specification, followed by candidate mechanisms, with a small early software blueprint):
+It is easier to recognize a failure than to explain it, and harder still to [find a remedy that works](docs/01_diagnosis.md#how-to-read-what-follows-for-humans-and-agents). People can agree at every step and still be wrong.
+
+Most of these 200,000 words go into the first two documents. They trace how institutions fail and spell out what a better arrangement would have to guard against, including the failures a well-meant reform can introduce.
 
 1. **[Diagnosis (`docs/01_diagnosis.md`)](docs/01_diagnosis.md):** Why institutions calcify, elites decouple from the societies they lead, and cooperation breaks down across history, economics, biology, and culture.
 2. **[Specification (`docs/02_specification.md`)](docs/02_specification.md):** What any durable cooperative society must satisfy, grounded in how living systems maintain boundaries, alignment, and resilience across scales.

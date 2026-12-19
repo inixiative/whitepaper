@@ -56,7 +56,7 @@ Thank you for your interest in improving this work! This whitepaper benefits fro
 - Acknowledge failure modes
 
 **Where it belongs:**
-- Section 5 (Proven Mechanisms): Only if empirically validated at scale
+- Section 5 (Established Precedents and Prior Proposals) — Distinguish what has been tried and observed from what the author proposes.
 - Section 6 (Novel Mechanisms): Theoretically sound but unproven
 - Clearly label epistemic status: "this works" vs "this should work"
 
