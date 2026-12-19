@@ -65,9 +65,15 @@ From "Algorithms to Live By": Good systems should minimize cognitive burden on u
 
 Low engagement by ordinary citizens is success, not failure—as long as it reflects satisfied delegation and trust, not apathy and alienation.
 
+### The Following Sections
+
+Document 2 set out the requirements a working system would have to meet. Section 5 looks at how earlier efforts have addressed them. Section 6 proposes mechanisms that communities could combine and test against those same requirements.
+
+---
+
 ## 5. Established Precedents and Prior Proposals
 
-Ostrom studied communities already managing their commons. Srinivasan describes a network state he thinks people could build. The first offers a record of how communities fared. The second offers a proposal to test. For each case, ask what people have tried, what happened, and how far the evidence carries. Section 6 draws on these ideas to propose further experiments.
+Ostrom studied communities already managing their commons. Srinivasan describes a network state he thinks people could build. The first offers a record of how communities fared. The second offers a proposal to test. For each case, ask what people have tried, what happened, and how far the evidence carries.
 
 ### 5.1 Henry George — Land Value Tax
 

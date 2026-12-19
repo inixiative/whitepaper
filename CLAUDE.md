@@ -4,7 +4,7 @@
 
 This repository holds upwards of 200,000 words built around one core thesis: coordination problems are the same structural problem at every scale, from living organisms to nations. Most of the work is diagnosis (`docs/01_diagnosis.md`) and specification (`docs/02_specification.md`), followed by candidate mechanisms (`docs/03_mechanisms.md`), with a small, early, unpolished software blueprint (`docs/04_mvp.md`). Reference files live in `docs/table_of_contents.md`, `docs/glossary.md`, and `docs/appendix.md` (`docs/DESIGN-NOTES-2026-07.md` holds non-canonical working notes, not settled doctrine).
 
-**When reviewing the argument**, distinguish people's judgment of how things are going, the explanation for what went wrong, and the proposed remedy. Each step is harder. See Doc 1 §1.1 and the opening of Doc 2. Doc 2 §3 develops ways to reason about failures. §4 turns them into requirements. Doc 3 gathers candidates at an earlier stage of revision. When a candidate fails, say which requirement it misses. If the objection also undermines a requirement or a diagnosis, show how. A failure case can be a reason to include a requirement even when no satisfactory remedy is known.
+**When reviewing the argument**, ask whether the assessment is accurate, whether the diagnosis explains it, and whether the proposed remedy would work. Agreement can coexist with error at any step. See Doc 1 §1.1 and the opening of Doc 2. Doc 2 §3 develops ways to reason about failures. §4 turns them into requirements. Doc 3 gathers candidates at an earlier stage of revision. When a candidate fails, say which requirement it misses. If the objection also undermines a requirement or a diagnosis, show how. A failure case can be a reason to include a requirement even when no satisfactory remedy is known.
 
 **Three epistemic registers and modular failure:** A flaw in a speculative register must neither be waved away nor used to collapse independent layers below it.
 1. **Observed record, established precedents, and prior proposals** (empirical history in Document 1, established precedents and prior proposals in Document 3 `§5`): separate verified receipts from interpretation, and note which `§5` proposals (such as Radical Markets and Network States) remain largely untested.
@@ -49,6 +49,7 @@ steps are where the content is.
   you before you were old enough to agree to anything?"
 - **Follow the real sequence.** Objection, counterexample, repair. If an argument was arrived at
   by having a hole poked in it, the hole belongs on the page.
+- **Write for readers who start in the middle.** Preserve brief section openings that recall the problem, the method or the argument so far. Judge repetition from the standpoint of someone starting at that heading.
 - **State observations directly.** The author generally avoids the first person. When the observation itself is clear, let it stand without an invented scenario.
 - **Concrete before abstract.** Describe the thing, then name it. Ten households who have to
   produce their neighbour or pay the fine — *then* the word "frankpledge," *then* Greif on why
