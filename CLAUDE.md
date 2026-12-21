@@ -101,4 +101,7 @@ Language models have a strong trained reflex to smooth these claims into polite,
 - `notes/_build/` — the essay HTML generator and its recovered style block. Never regenerate the
   CSS by hand; it is the published artifact's own.
 - `tools/` — research helper scripts, tracked. Each has a README with install, usage, and the
-  failure modes already hit. Raw output goes to `notes/`, never straight into `docs/`.
+  failure modes already hit. For YouTube videos, always run
+  `uv run tools/youtube-transcript/fetch_transcript.py <url>` (writes to `notes/transcripts/<id>.txt`,
+  handling `en-orig` multi-dub tracks, manual-caption preference, and current `yt-dlp` + `curl_cffi`).
+  Raw output goes to `notes/`, never straight into `docs/`.

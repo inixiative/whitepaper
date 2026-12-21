@@ -1,21 +1,30 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "youtube-transcript-api>=1.2",
+#     "yt-dlp[default,curl-cffi]>=2026.12",
+# ]
+# ///
 """Fetch a YouTube video's transcript as plain text.
 
 Usage:
-    fetch_transcript.py URL_OR_ID [--out PATH] [--stdout] [--timestamps] [--lang en]
+    uv run tools/youtube-transcript/fetch_transcript.py URL_OR_ID [--out PATH] [--stdout] [--timestamps] [--lang en] [--cookies-from-browser BROWSER]
 
 Two backends, tried in order:
 
-1. youtube-transcript-api  -- clean, fast, works from residential IPs.
-2. yt-dlp with the `web_embedded` player client -- what actually works from
-   cloud/datacenter IPs (Claude Code on the web, CI runners, VPS), where
-   YouTube blocks the first backend with RequestBlocked / "Sign in to confirm
-   you're not a bot".
+1. youtube-transcript-api -- clean, fast, works from residential IPs.
+2. yt-dlp (`web_embedded` player client + `--dump-single-json`) -- works from
+   cloud/datacenter IPs where YouTube blocks the first backend with
+   RequestBlocked / "Sign in to confirm you're not a bot". Picks the best
+   json3 track directly: manual captions -> `<lang>-orig` -> non-translated
+   `<lang>` -> auto-translated fallback. This avoids HTTP 429 errors caused by
+   YouTube's multi-language auto-dubbing exposing 20+ `tlang=` tracks under
+   bare `en`.
 
 Output is one paragraph of text with a metadata header (title, channel, URL,
-duration, which backend served it). By default it is written to
-notes/transcripts/<video-id>.txt at the repo root, which is gitignored, so
-transcripts stay personal working material unless you move them.
+duration, backend, caption source, word count). By default it is written to
+notes/transcripts/<video-id>.txt at the repo root, which is gitignored.
 """
 
 import argparse
@@ -25,12 +34,12 @@ import re
 import shutil
 import subprocess
 import sys
-import tempfile
 import time
 import urllib.parse
 import urllib.request
 
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+USER_AGENT = "Mozilla/5.0"
 
 
 def video_id(s: str) -> str:
@@ -51,8 +60,10 @@ def video_id(s: str) -> str:
 
 def oembed(vid: str) -> dict:
     """Title and channel. oEmbed is not bot-gated, so this works anywhere."""
-    url = ("https://www.youtube.com/oembed?format=json&url="
-           + urllib.parse.quote(f"https://www.youtube.com/watch?v={vid}", safe=""))
+    url = (
+        "https://www.youtube.com/oembed?format=json&url="
+        + urllib.parse.quote(f"https://www.youtube.com/watch?v={vid}", safe="")
+    )
     try:
         with urllib.request.urlopen(url, timeout=20) as r:
             return json.load(r)
@@ -60,40 +71,79 @@ def oembed(vid: str) -> dict:
         return {}
 
 
+def is_lang_match(code: str, lang: str) -> bool:
+    return code == lang or code.startswith(f"{lang}-")
+
+
 def via_transcript_api(vid: str, lang: str):
-    """Returns list of (start_seconds, text) or raises."""
+    """Returns (segs, is_generated, track_lang, extra_meta) or raises."""
     from youtube_transcript_api import YouTubeTranscriptApi  # noqa: WPS433
-    api = YouTubeTranscriptApi()
-    fetched = api.fetch(vid, languages=[lang])
-    return [(s.start, s.text) for s in fetched]
+
+    tlist = YouTubeTranscriptApi().list(vid)
+    candidates = sorted(
+        (t for t in tlist if is_lang_match(t.language_code, lang)),
+        key=lambda t: (t.is_generated, t.language_code != lang),
+    )
+    if not candidates:
+        raise RuntimeError(f"no transcript matching {lang!r}")
+    chosen = candidates[0]
+    fetched = chosen.fetch()
+    return [(s.start, s.text) for s in fetched], chosen.is_generated, chosen.language_code, {}
 
 
-def via_ytdlp(vid: str, lang: str):
-    """yt-dlp, embedded-player client, subtitles only. Returns list of (start, text)."""
-    if not shutil.which("yt-dlp"):
-        raise RuntimeError("yt-dlp not on PATH")
-    with tempfile.TemporaryDirectory() as td:
-        cmd = [
-            "yt-dlp", "--skip-download", "--ignore-no-formats-error",
-            "--write-subs", "--write-auto-subs",
-            "--sub-langs", lang, "--sub-format", "json3",
-            "--extractor-args", "youtube:player_client=web_embedded",
-            "-o", os.path.join(td, "v.%(ext)s"),
-            f"https://www.youtube.com/watch?v={vid}",
-        ]
-        # YouTube intermittently returns the player data without the caption
-        # track; a second or third try a few seconds later usually gets it.
-        for attempt in range(3):
-            p = subprocess.run(cmd, capture_output=True, text=True)
-            files = [f for f in os.listdir(td) if f.endswith(".json3")]
-            if files:
-                break
-            time.sleep(4 * (attempt + 1))
-        if not files:
-            tail = (p.stderr or p.stdout).strip().splitlines()[-3:]
-            raise RuntimeError("yt-dlp produced no subtitles after 3 tries: " + " | ".join(tail))
-        with open(os.path.join(td, files[0]), encoding="utf-8") as f:
-            data = json.load(f)
+def _has_tlang(url: str) -> bool:
+    qs = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+    return "tlang" in qs
+
+
+def _json3_entries(mapping: dict, key: str, allow_translated: bool):
+    entries = mapping.get(key) or []
+    return [
+        e for e in entries
+        if e.get("ext") == "json3" and e.get("url")
+        and (allow_translated or not _has_tlang(e["url"]))
+    ]
+
+
+def pick_caption_track(info: dict, lang: str):
+    """Return (url, is_generated, track_lang) for the cleanest json3 track, or None.
+
+    Priority:
+      1. Manual subtitles in `lang` (exact, then regional `lang-*`), direct (no `tlang=`).
+      2. Auto-captions in `<lang>-orig` (original ASR on multi-dubbed videos), direct.
+      3. Auto-captions in `lang` (exact, then regional `lang-*`), direct (no `tlang=`).
+      4. Auto-captions in `lang` with `tlang=` (last resort for explicit translation requests).
+    """
+    subs = info.get("subtitles") or {}
+    manual_keys = sorted(
+        (k for k in subs if is_lang_match(k, lang)),
+        key=lambda k: (k != lang, k),
+    )
+    for k in manual_keys:
+        entries = _json3_entries(subs, k, allow_translated=False)
+        if entries:
+            return entries[0]["url"], False, k
+
+    auto = info.get("automatic_captions") or {}
+    orig_key = lang if lang.endswith("-orig") else f"{lang}-orig"
+    if orig_key in auto:
+        entries = _json3_entries(auto, orig_key, allow_translated=False)
+        if entries:
+            return entries[0]["url"], True, orig_key
+
+    auto_keys = sorted(
+        (k for k in auto if is_lang_match(k, lang) and k != orig_key),
+        key=lambda k: (k != lang, k),
+    )
+    for allow_translated in (False, True):
+        for k in auto_keys:
+            entries = _json3_entries(auto, k, allow_translated=allow_translated)
+            if entries:
+                return entries[0]["url"], True, k
+    return None
+
+
+def parse_json3(data: dict):
     out = []
     for ev in data.get("events", []):
         segs = ev.get("segs") or []
@@ -102,6 +152,77 @@ def via_ytdlp(vid: str, lang: str):
         if text:
             out.append((ev.get("tStartMs", 0) / 1000.0, text))
     return out
+
+
+def fetch_json3(url: str) -> dict:
+    last_err = None
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r)
+        except Exception as e:  # noqa: BLE001
+            last_err = e
+            if attempt < 2:
+                time.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"timedtext fetch failed after 3 tries: {last_err}")
+
+
+def summarize_stderr(stderr: str, stdout: str) -> str:
+    lines = [ln.strip() for ln in (stderr or stdout).splitlines() if ln.strip()]
+    errors = [ln for ln in lines if ln.startswith("ERROR:")]
+    chosen = errors[-2:] if errors else lines[-3:]
+    return " | ".join(chosen)
+
+
+def via_ytdlp(vid: str, lang: str, cookies_from_browser: str | None = None):
+    """yt-dlp metadata dump + direct json3 track fetch."""
+    if not shutil.which("yt-dlp"):
+        raise RuntimeError("yt-dlp not on PATH")
+    cmd = [
+        "yt-dlp",
+        "--skip-download",
+        "--ignore-no-formats-error",
+        "--no-warnings",
+        "--dump-single-json",
+    ]
+    if cookies_from_browser:
+        cmd += ["--cookies-from-browser", cookies_from_browser]
+    else:
+        cmd += ["--extractor-args", "youtube:player_client=web_embedded"]
+    cmd.append(f"https://www.youtube.com/watch?v={vid}")
+
+    # YouTube intermittently omits caption tracks on a first request; retry with backoff.
+    info, track, last_err = None, None, ""
+    for attempt in range(3):
+        p = subprocess.run(cmd, capture_output=True, text=True)
+        if p.returncode == 0 and p.stdout.strip():
+            try:
+                info = json.loads(p.stdout)
+            except json.JSONDecodeError as e:
+                last_err = f"invalid yt-dlp JSON: {e}"
+            else:
+                track = pick_caption_track(info, lang)
+                if track:
+                    break
+                last_err = f"no json3 captions matching {lang!r}"
+        else:
+            last_err = summarize_stderr(p.stderr, p.stdout) or f"exit {p.returncode}"
+        if attempt < 2:
+            time.sleep(4 * (attempt + 1))
+
+    if not track:
+        raise RuntimeError(f"yt-dlp produced no captions after 3 tries: {last_err}")
+
+    track_url, is_generated, track_lang = track
+    segs = parse_json3(fetch_json3(track_url))
+    if not segs:
+        raise RuntimeError(f"caption track {track_lang!r} contained no text")
+    extra_meta = {
+        "title": info.get("title"),
+        "author_name": info.get("channel") or info.get("uploader"),
+    }
+    return segs, is_generated, track_lang, extra_meta
 
 
 def hms(seconds: float) -> str:
@@ -118,8 +239,10 @@ def render(segs, timestamps: bool) -> str:
 def repo_root() -> str:
     try:
         return subprocess.check_output(
-            ["git", "rev-parse", "--show-toplevel"], text=True,
-            stderr=subprocess.DEVNULL).strip()
+            ["git", "rev-parse", "--show-toplevel"],
+            text=True,
+            stderr=subprocess.DEVNULL,
+        ).strip()
     except Exception:
         return os.getcwd()
 
@@ -129,36 +252,69 @@ def main():
     ap.add_argument("video", help="YouTube URL or 11-character video id")
     ap.add_argument("--out", help="output path (default notes/transcripts/<id>.txt)")
     ap.add_argument("--stdout", action="store_true", help="print instead of writing")
-    ap.add_argument("--timestamps", action="store_true",
-                    help="one caption per line with [h:mm:ss] prefix")
+    ap.add_argument(
+        "--timestamps",
+        action="store_true",
+        help="one caption per line with [h:mm:ss] prefix",
+    )
     ap.add_argument("--lang", default="en")
+    ap.add_argument(
+        "--cookies-from-browser",
+        metavar="BROWSER",
+        help="last-resort auth for yt-dlp (e.g. chrome, firefox, safari); skips web_embedded",
+    )
     args = ap.parse_args()
 
     vid = video_id(args.video)
     meta = oembed(vid)
 
-    segs, backend, errors = None, None, []
-    for name, fn in (("youtube-transcript-api", via_transcript_api), ("yt-dlp/web_embedded", via_ytdlp)):
+    if args.cookies_from_browser:
+        backends = [
+            (
+                f"yt-dlp/cookies:{args.cookies_from_browser}",
+                lambda v, l: via_ytdlp(v, l, cookies_from_browser=args.cookies_from_browser),
+            )
+        ]
+    else:
+        backends = [
+            ("youtube-transcript-api", via_transcript_api),
+            ("yt-dlp/web_embedded", via_ytdlp),
+        ]
+
+    segs, is_generated, track_lang, backend, errors = None, True, args.lang, None, []
+    for name, fn in backends:
         try:
-            segs = fn(vid, args.lang)
+            segs, is_generated, track_lang, extra_meta = fn(vid, args.lang)
+            for k, val in extra_meta.items():
+                if val and not meta.get(k):
+                    meta[k] = val
             backend = name
             break
         except Exception as e:  # noqa: BLE001
-            errors.append(f"{name}: {type(e).__name__}: {str(e).splitlines()[0][:200]}")
-    if not segs:
-        sys.exit("all backends failed:\n  " + "\n  ".join(errors))
+            errors.append(f"{name}: {type(e).__name__}: {str(e).splitlines()[0][:300]}")
 
-    header = "\n".join(filter(None, [
+    if not segs:
+        hint = (
+            "\ntip: run via `uv run tools/youtube-transcript/fetch_transcript.py ...` "
+            "to use current yt-dlp + curl_cffi automatically."
+        )
+        sys.exit("all backends failed:\n  " + "\n  ".join(errors) + hint)
+
+    caption_kind = "auto-generated" if is_generated else "manual"
+    word_count = sum(len(t.split()) for _, t in segs)
+    header_lines = [
         f"title: {meta.get('title', '?')}",
         f"channel: {meta.get('author_name', '?')}",
         f"url: https://www.youtube.com/watch?v={vid}",
         f"duration: ~{hms(segs[-1][0])}",
         f"backend: {backend}",
-        f"words: {sum(len(t.split()) for _, t in segs)}",
-        "note: auto-generated captions; proper nouns are often mangled",
-    ]))
-    body = render(segs, args.timestamps)
-    doc = header + "\n\n" + body + "\n"
+        f"captions: {caption_kind} ({track_lang})",
+        f"words: {word_count}",
+    ]
+    if is_generated:
+        header_lines.append("note: auto-generated captions; proper nouns are often mangled")
+    header = "\n".join(header_lines)
+    doc = header + "\n\n" + render(segs, args.timestamps) + "\n"
 
     if args.stdout:
         sys.stdout.write(doc)
@@ -167,7 +323,7 @@ def main():
     os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(doc)
-    print(f"{out}  ({backend}, {header.splitlines()[5]})")
+    print(f"{out}  ({backend}, {caption_kind} {track_lang}, words: {word_count})")
 
 
 if __name__ == "__main__":
