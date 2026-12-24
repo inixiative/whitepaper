@@ -2,7 +2,7 @@
 
 ## Copyright Notice
 
-Copyright © 2024 Aron Greenspan. All rights reserved.
+Copyright Â© 2024 Aron Greenspan and the inixiative project. All rights reserved.
 
 ## License Terms
 
