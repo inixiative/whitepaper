@@ -22,4 +22,8 @@ Most of these 200,000 words go into the first two documents. They trace how inst
 - **Want one concrete constitutional proposal in 20 minutes?** Read [**Proposal 01: Multi-Scale Governance**](https://www.inixiative.com/proposals/governance/) (focused on how laws are proposed, decided, and retired).
 - **Want the full argument?** Start at [`docs/01_diagnosis.md`](docs/01_diagnosis.md) `§1.0`, or browse [Table of Contents](docs/table_of_contents.md), [Concept Map](CONCEPT_MAP.md), [Glossary](docs/glossary.md), and [Appendix](docs/appendix.md).
 
+## Contributing
+
+Contributions are welcome, critique most of all. Read [what to bring](CONTRIBUTING.md) and the [inixiative contributing guide](https://github.com/inixiative/.github/blob/main/CONTRIBUTING.md) before you open a pull request. Aron Greenspan and the inixiative project own all inixiative work, and merged contributions become theirs under the contributor agreement.
+
 *Scope note: This work examines contested topics directly (including biological differences, family formation, cultural transmission, and differentiated voting cohorts) and closes Documents 1 through 3 with explicitly exploratory postscripts.*

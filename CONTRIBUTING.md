@@ -2,6 +2,8 @@
 
 Thank you for your interest in improving this work! This whitepaper benefits from diverse perspectives, rigorous critique, and collaborative refinement.
 
+This guide covers what to bring to the whitepaper and how to write it. The [inixiative contributing guide](https://github.com/inixiative/.github/blob/main/CONTRIBUTING.md) covers who owns contributions and the contributor agreement.
+
 ## How to Contribute
 
 ### 1. Feedback & Critique
