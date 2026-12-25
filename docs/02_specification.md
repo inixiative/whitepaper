@@ -3033,17 +3033,27 @@ Cohesion at scale has usually been supplied by an external enemy. A system that 
 
 ### 4.12B Character Formation
 
-Two apprentices report a defect. One fears the inspector. The other refuses to let faulty work leave the shop. On inspection day they look identical.
+**Requirement.** Institutions must deliberately cultivate character in each generation. Cooperation depends on people who keep their word, exercise restraint and correct their own mistakes where supervision cannot reach.
 
-In the [*Analects* (2.3)](https://www-1.gsb.columbia.edu/ps/china/confucius_analects.pdf#page=3), Confucius asks what people learn under different forms of government. Punishment alone teaches them to evade it. Moral example and ritual teach them to correct themselves. [Katharine Birbalsingh's pyramid](https://www.youtube.com/watch?v=s-hHSDseWDo&t=595s) starts with avoiding detention. A pupil works for a reward, then for a teacher's respect, then for a future worth having. With practice, keeping the commitment becomes part of who the pupil is.
+> Govern by decree and enforce by punishment, and people evade punishment without shame. Lead by virtue and keep order through ritual, and people develop a sense of shame and correct themselves.
+>
+> Confucius, [*Analects* 2.3](https://zh.wikisource.org/zh-hant/論語/爲政第二), translated here.
 
-**Requirements**
+[Katharine Birbalsingh’s pyramid](https://www.youtube.com/watch?v=s-hHSDseWDo&t=595s) shows how a pupil’s reasons for doing the same work can change with practice.
 
-- **Cultural transmission.** Each community must have room to cultivate the virtues it values. New members learn by sharing real duties (§4.12A) with people who set an example, explain what is at stake and correct mistakes.
-- **Independent judgment.** As competence grows, members must gain responsibility and discretion, including the freedom to challenge a rule that defeats its purpose (§4.4).
-- **Durability.** Institutions must examine which habits persist when rewards and supervision recede. Turning virtue into a score gives people one more reward to chase (§4.13).
+| Level | The pupil’s reason, paraphrased |
+|---|---|
+| 5. Identity | This is who I am. |
+| 4. Agency | The habits I build now shape the future I want. |
+| 3. Respect | I want to earn my teacher’s respect. |
+| 2. Reward | I want a merit. |
+| 1. Avoidance | I want to avoid a demerit or detention. |
 
-**The test.** The inspector signs off. The apprentice spots a dangerous fault the checklist missed. Will the apprentice stop the shipment? Will the shop stand behind the apprentice who does?
+**Cultural transmission.** Each community must have the freedom to cultivate the virtues it values through shared rites, example and regular duties (§4.12A). Those who teach a standard must practice it alongside those learning it.
+
+**Independent judgment.** As competence grows, institutions must entrust members with more responsibility under less supervision. Members must remain free to challenge rules that defeat their purpose (§4.4).
+
+**Failure mode if violated.** An institution can perfect its system of rewards and penalties while keeping everyone on the bottom two rungs. Scoring character adds another reward to chase (§4.13).
 
 ### 4.13 Resist the Tyranny of Metrics
 
