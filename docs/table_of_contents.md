@@ -183,6 +183,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 4.11 Continuous Adaptation
 - 4.12 Cohesion Without Uniformity
 - 4.12A Binding Without War
+- 4.12B Character Formation
 - 4.13 Resist the Tyranny of Metrics
 - 4.14 Capture Preference Intensity, Not Just Direction
 - 4.15 Protect Individual Sovereignty Through Rights Subsidiarity
