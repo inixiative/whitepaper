@@ -3031,6 +3031,20 @@ Cohesion at scale has usually been supplied by an external enemy. A system that 
 
 **What is established and what is open:** Binding without war is demonstrated. Communities of demanding shared practice, where membership means doing a set of recurring and costly things together, hold their members across generations with no enemy and in some cases as committed pacifists. The source of the binding is the practice. Two things remain open. The demonstrated cases are religious: Richard Sosis and Eric Bressler (2003) examined eighty-three nineteenth-century American communes (thirty religious, fifty-three secular) and found that costly obligations strongly predicted longer survival for religious communes while showing no comparable durability effect for secular ones. Roy Rappaport (1999) traced the structural reason: *Ultimate Sacred Postulates* anchor ritual rules outside ordinary bargaining so members cannot renegotiate them away when convenient. That record still carries real limits (nineteenth-century communes were small, self-selected, and varied widely in leadership and economic base). Whether a civic obligation can bind across a large, plural membership without a shared sacred frame remains unproved and is what this principle has still to show.
 
+### 4.12B Character Formation
+
+Two apprentices report a defect. One fears the inspector. The other refuses to let faulty work leave the shop. On inspection day they look identical.
+
+In the [*Analects* (2.3)](https://www-1.gsb.columbia.edu/ps/china/confucius_analects.pdf#page=3), Confucius asks what people learn under different forms of government. Punishment alone teaches them to evade it. Moral example and ritual teach them to correct themselves. [Katharine Birbalsingh's pyramid](https://www.youtube.com/watch?v=s-hHSDseWDo&t=595s) starts with avoiding detention. A pupil works for a reward, then for a teacher's respect, then for a future worth having. With practice, keeping the commitment becomes part of who the pupil is.
+
+**Requirements**
+
+- **Cultural transmission.** Each community must have room to cultivate the virtues it values. New members learn by sharing real duties (§4.12A) with people who set an example, explain what is at stake and correct mistakes.
+- **Independent judgment.** As competence grows, members must gain responsibility and discretion, including the freedom to challenge a rule that defeats its purpose (§4.4).
+- **Durability.** Institutions must examine which habits persist when rewards and supervision recede. Turning virtue into a score gives people one more reward to chase (§4.13).
+
+**The test.** The inspector signs off. The apprentice spots a dangerous fault the checklist missed. Will the apprentice stop the shipment? Will the shop stand behind the apprentice who does?
+
 ### 4.13 Resist the Tyranny of Metrics
 
 The measurement trap is a failure mode common to many governance reforms. Any system must explicitly protect against quantification capture.
