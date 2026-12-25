@@ -173,6 +173,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 4.4 Sensemaking Infrastructure
 - 4.5 Make Defection Costly (and Cooperation Durable)
 - 4.6 Accountability and Intent
+- 4.6A Decision Records and Alternatives
 - 4.7 Constraining and Aligning Elites (The Principal-Agent Problem)
 - 4.7A Collective Action Against Concentrated Private Power
 - 4.8 Enforce Subsidiarity Through Approval-Based Jurisdiction
