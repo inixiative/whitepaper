@@ -168,6 +168,7 @@ These sections follow the corpus's logic past governance proper or into untested
 
 The corpus relies heavily on these established frameworks and debates, adapting them into its architecture. They are listed here for fast lookup without a `[Novel]` tag:
 
+- **Platonic Space & Working Realism** (`docs/02_specification.md §3.0`): Distinguishing metaphysical Platonism, structuralism, and methodological working realism to explain why identical scaling, game-theoretic, and coordination constraints recur across biological, institutional, and computational substrates. *Credits:* Plato, Paul Bernays, Stewart Shapiro, Michael Levin.
 - **Selective Atomization** (`docs/01_diagnosis.md §1.2c`; `docs/02_specification.md §3.1b`): Dissolving families and voluntary associations while expanding corporate and state scale. *Credits:* Robert Nisbet (*The Quest for Community*), Alexis de Tocqueville, Edmund Burke.
 - **Bounded Graft vs. Procedural Burn** (`docs/01_diagnosis.md §1.6`): Why impersonal compliance paralysis can waste far more than bounded personal patronage. *Credits:* Samuel Huntington, Nathaniel Leff, Francis Fukuyama (vetocracy), Steven Teles (kludgeocracy), Philip K. Howard.
 - **Standard of Care Lock-In & Selection for Cowardice** (`docs/01_diagnosis.md §1.5a`, `§1.7`, `§2.8`): Asymmetric liability unifying true believers and cynics while filtering out dissenters. *Credits:* John Maynard Keynes, Robert Jackall (*Moral Mazes*), Andrzej Łobaczewski, Timur Kuran, Adam Curtis (*HyperNormalisation*).
