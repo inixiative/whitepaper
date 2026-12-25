@@ -2106,6 +2106,20 @@ Physical consequences (imprisonment for serious harms, capital punishment for ci
 
 **Why non-optional:** Without identifiable human accountability at policy scale, systems optimize for maximum harm diffusion. Complexity becomes a feature designed to ensure no one is responsible. Cooperation dies, extraction dominates. Agentic AI without embodied accountability accelerates this failure mode catastrophically.
 
+### 4.6A Decision Records and Alternatives
+
+Accountability requires knowing what was decided, how, by whom, and what else could reasonably have been done. A perfectly transparent vote can ratify a decision made entirely outside the public record.
+
+**Requirements**
+
+- **Decision reconstruction.** Preserve contemporaneous reasoning, material constraints, alternatives considered or excluded, and who shaped the available choices.
+- **Search and selection accountability.** Reviewers must distinguish failure to explore alternatives from poor judgment among available alternatives. The absence of serious alternatives must itself be visible and flaggable.
+- **Protected dissent.** Participants must have an independent right to enter competing proposals, objections, and predictions into the decision record without retaliation. Private exploratory deliberation remains protected (§4.2).
+- **Accountability for noise.** Repeatedly advancing demonstrably false claims or misrepresenting the feasibility of formal proposals must carry reputational consequences. Rejection alone establishes no such failure.
+- **Decentralized judgment.** Reputation remains domain-specific, independently assessed, and recoverable. No single authority controls credibility across communities (§4.13, §6.6).
+
+**Failure mode if violated.** Decision-makers manufacture inevitability, dissenters disappear from institutional memory, or costless proposals exhaust the attention required to evaluate credible alternatives.
+
 ### 4.7 Constraining and Aligning Elites (The Principal-Agent Problem)
 
 **The core problem:** Governance is fundamentally a **Principal-Agent problem**. The Principal (the community/public) delegates authority to Agents (leaders/elites/managers). When agents can act in their own interest rather than the principal's, the system fails.
