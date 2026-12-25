@@ -72,7 +72,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 ## Document 1: The Diagnosis
 
-**File:** [01_diagnosis.md](01_diagnosis.md) (~3,430 lines, ~91,500 words)
+**File:** [01_diagnosis.md](01_diagnosis.md) (~3,450 lines, ~91,700 words)
 
 **Purpose:** Establishes why modern governance systems fail through a synthesis of history, structural demography, evolutionary biology, institutional economics, law, and cybernetics.
 
@@ -295,7 +295,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 | Document | Status | Approximate Word Count |
 |----------|--------|------------------------|
-| [01_diagnosis.md](01_diagnosis.md) | Active | ~91,500 |
+| [01_diagnosis.md](01_diagnosis.md) | Active | ~91,700 |
 | [02_specification.md](02_specification.md) | Active | ~68,400 |
 | [03_mechanisms.md](03_mechanisms.md) | Active | ~39,800 |
 | [04_mvp.md](04_mvp.md) | Active | ~9,000 |
