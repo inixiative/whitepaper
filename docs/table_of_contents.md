@@ -64,7 +64,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 1. **Established record and proven mechanisms** — Historical patterns, case law, institutional economics, and empirically validated designs (Ostrom, George, Turchin, Olson, North, Scott, Bueno de Mesquita).
 2. **Derived hypotheses and testable predictions** — Implications pushed out from the core framework (for example, competitive-intensity overdrive, golden ages as social-capital liquidation, allocative developmental hypotheses, or novel governance primitives in Section 6). These are held loosely: where evidence refutes or tightens one, it should be updated or dropped.
-3. **Exploratory postscripts** — Each of the first three documents closes with a postscript following the framework's logic past governance proper (emergent coordination and *convergency*, observation and graded consciousness, and religion as coordination signal infrastructure). They are included because hiding where a framework points is less honest than showing it—not because the governance architecture depends on every speculation inside them.
+3. **Exploratory postscripts** — Sections 1, 3, and 4 close with postscripts following the framework's logic past governance proper (emergent coordination and *convergency*, observation and graded consciousness, and religion as coordination signal infrastructure). They are included because hiding where a framework points is less honest than showing it—not because the governance architecture depends on every speculation inside them.
 
 **Modular failure:** Disproving—or disagreeing with—an exploratory postscript or a speculative biological hypothesis does not take down the governance specification or mechanisms unless the dependency is direct. Attack the weak links; keep what survives.
 
@@ -113,6 +113,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 **THEME 4: The Foundational Architectures (What Works and Why)**
 - 1.14 Schmachtenberger Returns — Governance as Technology
 - 1.15 Precedents and Emerging Approaches
+- **Section 1 Postscript:** On Emergent Coordination and the "Vibe" of Conspiracy (*Convergency*)
 
 #### Section 2: Diagnosis: What Fails in Modern Societies (THEME 5)
 - 2.1 Elite Class Hypertrophy (Wealth Pump Failure Mode)
@@ -135,7 +136,6 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 2.15 The Forgetting Loop and Memory-Preserving Architecture
 - 2.16 The Obsolescence Hypothesis: When Populations Become Optional
 - 2.17 We'll See: The Order of Effects
-- **Postscript:** On Emergent Coordination and the "Vibe" of Conspiracy (*Convergency*)
 
 ---
 
@@ -162,6 +162,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 3.9 Tautology as Clarity
 - 3.10 Markets: What They Are, What They're For, What They Need
 - 3.11 Language Resolution: Vocabulary as Governance Infrastructure
+- **Section 3 Postscript:** On Observation and the Nature of Coordination
 - *Interlude: Optimal Complexity*
 
 #### Section 4: Principles of a Cooperative Society (Requirements Specification)
@@ -195,7 +196,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 4.21 Distinguish Care from Autonomy: Substrate-Aware Institutional Design
 - 4.22 Sustainable Equilibrium for Women's Roles
 - 4.23 Differentiated Cohort Architecture
-- **Postscript:** On Observation and the Nature of Coordination
+- **Section 4 Postscript:** Religion as Coordination Signal Infrastructure
 
 ---
 
@@ -236,7 +237,6 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 6.17 Cultural Charter: Explicit Values with Intentional Friction
 - 6.18 Spatial Routing and Competitive-Arena Membranes
 - 6.19 Natalist Tax Structure: Internalizing the Reproductive Externality
-- **Postscript:** Religion as Coordination Signal Infrastructure
 
 ---
 
@@ -305,7 +305,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 - **For General Readers:** Start with Section 1.0 (Origin Story) in [The Diagnosis](01_diagnosis.md), then read Section 2 (What Fails) and §2.17 (We'll See).
 - **For Legal, Economic, or Political-Theory Readers:** Read Section 2 (especially §2.1A, §2.9, §2.12B, §2.17), then Section 4 of [The Specification](02_specification.md) and §3.1b (boundaries, exit, and intermediate institutions).
-- **For Systems / Complexity Readers:** Start with Section 3 of [The Specification](02_specification.md) (especially §3.0–3.1b and the Postscript) alongside the Postscripts of Documents 1 and 3.
+- **For Systems / Complexity Readers:** Start with Section 3 of [The Specification](02_specification.md) (especially §3.0–3.1b and the Section 3 Postscript) alongside the Section 1 and Section 4 Postscripts.
 - **For Builders / Developers:** Skim Section 4 (Requirements Spec), browse [The Mechanisms](03_mechanisms.md), then jump to [The MVP](04_mvp.md) for architecture, roadmap, and risks.
 
 ---
