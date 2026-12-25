@@ -64,7 +64,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 1. **Established record and proven mechanisms** — Historical patterns, case law, institutional economics, and empirically validated designs (Ostrom, George, Turchin, Olson, North, Scott, Bueno de Mesquita).
 2. **Derived hypotheses and testable predictions** — Implications pushed out from the core framework (for example, competitive-intensity overdrive, golden ages as social-capital liquidation, allocative developmental hypotheses, or novel governance primitives in Section 6). These are held loosely: where evidence refutes or tightens one, it should be updated or dropped.
-3. **Exploratory postscripts** — Sections 1, 3, and 4 close with postscripts following the framework's logic past governance proper (emergent coordination and *convergency*, observation and graded consciousness, and religion as coordination signal infrastructure). They are included because hiding where a framework points is less honest than showing it—not because the governance architecture depends on every speculation inside them.
+3. **Exploratory postscripts** — Sections 1, 3, and 4 close with postscripts following the framework's logic past governance proper (emergent coordination and *convergency*, observation and graded consciousness, and religion as coordination signal infrastructure). They are included because hiding where a framework points is less honest than showing it—not because the governance architecture depends on every speculation inside them. The Section 2 Postscript turns the diagnosis back on the paper itself through a case study of the Agile Manifesto.
 
 **Modular failure:** Disproving—or disagreeing with—an exploratory postscript or a speculative biological hypothesis does not take down the governance specification or mechanisms unless the dependency is direct. Attack the weak links; keep what survives.
 
@@ -72,7 +72,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 ## Document 1: The Diagnosis
 
-**File:** [01_diagnosis.md](01_diagnosis.md) (~3,325 lines, ~78,400 words)
+**File:** [01_diagnosis.md](01_diagnosis.md) (~3,430 lines, ~91,500 words)
 
 **Purpose:** Establishes why modern governance systems fail through a synthesis of history, structural demography, evolutionary biology, institutional economics, law, and cybernetics.
 
@@ -136,6 +136,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 - 2.15 The Forgetting Loop and Memory-Preserving Architecture
 - 2.16 The Obsolescence Hypothesis: When Populations Become Optional
 - 2.17 We'll See: The Order of Effects
+- **Section 2 Postscript:** [The Ironic Tragedy of the Agile Manifesto](01_diagnosis.md#section-2-postscript-the-ironic-tragedy-of-the-agile-manifesto)
 
 ---
 
@@ -294,7 +295,7 @@ Three distinct registers run through the work, and keeping them separate makes i
 
 | Document | Status | Approximate Word Count |
 |----------|--------|------------------------|
-| [01_diagnosis.md](01_diagnosis.md) | Active | ~78,400 |
+| [01_diagnosis.md](01_diagnosis.md) | Active | ~91,500 |
 | [02_specification.md](02_specification.md) | Active | ~68,400 |
 | [03_mechanisms.md](03_mechanisms.md) | Active | ~39,800 |
 | [04_mvp.md](04_mvp.md) | Active | ~9,000 |
