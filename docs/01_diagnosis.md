@@ -3222,11 +3222,11 @@ Forecasting under these conditions is extraordinarily difficult. This has histor
 
 The first is to assume that sufficient effort will allow one to specify the entire system in advance.
 
-The second is to conclude that forecasting is sufficiently hopeless that one might as well dispense with it altogether. A particularly aggressive interpretation of the programming maxim [*YAGNI*](https://martinfowler.com/bliki/Yagni.html) (*You Aren't Gonna Need It*) discourages engineers from building anything beyond the immediate requirements of the task at hand. Taken sufficiently far, this forfeits many of the advantages of architectural foresight and abstraction.
+The second is to conclude that forecasting is sufficiently hopeless that one might as well dispense with it altogether. Few expressions bring a discussion of the future to a more abrupt conclusion than the programmer's [*YAGNI*](https://martinfowler.com/bliki/Yagni.html) (*You Aren't Gonna Need It*).
 
-Curiously enough, applying YAGNI intelligently requires a good deal of foresight. How is the engineer to judge whether a decision can safely be deferred without first thinking through what it will cost to make the change later?
+There are excellent reasons to postpone building a feature nobody has asked for. In practice, YAGNI is often invoked to cut short the very discussion that would tell us whether we can afford to wait.
 
-Recall the two-lane bridge from the preceding section. The town can afford two lanes today. It has good reason to expect that it will eventually need four. The engineer has to decide how wide to make the footings while it is still cheap to provide for the additional lanes and still uncertain whether anyone will ever drive on them.
+Recall the two-lane bridge from the preceding section. The town can afford two lanes today and has good reason to expect that it will eventually need four. The engineer who proposes to pour wider footings has already agreed to defer construction of the other two lanes. He would like to spare the town the expense of building a second bridge to carry them.
 
 Software engineers enjoy the additional complication of occasionally discovering, halfway through construction, that what their customer really needed was a ferry.
 
@@ -3238,7 +3238,7 @@ A great deal of the skill in software engineering lies in anticipating which mis
 
 ### Snowbird, 2001
 
-In February 2001, seventeen software practitioners [gathered at a ski resort](https://agilemanifesto.org/history.html) in Snowbird, Utah. Several had independently developed methodologies for working under precisely these conditions. They spent three days trying to articulate what their approaches had in common. The result was the [Manifesto for Agile Software Development](https://agilemanifesto.org/).
+In February 2001, seventeen software practitioners gathered at a ski resort in Snowbird, Utah. Several had independently developed methodologies for working under precisely these conditions. They spent three days trying to articulate what their approaches had in common. The result was the [Manifesto for Agile Software Development](https://agilemanifesto.org/).
 
 > Individuals and interactions over processes and tools\
 > Working software over comprehensive documentation\
@@ -3247,7 +3247,13 @@ In February 2001, seventeen software practitioners [gathered at a ski resort](ht
 
 The authors explicitly acknowledged the value of everything on the right.
 
-Much of what these practitioners had independently discovered concerned shortening the interval between making a decision and seeing its consequences. Deliver working software frequently, involve the customer throughout development and let what both parties learn inform the next round of decisions.
+How much instruction would a group of programmers require to arrive at the preferences on the left?
+
+Give a small group of competent programmers ready access to the people who will use their software and a common interest in seeing it work. One suspects they will be reasonably agile. They will try things out, show one another what they have done and revise their plans as they discover what they have misunderstood.
+
+In his [account of the meeting at Snowbird](https://agilemanifesto.org/history.html), Jim Highsmith had a good deal to say about corporate make-work and the uses of managerial authority. He was particularly concerned with the ease with which those in a position to do so could settle a difficult engineering trade-off by issuing an order.
+
+Much of the ingenuity of the early Agile methodologies went into shortening the interval between making a decision and discovering its consequences. Deliver working software frequently, involve the customer throughout development and let what both parties learn inform the next round of decisions.
 
 There is something fundamentally Bayesian about this approach. Make the best forecast available given the information at hand, seek out information that might invalidate it, and update the forecast accordingly. An engineer who has spent three months working on a problem should generally have a much better understanding of its remaining difficulties than he had on the day he was first asked to estimate them.
 
@@ -3277,23 +3283,7 @@ Under those circumstances, there is an obvious attraction to finding someone wil
 
 ### What the Customer Was Buying
 
-How does a country capable of coordinating the production of an automobile through several tiers of suppliers end up with a government website on which changing a single phrase can take several months?
-
-Japan has considerable expertise in both hardware and the software embedded in its [machine tools, automobiles and robots](https://www.usajapan.org/wp-content/uploads/2017/01/Cole_Robert_The_Japanese_Software_Industry.pdf). Toyota went to extraordinary lengths to develop its own ability to [evaluate the work of its suppliers](https://cir.nii.ac.jp/crid/1390001205327678080). It then taught its principal suppliers to do much the same with theirs.
-
-There is an important distinction between contracting out the manufacture of a component and contracting out the capacity to judge whether it belongs in the machine.
-
-When Japanese corporations computerized their operations, they had good reasons to turn to the [firms that supplied their computers](https://www.rieti.go.jp/users/andrei-hagiu/forum/columns/002.html). They wanted software tailored to their existing business practices. They might need hundreds of programmers during a major installation and very few of them afterwards. A large systems integrator could assemble the necessary staff, [subcontract portions of the work several tiers deep](https://www.intellilink.co.jp/en/business/software/column2023041700) and assume some of the financial risk of completing it.
-
-The arrangement also had its attractions for the executive who would eventually have to explain his choice to the board. Japan's [Ministry of Economy, Trade and Industry](https://www.meti.go.jp/policy/it_policy/dx/20180907_02.pdf#page=15) observed that executives worried about the risks of a project took considerable comfort in the size and reputation of the firm proposing to undertake it. Their chief information officers learned to present proposals accordingly.
-
-There was a difficulty with this division of labor. The [Japan Fair Trade Commission](https://www.jftc.go.jp/houdou/pressrelease/2022/jun/220629_sw_03.pdf#page=26), investigating the country's software industry in 2022, drew much the same distinction with which we began. A manufacturer can order ten thousand parts of a specified type, made by an established process. What exactly has a customer ordered when he commissions an inventory system that his employees will find easy to use?
-
-The parties frequently discover what they have agreed to build in the course of building it. In a chain of subcontractors a question from the programmer may have to make its way back through several firms to reach the person who can answer it. If the answer substantially alters the work, it also raises the question of [who is going to pay for doing it over again](https://www.jftc.go.jp/houdou/pressrelease/2022/jun/220629_sw_03.pdf#page=46).
-
-There is a further difficulty. A firm can hire outside expertise for one project and, by doing so repeatedly, [lose the internal expertise it needs to commission the next one](https://www.usajapan.org/wp-content/uploads/2017/01/Cole_Robert_The_Japanese_Software_Industry.pdf#page=14).
-
-Consider what this looks like from the other end of the transaction.
+Japan excels at making [machine tools, automobiles and robots](https://www.usajapan.org/wp-content/uploads/2017/01/Cole_Robert_The_Japanese_Software_Industry.pdf), including the software embedded in them. Consider the difficulty its government had in showing a citizen a single number on a website.
 
 A Japanese citizen wishing to check how much he had spent on medical care in a particular month could do so through the government's online portal, *Mynaportal*. First he had to find the appropriate service among a bewildering assortment of functions. He then had to navigate several steps to request and receive information the government already possessed.
 
@@ -3304,6 +3294,8 @@ The citizen had the misfortune to be using the whole website. The government cou
 The agency eventually put a feedback form on every screen, began measuring how people used the service and let citizens try the redesigned pages alongside the originals. The monthly medical expenditure that had taken several steps to retrieve could now be seen at a glance.
 
 The reader may recognize the development methodology.
+
+The difficulty extends well beyond government procurement. In the [subcontracting chains](https://www.intellilink.co.jp/en/business/software/column2023041700) common in Japanese software development, a programmer's question may have to travel through several firms to reach the person who can answer it. If the answer changes what has to be built, the parties have another question to settle. [Who pays for doing the work over again?](https://www.jftc.go.jp/houdou/pressrelease/2022/jun/220629_sw_03.pdf#page=46)
 
 Japan's economy ministry had already identified a particular obstacle to [adopting Agile](https://www.meti.go.jp/policy/it_policy/dx/20180907_02.pdf#page=17). Some customers were contracting out the very determination of what they needed to build. One [vendor interviewed for the Ministry](https://www.meti.go.jp/meti_lib/report/H28FY/000804.pdf#page=136) explained that when customers wanted to turn over the entire project and step away, it recommended the older, sequential approach known as *waterfall*.
 
@@ -3335,25 +3327,37 @@ The manager has a further obligation. He must explain to his superiors what seve
 
 The date of the next management meeting is generally known with considerably greater precision than the date on which the engineers will solve the problem. When the two obligations compete for the same afternoon, it is often the account of the work that gets finished.
 
-Agile supplies a remarkably convenient vocabulary for the occasion. The manager can report how many tickets the team completed, how much work it has undertaken for the next fortnight and how its present rate of progress compares with that of the preceding six months. Much of this information is useful to the team. It also makes it possible to become quite expert in administering a representation of the engineering process without acquiring much familiarity with the activity it represents.
+Recall Musk's instruction at Tesla (§1.5a) that employees were free to speak directly to whoever could solve their problem.
 
-How do the people writing the software feel about all this? In an early [study at Microsoft](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/AgileDevatMS-ESEM07.pdf), people using Agile generally liked the ease of communication, the speed of releases and the freedom to revise a design. One of the complaints concerned the amount of time they spent in meetings.
+Suppose the directors of a software company give their programmers the same latitude in dealing with customers. At the next board meeting they would like to know how the initiative is coming along.
 
-It is worth looking a little more closely at what happens in one of those meetings.
+What did the programmers learn from speaking to the customers? A manager can give a perfectly intelligible account of any one of these conversations. He will have some difficulty adding up what was learned in several hundred of them. He can, however, add up the conversations.
 
-A daily *stand-up* is meant to give the members of a development team fifteen minutes in which to find out what the others are working on and where somebody needs a hand. In a [survey of software professionals](https://link.springer.com/chapter/10.1007/978-3-319-57633-6_20), 123 people who attended these meetings rated their value. The average was almost perfectly neutral. Only 23 of them were neutral. Fifty-five were positive and forty-five negative.
+One division reports half as many conversations per programmer as the others. Its director, asked to explain the discrepancy, would be well advised to arrange a regular meeting.
 
-What, precisely, was taking place in those fifteen minutes?
+Much the same difficulty arises in reporting on the work itself. Agile supplies a convenient vocabulary for the occasion. The manager can report how many tickets the team completed, how much work it has undertaken for the next fortnight and how its present rate of progress compares with that of the preceding six months.
 
-Researchers who [observed 79 stand-ups and interviewed 60 people](https://www.sciencedirect.com/science/article/pii/S0164121216000066) found that participants particularly valued the opportunity to exchange information and solve problems together. One of the principal complaints was having to report their status to the manager. From the corridor the two meetings would have looked much the same.
-
-The distinction matters when the engineers discover that the delivery date is going to slip. Among themselves they can immediately begin rearranging the work. What date is the manager to put in his report on Friday?
+Consider what happens when the engineers discover that the delivery date is going to slip. Among themselves they can immediately begin rearranging the work. What date is the manager to put in his report on Friday?
 
 The project manager may quietly advise his colleagues to allow another month and still present the original date to the board. The official forecast can survive the loss of nearly everyone's confidence in it because the budget, the sales agreements and the hiring plan still depend upon it. Each department has made its own allowances. None can revise the commitments of all the others.
 
 This is what makes the situation an instance of hypernormalization (§2.8). Everyone can see the discrepancy. They continue to organize their public dealings around an account of the project they would be reluctant to rely on privately.
 
-The machinery of industrial management has found its way back into software development under the banner of the movement that challenged it.
+Surely one could dispense with the reports and simply count the deliveries of working software?
+
+What if the object of the exercise was to reduce the amount of software the organization had to maintain? [Sam Corcos described a familiar sequence of events at the Internal Revenue Service](https://www.youtube.com/watch?v=u4odAXoqRT8&t=6220s). Commission a replacement for an aging system, put it into service and turn everybody's attention to the next project. Unless somebody has seen to it that the old system can be switched off, the organization now has two systems to maintain.
+
+In the course of an effort to consolidate its case management systems, the IRS [put seven releases into production](https://www.tigta.gov/sites/default/files/reports/2025-09/2025208050fr.pdf#page=6) between December 2020 and January 2024. Several business processes moved onto the new platform. In January 2023 the program's leadership had decided to give this work priority over retiring the old systems.
+
+By April 2025, [Treasury auditors found](https://www.tigta.gov/sites/default/files/reports/2025-09/2025208050fr.pdf#page=9), the IRS had yet to retire a single one of the thirty-four case management systems that met its former definition of a legacy system.
+
+It had, however, succeeded in replacing its instructions for managing software development. In the interests of improving efficiency, the agency had adopted new guidance the previous May. Among the things [left out of the new instructions](https://www.tigta.gov/sites/default/files/reports/2025-09/2025208050fr.pdf#page=8) was the procedure for retiring an old system.
+
+One need hardly be employed by the IRS to appreciate the difficulty. Suppose a new procedure is to take effect on the first of the month. What is to be done with the cases already open? If most of them will be closed in a fortnight, it may be considerably cheaper to finish them under the old procedure than to transfer them all to the new one.
+
+A good deal turns on the word *most*.
+
+A handful of cases may remain open for years. Change direction again before they are settled and the staff may now have to know three ways of handling the same business. Each successive procedure can be an improvement on its predecessor and the institution worse off than if it had conducted all its affairs under the worst of them.
 
 ### The Ritual of Self-Correction
 
@@ -3367,7 +3371,7 @@ There is a great deal to recommend this practice. Recurring defects can be caugh
 
 A manager can readily establish whether every team under his supervision holds a retrospective. He can attend one, prescribe its frequency, supply a template for the minutes and require that somebody take responsibility for each proposed improvement. How does he establish whether the fifteenth retrospective was worth holding?
 
-Here is the opportunity for cargo cult thinking. Having observed that effective teams regularly reconsider how they work, one can reproduce the meeting in exquisite detail. If each team must leave the meeting with an item to act on, a team that has found a perfectly satisfactory way of working now has a standing obligation to find something wrong with it.
+Having observed that effective teams regularly reconsider how they work, an organization can reproduce the meeting in exquisite detail. If each team must leave the meeting with an item to act on, a team that has found a perfectly satisfactory way of working now has a standing obligation to find something wrong with it.
 
 Fortunately, there is seldom a shortage of complaints. Anyone who has participated in enough retrospectives will recognize a certain familiarity to them.
 
@@ -3402,6 +3406,20 @@ The engineer attending his fiftieth retrospective may have rather less enthusias
 At what point does one entertain the possibility that some of these difficulties are simply inherent to the activity?
 
 One of the great attractions of a sufficiently sophisticated methodology is the prospect of finally being relieved of the necessity of exercising judgment under uncertainty. Unfortunately, deciding how much time to spend investigating a problem, which eventualities to accommodate, what risks to accept and when to proceed despite one's ignorance constitutes a substantial portion of what experienced engineers are paid to do.
+
+There is a peculiar difficulty with identifying a cargo cult (§1.5a) in a software company.
+
+*The cargo keeps arriving.*
+
+The engineers would presumably have written a good deal of software had their employer declined to purchase an Agile transformation. How much of their subsequent accomplishment is the transformation entitled to claim?
+
+A consultant who persuades management to let the programmers speak directly to their customers may have rendered the company a considerable service. Where the programmers were in the habit of doing so already, the principal consequence of his intervention may be that they now spend part of the afternoon documenting the conversation. David Graeber called this the [*bullshitization of real work*](https://davidgraeber.org/interviews/imagining-a-world-with-no-bullshit-jobs/).
+
+It takes a considerable amount of organizational effort to arrange circumstances under which people attempting to solve a common problem are systematically discouraged from talking to one another, trying things out and revising their plans in light of what they discover.
+
+Much of the Agile Manifesto can be read as an admonition to the people responsible for arranging those circumstances.
+
+They took it upon themselves to implement it.
 
 By 2018, Martin Fowler, one of the original seventeen signatories, was standing before an audience at [Agile Australia](https://martinfowler.com/articles/agile-aus-2018.html), denouncing what he called the *Agile Industrial Complex*. As a consultant addressing an Agile conference, he freely acknowledged his own membership in it. He recalled that the original authors had cared relatively little about the ordering of their four values, with one exception. They had been quite deliberate about putting *individuals and interactions over processes and tools* first.
 
